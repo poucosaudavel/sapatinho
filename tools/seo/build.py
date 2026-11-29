@@ -101,7 +101,7 @@ HOME_GUIDES = ["ideias-de-prendas-amigo-secreto", "regras-do-amigo-secreto", "co
 FOOTER_GUIDES = HOME_GUIDES + ["prendas-amigo-secreto-ate-10-euros"]
 BYSLUG_F = {p["slug"]: p["short"] for p in PAGES}
 GUIDE_GROUPS = [
-    ("Organizar o amigo secreto", ["regras-do-amigo-secreto", "como-fazer-sorteio-amigo-secreto", "roleta-amigo-secreto", "pistas-e-mensagens-amigo-secreto", "troca-de-prendas-natal"]),
+    ("Organizar o amigo secreto", ["regras-do-amigo-secreto", "como-fazer-sorteio-amigo-secreto", "roleta-amigo-secreto", "pistas-e-mensagens-amigo-secreto", "cartoes-etiquetas-amigo-secreto-imprimir", "troca-de-prendas-natal"]),
     ("Prendas por preço", ["prendas-amigo-secreto-ate-5-euros", "prendas-amigo-secreto-ate-10-euros", "prendas-amigo-secreto-ate-15-euros", "prendas-amigo-secreto-ate-20-euros", "amigo-secreto-black-friday"]),
     ("Prendas por pessoa", ["ideias-de-prendas-amigo-secreto", "prendas-amigo-secreto-homem", "prendas-amigo-secreto-mulher", "prendas-amigo-secreto-colegas", "prendas-amigo-secreto-familia", "prendas-engracadas-amigo-secreto", "prendas-ultima-hora-amigo-secreto"]),
     ("Situações especiais", ["amigo-secreto-na-empresa", "amigo-secreto-a-distancia", "amigo-secreto-criancas", "como-funciona-o-sapatinho-privacidade"]),
@@ -263,7 +263,7 @@ def build_guide(p):
     if p.get("faq"):
         graph.append(faq_ld(p["faq"]))
     h = head(p["title"], p["description"], url, og_title=p["h1"], og_type="article",
-             jsonld={"@context": "https://schema.org", "@graph": graph}, og_image=og)
+             jsonld={"@context": "https://schema.org", "@graph": graph}, og_image=og, extra=p.get("extra_head", ""))
     body, has_aff = affiliate(add_quick(p, add_figures(p, p["body"])), p.get("amz_max"))
     if has_aff:
         body = AFF_NOTE + "\n" + body
@@ -283,7 +283,8 @@ def build_guide(p):
     </article>
     <nav class="related" aria-label="Outros guias">{rel}</nav>"""
     os.makedirs(f"{SITE}/{p['slug']}", exist_ok=True)
-    open(f"{SITE}/{p['slug']}/index.html", "w").write(page_shell(h, main))
+    # extra_head / scripts: CSS e JS próprios de uma página (ficheiros do site, nada inline; 29 nov, etiquetas para imprimir)
+    open(f"{SITE}/{p['slug']}/index.html", "w").write(page_shell(h, main, p.get("scripts", "")))
 
 PRIVACY_BODY = """
 <p>Esta política explica que dados pessoais o Sapatinho trata, para quê e durante quanto tempo. O Sapatinho foi pensado para guardar o mínimo possível.</p>
@@ -450,16 +451,18 @@ def patch_home():
 def patch_criar():
     f = f"{SITE}/criar.html"
     h = open(f).read()
-    title = "Sorteio do amigo secreto online, grátis e por email | Sapatinho"
-    desc = "Faz o sorteio do amigo secreto online em dois minutos: nomes, emails, limite da prenda e quem não se pode tirar. Cada pessoa recebe o seu link. Grátis e sem registo."
+    # 29 nov: «criar sorteio de amigo secreto». «Amigo secreto online» e «sorteio amigo secreto» são da página
+    # inicial desde 28 nov; o /criar deixou de usar «online» no título para não competir com ela.
+    title = "Criar sorteio de amigo secreto grátis | Sapatinho"
+    desc = "Cria o sorteio de amigo secreto do teu grupo em dois minutos: nomes, emails, limite da prenda e quem não se pode tirar. Cada um recebe o seu link. Grátis."
     graph = [ORG, WEBSITE, crumbs_ld([("Início", BASE + "/"), ("Criar sorteio", BASE + "/criar")])]
-    newhead = head(title, desc, BASE + "/criar", og_title="Criar um amigo secreto · Sapatinho",
-                   og_desc="Escreve os nomes e os emails, carrega em «Fazer o sorteio e enviar convites» e cada pessoa recebe o convite. Grátis e sem registo.",
+    newhead = head(title, desc, BASE + "/criar", og_title="Criar sorteio de amigo secreto grátis · Sapatinho",
+                   og_desc="Cria o sorteio de amigo secreto: escreve os nomes e os emails, carrega em «Fazer o sorteio e enviar convites» e cada pessoa recebe o convite. Grátis e sem registo.",
                    jsonld={"@context": "https://schema.org", "@graph": graph})
     h = re.sub(r"<head>.*?<style>", "<head>\n" + newhead + "<style>", h, count=1, flags=re.S)
     h = re.sub(r'<header class="top">.*?</header>', HEADER.replace('<a class="nav-cta" href="/criar">Criar sorteio</a>', '<a href="/#entrar">Entrar no sorteio</a>'), h, count=1, flags=re.S)
     h = re.sub(r'<footer class="foot.*?</footer>', FOOTER, h, count=1, flags=re.S)
-    h = h.replace('<div class="eyebrow">Criar sorteio</div>', '<div class="eyebrow">Criar amigo secreto online</div>')
+    h = re.sub(r'<div class="eyebrow">Criar[^<]*</div>', '<div class="eyebrow">Criar sorteio de amigo secreto</div>', h, count=1)
     open(f, "w").write(h)
 
 def patch_private(path, title):
@@ -688,9 +691,11 @@ def build_exemplo():
 
 # Data da última mudança de conteúdo da página inicial (28 nov: título, descrição, bloco «Como funciona» e 1 pergunta).
 HOME_MODIFIED = "2026-11-28"
+# Data da última mudança do /criar (29 nov: título, descrição e og para «criar sorteio de amigo secreto»).
+CRIAR_MODIFIED = "2026-11-29"
 
 def write_sitemap():
-    urls = [("/", "1.0", "weekly", HOME_MODIFIED), ("/criar", "0.9", "monthly", PUBLISHED)]
+    urls = [("/", "1.0", "weekly", HOME_MODIFIED), ("/criar", "0.9", "monthly", CRIAR_MODIFIED)]
     urls += [(f"/{p['slug']}/", "0.8", "monthly", p.get("modified", p.get("date", PUBLISHED))) for p in PAGES]
     urls += [("/guias/", "0.7", "monthly", MODIFIED), ("/privacidade/", "0.3", "yearly", PUBLISHED)]
     body = "\n".join(f"  <url><loc>{BASE}{u}</loc><lastmod>{lm}</lastmod><changefreq>{c}</changefreq><priority>{pr}</priority></url>" for u, pr, c, lm in urls)

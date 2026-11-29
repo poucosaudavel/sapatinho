@@ -1,0 +1,82 @@
+/* Etiquetas e cartão para imprimir (/cartoes-etiquetas-amigo-secreto-imprimir/, 29 nov 2026).
+   No ecrã: folhas em ponto pequeno. Na impressão: só as folhas (.print-sheet), em tamanho real (A4). */
+.sheet-tools{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;gap:8px}
+.sheet-tools label{font-weight:600}
+.sheet-tools input{font:inherit;font-size:1rem;padding:10px 12px;border:1px solid var(--muted);border-radius:8px;background:#fff;color:var(--ink);max-width:320px;width:100%}
+.sheet-tools input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.sheet-hint{font-size:.88rem;color:var(--muted)!important;margin:0}
+.sheet-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.sheet-btns .btn{border:0;cursor:pointer;font:inherit;font-weight:600}
+
+.print-sheet{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:18px;box-shadow:0 8px 24px rgba(15,42,34,.12)}
+.sheet-note{font-size:.8rem;color:var(--muted)!important;text-align:center;margin:0 0 12px}
+
+/* etiquetas */
+.tags{list-style:none;margin:0;padding:0!important;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tag{position:relative;margin:0!important;aspect-ratio:90/62;border:1.5px dashed #9aa8a1;border-radius:14px;padding:12px 12px 10px 34px;
+  display:flex;flex-direction:column;justify-content:center;gap:6px;overflow:hidden;background:#fff}
+.tag::before{content:"";position:absolute;left:0;top:0;bottom:0;width:22px;background:var(--tc,var(--ember));
+  -webkit-print-color-adjust:exact;print-color-adjust:exact}
+.tag-hole{position:absolute;left:5px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:#fff;border:1.5px solid rgba(0,0,0,.25)}
+.tag-ico{position:absolute;right:10px;top:10px;width:26px;height:26px;color:var(--tc,var(--ember));fill:currentColor}
+.tag p{margin:0!important;line-height:1.25}
+.tag-to{font-family:var(--display);font-size:1.15rem;display:flex;align-items:flex-end;gap:6px;padding-right:30px}
+.tag-name{flex:1;min-width:3em;min-height:1.2em;border-bottom:1.5px solid #8fa59a;font-family:var(--display);overflow-wrap:anywhere}
+.tag-from{font-size:.82rem;color:var(--muted)!important}
+.t1{--tc:#c8452c}.t2{--tc:#2f6b55}.t3{--tc:#d9a441}.t4{--tc:#5a87a8}.t5{--tc:#4f8f6f}.t6{--tc:#a8371f}
+
+/* cartão dobrável: corta-se o retângulo e dobra-se ao meio; a frente fica à direita */
+.fold-card{display:grid;grid-template-columns:1fr 1fr;aspect-ratio:180/125;border:1.5px dashed #9aa8a1;border-radius:6px;overflow:hidden}
+.fold-half{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px;gap:4px}
+.fold-front{border-left:1.5px dotted #9aa8a1;background:#fbf7ef;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.fold-half p{margin:0!important}
+.fold-star{width:22%;max-width:70px;color:var(--gold);fill:currentColor}
+.fold-kicker{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ember)!important;font-weight:600}
+.fold-name{font-family:var(--display);font-size:1.5rem;line-height:1.1;width:80%;display:flex}
+.fold-name .tag-name{text-align:center}
+.fold-from{font-size:.9rem;color:var(--muted)!important}
+.fold-xmas{font-family:var(--display);font-size:1.1rem;color:var(--ember)!important;margin-top:6px!important}
+.fold-small{font-size:.72rem;color:var(--muted)!important}
+.fold-back .fold-tree{width:16%;max-width:44px;color:var(--mint, #8fa59a);fill:currentColor;margin-bottom:6px}
+
+@media (max-width:760px){
+  .print-sheet{padding:12px}
+  .tags{gap:8px}
+  .tag{padding:8px 8px 8px 26px;border-radius:10px}
+  .tag::before{width:16px}
+  .tag-hole{left:3px;width:10px;height:10px;margin-top:-5px}
+  .tag-ico{width:18px;height:18px;right:6px;top:6px}
+  .tag-to{font-size:.95rem;padding-right:20px}
+  .tag-from{font-size:.7rem}
+  .fold-name{font-size:1.05rem}
+  .fold-kicker{font-size:.62rem}
+  .fold-from,.fold-xmas{font-size:.72rem}
+  .fold-small{font-size:.6rem}
+}
+
+@media print{
+  @page{size:A4 portrait;margin:12mm}
+  html,body{background:#fff!important;background-image:none!important;color:#000}
+  body > :not(.wrap), .wrap > :not(main), main > :not(article), .article > :not(.print-sheet){display:none!important}
+  .wrap,main,.article{margin:0!important;padding:0!important;max-width:none!important;width:auto!important;box-shadow:none!important;border:0!important;background:#fff!important}
+  .article::before{display:none!important}
+  body.so-etiquetas #folha-cartao, body.so-cartao #folha-etiquetas{display:none!important}
+  .print-sheet{border:0;border-radius:0;box-shadow:none;padding:0;margin:0!important;break-inside:avoid}
+  #folha-cartao{break-before:page}
+  .sheet-note{font-size:9pt;margin-bottom:5mm}
+  .tags{grid-template-columns:repeat(2,90mm);gap:6mm;justify-content:center}
+  .tag{width:90mm;height:62mm;aspect-ratio:auto;padding:5mm 5mm 4mm 12mm;gap:3mm;break-inside:avoid}
+  .tag::before{width:7mm}
+  .tag-hole{left:2mm;width:3.5mm;height:3.5mm;margin-top:-1.75mm}
+  .tag-ico{width:9mm;height:9mm;right:4mm;top:4mm}
+  .tag-to{font-size:17pt;padding-right:10mm}
+  .tag-from{font-size:10.5pt}
+  .fold-card{width:180mm;height:125mm;aspect-ratio:auto;margin:0 auto;border-radius:0}
+  .fold-half{padding:8mm;gap:2mm}
+  .fold-name{font-size:24pt}
+  .fold-kicker{font-size:10pt}
+  .fold-from{font-size:12pt}
+  .fold-xmas{font-size:15pt}
+  .fold-small{font-size:8pt}
+}
+.tag-blank{display:inline-block;width:55%;height:1em;vertical-align:bottom;border-bottom:1px solid #8fa59a}

@@ -3,7 +3,7 @@
 # Each page: slug, title (<title>), h1, dek, description, sections HTML, faq list, related slugs.
 
 PUBLISHED = "2026-10-26"
-MODIFIED = "2026-10-28"
+MODIFIED = "2026-11-29"  # /guias/ (29 nov: etiquetas e cartões para imprimir)
 
 PAGES = []
 
@@ -519,7 +519,7 @@ body="""
 <p class="note">No trabalho, fica-te por hábitos e momentos partilhados. Evita pistas sobre aparência, idade ou vida pessoal. Mais conselhos no guia do <a href="/amigo-secreto-na-empresa/">amigo secreto na empresa</a>.</p>
 
 <h2 id="postal">Mensagens para o postal da prenda</h2>
-<p>Um postal com duas linhas escritas à mão faz toda a diferença, sobretudo quando a prenda é simples, como as <a href="/prendas-amigo-secreto-ate-5-euros/">prendas até 5 €</a>. Se ainda não queres revelar quem és, assina «O teu amigo secreto».</p>
+<p>Um postal com duas linhas escritas à mão faz toda a diferença, sobretudo quando a prenda é simples, como as <a href="/prendas-amigo-secreto-ate-5-euros/">prendas até 5 €</a>. Se ainda não queres revelar quem és, assina «O teu amigo secreto». Não tens postal? Há <a href="/cartoes-etiquetas-amigo-secreto-imprimir/">etiquetas e um cartão de amigo secreto para imprimir</a>, grátis.</p>
 <h3>Divertidas</h3>
 <p>Se ofereces uma das <a href="/prendas-engracadas-amigo-secreto/">prendas engraçadas</a>, o postal é o sítio certo para explicar a piada.</p>
 <ul>
@@ -2222,6 +2222,119 @@ related=["como-fazer-sorteio-amigo-secreto", "roleta-amigo-secreto"],
 # Ilustrações próprias de cada guia, geradas por tools/seo/images.js (desenhos em tools/seo/images/art.js).
 # cover: site/img/<slug>/capa.webp + capa.jpg (1200x675), no topo do artigo e em og:image.
 # figures: site/img/<slug>/<file>.webp (1200x800), logo a seguir ao <h2 id="after">.
+# ---------------------------------------------------------------- etiquetas e cartões para imprimir
+# 1.ª página de notoriedade (pedido do Diogo, 27 nov): sem links de venda (nada de Amazon nem Awin).
+# Pesquisa: «etiquetas amigo secreto para imprimir» / «cartões amigo secreto imprimir». Nenhuma outra página
+# ataca esta pesquisa: /pistas-e-mensagens-amigo-secreto/ é sobre o texto (frases e pistas), esta é sobre o papel.
+# As etiquetas e o cartão são HTML/CSS (site/imprimir.css) e o botão «Imprimir» usa site/imprimir.js.
+_ICO = {
+"estrela": '<path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.2l7.1-.6z"/>',
+"coracao": '<path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.2 1.8-2 3.3-3.2 5.4-3.2 3.6 0 5.7 3.7 4.2 7.3C19.5 16.4 12 21 12 21z"/>',
+"prenda": '<path d="M3 9h18v4H3zM4.5 14h15v7h-15z"/><path d="M12 9C10 4.5 5.5 4.5 6.2 7.4 6.8 9 10 9 12 9c2 0 5.2 0 5.8-1.6C18.5 4.5 14 4.5 12 9z"/><path d="M11 9h2v12h-2z" fill="#fff"/>',
+"arvore": '<path d="M12 1.5l5.5 7.5h-3l4.5 6h-3.5L20 21H4l4.5-6H5l4.5-6h-3z"/><path d="M10.5 21h3v2.5h-3z"/>',
+"pergunta": '<path d="M9.2 9.1a2.9 2.9 0 1 1 4.3 2.5c-1 .6-1.5 1.2-1.5 2.4v.8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="19" r="1.7"/>',
+"lupa": '<circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M14.5 14.5l6 6" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>',
+}
+def _svg(name, cls):
+    return f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{_ICO[name]}</svg>'
+_TAGS = [  # (classe da cor, ícone, linha de baixo)
+    ("t1", "estrela", "De: o teu amigo secreto"),
+    ("t2", "pergunta", "De: adivinha quem foi"),
+    ("t3", "coracao", "De: alguém que te conhece bem"),
+    ("t4", "prenda", "Não abrir antes da troca!"),
+    ("t5", "arvore", "Feliz Natal, do teu amigo secreto"),
+    ("t6", "lupa", 'Pista: <span class="tag-blank"></span>'),
+]
+_TAGS_HTML = "\n".join(
+    f'<li class="tag {c}"><span class="tag-hole"></span>{_svg(i, "tag-ico")}'
+    f'<p class="tag-to">Para: <span class="tag-name" data-para></span></p><p class="tag-from">{t}</p></li>'
+    for c, i, t in _TAGS)
+
+PAGES.append(dict(
+slug="cartoes-etiquetas-amigo-secreto-imprimir",
+date="2026-11-29",
+nav="Etiquetas para imprimir",
+short="Etiquetas e cartões para imprimir",
+card="Seis etiquetas «Para · De: o teu amigo secreto» e um cartão dobrável, grátis, numa folha A4.",
+title="Etiquetas e cartões de amigo secreto para imprimir | Sapatinho",
+h1="Etiquetas e cartões de amigo secreto para imprimir",
+dek="Seis etiquetas para pôr na prenda e um cartão para dobrar ao meio. Escreves o nome de quem recebe, carregas em «Imprimir» e sai numa folha A4 normal. Grátis e sem registo.",
+description="Etiquetas e um cartão de amigo secreto para imprimir grátis: «Para: … De: o teu amigo secreto». Escreve o nome, imprime numa folha A4 e corta.",
+extra_head='<link rel="stylesheet" href="/imprimir.css?v=20261129a">\n',
+scripts='<script src="/imprimir.js?v=20261129a"></script>\n',
+body="""
+<p class="lead-answer"><strong>Para imprimir etiquetas de amigo secreto</strong>, escreve em baixo o nome de quem recebe (ou deixa em branco para escreveres à mão), carrega em «Imprimir as etiquetas» e corta pela linha tracejada. Saem seis etiquetas numa folha A4, todas com «Para:» e um «De:» que não diz quem és. Mais abaixo há um cartão para dobrar ao meio, com o interior em branco para a tua mensagem.</p>
+
+<nav class="toc" aria-label="Neste guia"><b>Neste guia</b><ol>
+<li><a href="#etiquetas">Seis etiquetas para imprimir</a></li>
+<li><a href="#cartao">Cartão dobrável</a></li>
+<li><a href="#como-imprimir">Como imprimir e cortar</a></li>
+<li><a href="#o-que-escrever">O que escrever sem te denunciares</a></li>
+<li><a href="#perguntas">Perguntas frequentes</a></li>
+</ol></nav>
+
+<h2 id="etiquetas">Seis etiquetas para imprimir</h2>
+<p>Cada etiqueta tem um furo marcado do lado esquerdo, para passares uma fita ou um cordel. Também podes colá-la diretamente no embrulho com fita-cola.</p>
+
+<div class="sheet-tools">
+<label for="para-nome">Nome de quem recebe (opcional)</label>
+<input id="para-nome" type="text" maxlength="40" autocomplete="off" spellcheck="false" placeholder="Por exemplo: Marta">
+<p class="sheet-hint">O nome aparece em todas as etiquetas e no cartão. Fica só no teu navegador: não é enviado a lado nenhum.</p>
+<div class="sheet-btns"><button type="button" class="btn" data-imprimir="etiquetas">Imprimir as etiquetas</button></div>
+</div>
+
+<div class="print-sheet" id="folha-etiquetas" aria-label="Folha com seis etiquetas de amigo secreto">
+<p class="sheet-note">Corta pela linha tracejada · Etiquetas grátis do Sapatinho · sapatinho-natal.pt</p>
+<ul class="tags">
+""" + _TAGS_HTML + """
+</ul>
+</div>
+
+<h2 id="cartao">Cartão dobrável</h2>
+<p>O cartão tem o tamanho de meia folha A4. Recortas o retângulo, dobras ao meio pela linha do centro e a frente fica com o nome de quem recebe. O interior fica em branco: é aí que escreves a mensagem, à mão.</p>
+
+<div class="sheet-btns"><button type="button" class="btn" data-imprimir="cartao">Imprimir o cartão</button></div>
+
+<div class="print-sheet" id="folha-cartao" aria-label="Cartão dobrável de amigo secreto">
+<p class="sheet-note">Corta pela linha tracejada e dobra ao meio pela linha pontilhada</p>
+<div class="fold-card">
+<div class="fold-half fold-back">""" + _svg("arvore", "fold-tree") + """<p class="fold-small">Cartão grátis do Sapatinho<br>sapatinho-natal.pt</p></div>
+<div class="fold-half fold-front">""" + _svg("estrela", "fold-star") + """<p class="fold-kicker">Para</p><p class="fold-name"><span class="tag-name" data-para></span></p><p class="fold-from">do teu amigo secreto</p><p class="fold-xmas">Feliz Natal</p></div>
+</div>
+</div>
+
+<h2 id="como-imprimir">Como imprimir e cortar</h2>
+<ul>
+<li><strong>Folha A4 normal.</strong> Serve qualquer impressora. Se tiveres cartolina fina ou papel mais grosso (160 a 200 g), as etiquetas e o cartão ficam mais firmes.</li>
+<li><strong>Tamanho real.</strong> Na janela de impressão, escolhe «Tamanho real» ou «Escala 100 %», para as etiquetas não saírem encolhidas.</li>
+<li><strong>Preto e branco também serve.</strong> As cores são só uma faixa de lado em cada etiqueta, por isso gastam pouca tinta.</li>
+<li><strong>Queres um PDF?</strong> Na janela de impressão, escolhe «Guardar como PDF» em vez da impressora. Assim podes imprimir mais tarde ou noutro sítio.</li>
+<li><strong>No telemóvel</strong> o botão abre a impressão do telemóvel, onde também podes guardar o PDF.</li>
+<li><strong>Para cortar,</strong> segue a linha tracejada com uma tesoura ou um x-ato e uma régua. Para o furo, usa um furador ou a ponta de um lápis.</li>
+</ul>
+<p>Se o botão não fizer nada, usa a opção «Imprimir» do teu navegador. A página está preparada para imprimir só as etiquetas e o cartão.</p>
+
+<h2 id="o-que-escrever">O que escrever sem te denunciares</h2>
+<p>No amigo secreto, o «De:» nunca leva o teu nome, porque a graça está em ninguém saber quem deu o quê até à revelação. Algumas ideias para não te denunciares:</p>
+<ul>
+<li><strong>Escreve o nome de quem recebe em maiúsculas,</strong> ou escreve-o no computador antes de imprimir. A letra é a forma mais fácil de alguém te descobrir.</li>
+<li><strong>Usa a etiqueta da pista</strong> só se o grupo fizer a revelação com pistas. Há exemplos de pistas e de frases para o bilhete nas <a href="/pistas-e-mensagens-amigo-secreto/">pistas e mensagens para o amigo secreto</a>.</li>
+<li><strong>No cartão, escreve sobre a pessoa e não sobre ti.</strong> Um elogio, uma memória do grupo ou um desejo para o ano novo.</li>
+<li><strong>Põe a etiqueta só no fim.</strong> Se embrulhares várias prendas, é fácil trocar as etiquetas.</li>
+</ul>
+<p>Se o grupo fizer um jogo de troca sem nomes, como o do dado ou o do saco misterioso, as prendas vão sem etiqueta. Vê como se joga cada um nos <a href="/troca-de-prendas-natal/">jogos de troca de prendas de Natal</a>. As regras básicas, do limite de preço à revelação, estão nas <a href="/regras-do-amigo-secreto/">regras do amigo secreto</a>.</p>
+<p>Ainda não fizeram o sorteio? Quem organiza escreve os nomes e os emails no <a href="/criar">sorteio de amigo secreto</a> e cada pessoa recebe por email quem lhe saiu. A página de quem organiza não mostra quem tirou quem.</p>
+""",
+faq=[
+("As etiquetas de amigo secreto são grátis?", "Sim. Imprimes as que quiseres, sem registo e sem pagar nada. Podes usá-las no amigo secreto da família, dos amigos ou do trabalho."),
+("Que tamanho têm as etiquetas e o cartão?", "Cada etiqueta tem 9 por 6,2 cm e cabem seis numa folha A4. O cartão tem 18 por 12,5 cm aberto e fica com 9 por 12,5 cm depois de dobrado ao meio."),
+("Posso guardar as etiquetas em PDF?", "Podes. Carrega em «Imprimir as etiquetas» ou em «Imprimir o cartão» e, na janela de impressão, escolhe «Guardar como PDF» em vez da impressora."),
+("O que se escreve no «De:» da etiqueta do amigo secreto?", "Nunca o teu nome. Escreve «o teu amigo secreto», uma frase como «alguém que te conhece bem» ou uma pista, se o grupo fizer a revelação com pistas."),
+("O nome que escrevo na página fica guardado?", "Não. O nome aparece só nas etiquetas e no cartão, no teu navegador, e não é enviado a lado nenhum. Quando fechas a página, desaparece."),
+],
+related=["pistas-e-mensagens-amigo-secreto", "regras-do-amigo-secreto", "troca-de-prendas-natal"],
+))
+
 IMAGES = {
 "regras-do-amigo-secreto": dict(
     cover="Ilustração de uma prancheta com uma lista de verificação, rodeada de caixas de prenda e um sapatinho de Natal pendurado",
@@ -2284,6 +2397,9 @@ IMAGES = {
     cover="Ilustração de duas prendas com setas a trocarem de lugar, dois dados e um saco de prendas com um ponto de interrogação",
     figures=[dict(file="dados", after="dados", alt="Dois dados por cima de uma fila de prendas embrulhadas, com setas a mostrar as prendas a passar de mão em mão"),
              dict(file="saco", after="saco", alt="Um saco grande com um ponto de interrogação, com prendas a sair por cima e mais prendas sem etiqueta ao lado")]),
+"cartoes-etiquetas-amigo-secreto-imprimir": dict(
+    cover="Ilustração de três etiquetas de prenda penduradas por um cordel, um cartão dobrado com uma estrela, uma tesoura e uma prenda",
+    figures=[dict(file="dobrar", after="como-imprimir", alt="Um cartão aberto com uma árvore de Natal atrás e uma estrela na frente, com uma seta a mostrar a dobra ao meio, ao lado de uma prenda com etiqueta")]),
 "como-funciona-o-sapatinho-privacidade": dict(
     cover="Ilustração de um envelope fechado com um cadeado, uma chave e um endereço de link do sorteio",
     figures=[dict(file="link", after="link", alt="Um endereço de link do sorteio com cadeado por cima de um envelope selado, entre uma chave e um cadeado")]),
