@@ -1,18 +1,18 @@
 {
   "agentes": {
     "gestor": {
-      "estado": "descanso",
-      "feitos": 4,
-      "tarefa": "Domingo 29 nov 7:44: turno da manhã e relatório",
-      "ultimo": "Noite: site, API, /painel e Meta verificados, sem alarmes",
-      "atualizado": "2026-11-28T19:58:00+00:00"
+      "estado": "trabalhar",
+      "feitos": 3,
+      "tarefa": "Almoço: Meta e indexação do /criar",
+      "ultimo": "Publicou o /criar novo e a página das etiquetas",
+      "atualizado": "2026-11-29T08:25:00+00:00"
     },
     "seo": {
       "estado": "trabalhar",
-      "feitos": 1,
-      "tarefa": "29 nov: página de etiquetas para imprimir e título do /criar",
-      "ultimo": "Página inicial focada em «amigo secreto online»",
-      "atualizado": "2026-11-28T08:35:00+00:00"
+      "feitos": 2,
+      "tarefa": "30 nov: página «Amigo secreto solidário»",
+      "ultimo": "Página de etiquetas e cartões para imprimir",
+      "atualizado": "2026-11-29T08:25:00+00:00"
     },
     "outreach": {
       "estado": "descanso",
@@ -30,10 +30,10 @@
     },
     "analista": {
       "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "29 nov: fecho do rodapé dos emails",
+      "feitos": 0,
+      "tarefa": "KPIs completos de segunda (30 nov)",
       "ultimo": "Teste de contagem: as /ir/amazon/* contam",
-      "atualizado": "2026-11-28T08:35:00+00:00"
+      "atualizado": "2026-11-29T08:25:00+00:00"
     },
     "afiliados": {
       "estado": "descanso",
@@ -44,10 +44,10 @@
     },
     "produto": {
       "estado": "trabalhar",
-      "feitos": 2,
-      "tarefa": "29 nov: tirar 3 ligações sem visitas",
-      "ultimo": "Nota «Chegaste ao máximo de 30» no /criar",
-      "atualizado": "2026-11-28T08:35:00+00:00"
+      "feitos": 1,
+      "tarefa": "30 nov: prazo de encomenda, Amazon acima de 20 € e ideias de 29 nov",
+      "ultimo": "Tirou os botões sem visitas do /r",
+      "atualizado": "2026-11-29T08:25:00+00:00"
     },
     "suporte": {
       "estado": "descanso",
@@ -59,30 +59,26 @@
     "inovacao": {
       "estado": "descanso",
       "feitos": 2,
-      "tarefa": "29 nov: ideias novas e fecho do rodapé",
-      "ultimo": "2 ideias novas e 4 fechos",
-      "atualizado": "2026-11-28T08:35:00+00:00"
+      "tarefa": "Ideias de 30 nov",
+      "ultimo": "2 ideias novas e fecho do rodapé dos emails",
+      "atualizado": "2026-11-29T08:25:00+00:00"
     },
     "qa": {
       "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "29 nov: rever a página de etiquetas",
-      "ultimo": "Aprovou os 3 trabalhos de hoje",
-      "atualizado": "2026-11-28T08:35:00+00:00"
+      "feitos": 2,
+      "tarefa": "Rever o deploy de 30 nov",
+      "ultimo": "Aprovou o /criar, as etiquetas e o /r",
+      "atualizado": "2026-11-29T08:25:00+00:00"
     }
   },
   "estado": {
     "prioridades": [
-      "Título do /criar em «criar sorteio» e página de etiquetas para imprimir",
-      "Tirar as ligações sem visitas e fechar o rodapé dos emails",
-      "Preparar o prazo de encomenda e a Amazon acima de 20 € para 30 nov"
+      "Meta e indexação do /criar, /guias/ e /pistas (almoço)",
+      "Preparar o deploy de 30 nov: prazo, Amazon acima de 20 € e ideias de 29 nov",
+      "2.ª página de notoriedade: amigo secreto solidário (30 nov)"
     ],
     "preciso": "Decidir «Apoia o Sapatinho» e o anúncio pago (até 1 dez).",
     "diario": [
-      {
-        "quando": "2026-11-23T08:00:00+00:00",
-        "texto": "Manhã: recorde a 22 nov com 22 sorteios e 163 convites; semana com 27 sorteios (antes 5). Limite de 55 segundos emails atingido."
-      },
       {
         "quando": "2026-11-23T19:55:00+00:00",
         "texto": "Noite: 10 sorteios hoje (~110 emails, abaixo do alarme); caixas sem novidades; site e API OK."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-11-28T19:58:00+00:00",
         "texto": "Noite: 28 nov com 7 sorteios e 58 convites até agora; total 120 sorteios, 74 % sortearam. Sem alarmes."
+      },
+      {
+        "quando": "2026-11-29T08:25:00+00:00",
+        "texto": "Manhã: /criar com título novo e página de etiquetas para imprimir publicados; 74 sorteios na semana (27 na anterior)."
       }
     ],
     "recados": [
@@ -212,12 +212,12 @@
       }
     ],
     "resultados": {
-      "sorteios_semana": 69,
+      "sorteios_semana": 74,
       "receita_semana": 0,
       "cliques_google_semana": 13,
       "backlinks_publicados": 1,
-      "taxa_sorteio": 74
+      "taxa_sorteio": 75
     },
-    "atualizado": "2026-11-28T19:58:00+00:00"
+    "atualizado": "2026-11-29T08:25:00+00:00"
   }
 }
