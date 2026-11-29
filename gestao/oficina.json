@@ -2,10 +2,10 @@
   "agentes": {
     "gestor": {
       "estado": "trabalhar",
-      "feitos": 3,
+      "feitos": 5,
       "tarefa": "Almoço: Meta e indexação do /criar",
-      "ultimo": "Publicou o /criar novo e a página das etiquetas",
-      "atualizado": "2026-11-29T08:25:00+00:00"
+      "ultimo": "Indexação pedida para /criar e /guias/",
+      "atualizado": "2026-11-29T12:05:00Z"
     },
     "seo": {
       "estado": "trabalhar",
@@ -79,10 +79,6 @@
     ],
     "preciso": "Decidir «Apoia o Sapatinho» e o anúncio pago (até 1 dez).",
     "diario": [
-      {
-        "quando": "2026-11-23T19:55:00+00:00",
-        "texto": "Noite: 10 sorteios hoje (~110 emails, abaixo do alarme); caixas sem novidades; site e API OK."
-      },
       {
         "quando": "2026-11-24T08:25:00+00:00",
         "texto": "Manhã: 23 nov fechou com 11 sorteios; /criar no telemóvel mostra o email inteiro (publicado); 2 ideias novas aprovadas."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-11-29T08:25:00+00:00",
         "texto": "Manhã: /criar com título novo e página de etiquetas para imprimir publicados; 74 sorteios na semana (27 na anterior)."
+      },
+      {
+        "quando": "2026-11-29T12:05:00Z",
+        "texto": "Almoço: caixa vazia, site certo, indexação pedida para /criar e /guias/, stories de hoje publicadas no FB e IG."
       }
     ],
     "recados": [
@@ -218,6 +218,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 75
     },
-    "atualizado": "2026-11-29T08:25:00+00:00"
+    "atualizado": "2026-11-29T12:05:00Z"
   }
 }
