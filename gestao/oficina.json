@@ -3,9 +3,9 @@
     "gestor": {
       "estado": "trabalhar",
       "feitos": 5,
-      "tarefa": "Almoço: Meta e indexação do /criar",
-      "ultimo": "Indexação pedida para /criar e /guias/",
-      "atualizado": "2026-11-29T12:05:00Z"
+      "tarefa": "Segunda: KPIs, deploy da noite e página solidária",
+      "ultimo": "Fecho do dia; alarme do KV resolvido pelo Diogo",
+      "atualizado": "2026-11-29T20:00:00+00:00"
     },
     "seo": {
       "estado": "trabalhar",
@@ -50,11 +50,11 @@
       "atualizado": "2026-11-29T08:25:00+00:00"
     },
     "suporte": {
-      "estado": "descanso",
+      "estado": "trabalhar",
       "feitos": 1,
-      "tarefa": "Vigiar a caixa e o Brevo no almoço",
+      "tarefa": "Confirmar o plano pago do KV no Cloudflare",
       "ultimo": "Caixa sem pedidos de ajuda; site e API certos",
-      "atualizado": "2026-11-28T08:35:00+00:00"
+      "atualizado": "2026-11-29T20:00:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Meta e indexação do /criar, /guias/ e /pistas (almoço)",
-      "Preparar o deploy de 30 nov: prazo, Amazon acima de 20 € e ideias de 29 nov",
-      "2.ª página de notoriedade: amigo secreto solidário (30 nov)"
+      "Deploy da noite (prazo, Amazon acima de 20 €, ideias de 29 nov) e página «Amigo secreto solidário»",
+      "KPIs de segunda, plano da semana do pico e confirmar o plano pago do KV",
+      "Oferecer a página das etiquetas (outreach) e story das etiquetas"
     ],
     "preciso": "Decidir «Apoia o Sapatinho» e o anúncio pago (até 1 dez).",
     "diario": [
-      {
-        "quando": "2026-11-24T08:25:00+00:00",
-        "texto": "Manhã: 23 nov fechou com 11 sorteios; /criar no telemóvel mostra o email inteiro (publicado); 2 ideias novas aprovadas."
-      },
       {
         "quando": "2026-11-24T16:15:00+00:00",
         "texto": "Tarde: 24 nov já vai em 6 sorteios; publicado o «Começar o sorteio» com o nome do grupo na página inicial (qa aprovou)."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-11-29T12:05:00Z",
         "texto": "Almoço: caixa vazia, site certo, indexação pedida para /criar e /guias/, stories de hoje publicadas no FB e IG."
+      },
+      {
+        "quando": "2026-11-29T20:00:00+00:00",
+        "texto": "Noite: aviso do Cloudflare de 50 % do limite do KV; o Diogo passou para o plano pago. Nada por publicar."
       }
     ],
     "recados": [
@@ -218,6 +218,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 75
     },
-    "atualizado": "2026-11-29T12:05:00Z"
+    "atualizado": "2026-11-29T20:00:00+00:00"
   }
 }
