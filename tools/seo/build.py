@@ -489,10 +489,10 @@ def write_404():
 # Ficam fora do sitemap e têm noindex. Sem JavaScript: só meta refresh e um link visível.
 IR = {
     "grupo": ("/", "a página inicial"),                                 # mensagem que quem organiza partilha no grupo (/criar)
-    "sorteio": ("/criar", "criar um sorteio"),                          # «Faz o sorteio dele aqui, grátis» no /r e no /sorteio (texto mudado a 17 nov)
+    "sorteio": ("/criar", "criar um sorteio"),                          # «Faz o sorteio dele aqui, grátis» no /r e no /sorteio: ligação retirada a 29 nov (0 visitas em 25–27 nov), endereço mantido
     "calendario": ("/ideias-de-prendas-amigo-secreto/", "ideias de prendas"),  # lembrete do calendário no /r
     "guia": ("/criar", "criar um sorteio"),                             # botões «Criar sorteio» dentro dos guias
-    "emails": ("/criar", "criar um sorteio"),                           # «cria o sorteio» depois da mensagem para pedir os emails (guia da empresa)
+    "emails": ("/criar", "criar um sorteio"),                           # «cria o sorteio» no guia da empresa: ligação passou a /criar a 29 nov (0 visitas em 25–27 nov), endereço mantido
     "exemplo": ("/criar", "criar um sorteio"),                          # «Criar o meu sorteio» na página /exemplo/
     "org": ("/criar", "criar um sorteio"),                              # «Organizar o sorteio de outro grupo» no /org (15 nov); botão retirado a 18 nov, endereço mantido
     "lembrete": ("/criar", "criar um sorteio"),                         # «Copiar lembrete para o grupo» no /org (17 nov): sem uso (o lembrete mede-se pela taxa no /painel)

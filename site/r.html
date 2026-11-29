@@ -55,7 +55,6 @@
 .amz .row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .amz .row a{font-size:.88rem;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none}
 .amz .aff{font-size:.75rem}
-.again{border-top:1px solid var(--line);padding-top:16px}
 .remind{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direction:column;gap:10px}
 .remind h2{font-size:1.2rem;line-height:1.2;text-align:center;margin:0}
 .remind .btn{text-decoration:none}
@@ -113,7 +112,6 @@ function showResult(o, mailing){
   // Ideias de prenda e convite: construídos com createElement/textContent, nunca com HTML a partir do link.
   app.appendChild(giftBlock(o.l));
   app.appendChild(remindBlock(o));
-  app.appendChild(againLine());
 }
 function validLimit(l){ return (typeof l === "number" && isFinite(l) && Math.floor(l) === l && l > 0) ? l : 0; }
 /* Página de prendas para o limite do grupo. A faixa nunca passa do limite (12 € -> até 10 €), como no email;
@@ -196,15 +194,6 @@ function amazonBlock(l){
   }
   wrap.appendChild(el("p", "note aff", "Links de afiliado: se comprares, o Sapatinho pode receber uma pequena comissão, sem custo extra para ti. Como Associado da Amazon, o Sapatinho recebe por compras qualificadas. Preços aproximados: confirma antes de comprar."));
   return wrap;
-}
-function againLine(){
-  // 17 nov (produto): «Criar outro sorteio» teve 0 cliques em ~120 visitas; só muda o texto (a posição fica).
-  var p = el("p", "note again", "Tens outro grupo? ");
-  var a = el("a", "", "Faz o sorteio dele aqui, grátis");
-  a.href = "/ir/sorteio/";
-  a.rel = "noreferrer"; // o endereço do /r leva o payload: não o passar à página de contagem
-  p.appendChild(a);
-  return p;
 }
 
 /* «Lembra-me de comprar a prenda»: evento de calendário gerado aqui no navegador.
