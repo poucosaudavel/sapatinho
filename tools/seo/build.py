@@ -450,16 +450,18 @@ def patch_home():
 def patch_criar():
     f = f"{SITE}/criar.html"
     h = open(f).read()
-    title = "Sorteio do amigo secreto online, grátis e por email | Sapatinho"
-    desc = "Faz o sorteio do amigo secreto online em dois minutos: nomes, emails, limite da prenda e quem não se pode tirar. Cada pessoa recebe o seu link. Grátis e sem registo."
+    # 29 nov: «criar sorteio de amigo secreto». «Amigo secreto online» e «sorteio amigo secreto» são da página
+    # inicial desde 28 nov; o /criar deixou de usar «online» no título para não competir com ela.
+    title = "Criar sorteio de amigo secreto grátis | Sapatinho"
+    desc = "Cria o sorteio de amigo secreto do teu grupo em dois minutos: nomes, emails, limite da prenda e quem não se pode tirar. Cada um recebe o seu link. Grátis."
     graph = [ORG, WEBSITE, crumbs_ld([("Início", BASE + "/"), ("Criar sorteio", BASE + "/criar")])]
-    newhead = head(title, desc, BASE + "/criar", og_title="Criar um amigo secreto · Sapatinho",
-                   og_desc="Escreve os nomes e os emails, carrega em «Fazer o sorteio e enviar convites» e cada pessoa recebe o convite. Grátis e sem registo.",
+    newhead = head(title, desc, BASE + "/criar", og_title="Criar sorteio de amigo secreto grátis · Sapatinho",
+                   og_desc="Cria o sorteio de amigo secreto: escreve os nomes e os emails, carrega em «Fazer o sorteio e enviar convites» e cada pessoa recebe o convite. Grátis e sem registo.",
                    jsonld={"@context": "https://schema.org", "@graph": graph})
     h = re.sub(r"<head>.*?<style>", "<head>\n" + newhead + "<style>", h, count=1, flags=re.S)
     h = re.sub(r'<header class="top">.*?</header>', HEADER.replace('<a class="nav-cta" href="/criar">Criar sorteio</a>', '<a href="/#entrar">Entrar no sorteio</a>'), h, count=1, flags=re.S)
     h = re.sub(r'<footer class="foot.*?</footer>', FOOTER, h, count=1, flags=re.S)
-    h = h.replace('<div class="eyebrow">Criar sorteio</div>', '<div class="eyebrow">Criar amigo secreto online</div>')
+    h = re.sub(r'<div class="eyebrow">Criar[^<]*</div>', '<div class="eyebrow">Criar sorteio de amigo secreto</div>', h, count=1)
     open(f, "w").write(h)
 
 def patch_private(path, title):
@@ -688,9 +690,11 @@ def build_exemplo():
 
 # Data da última mudança de conteúdo da página inicial (28 nov: título, descrição, bloco «Como funciona» e 1 pergunta).
 HOME_MODIFIED = "2026-11-28"
+# Data da última mudança do /criar (29 nov: título, descrição e og para «criar sorteio de amigo secreto»).
+CRIAR_MODIFIED = "2026-11-29"
 
 def write_sitemap():
-    urls = [("/", "1.0", "weekly", HOME_MODIFIED), ("/criar", "0.9", "monthly", PUBLISHED)]
+    urls = [("/", "1.0", "weekly", HOME_MODIFIED), ("/criar", "0.9", "monthly", CRIAR_MODIFIED)]
     urls += [(f"/{p['slug']}/", "0.8", "monthly", p.get("modified", p.get("date", PUBLISHED))) for p in PAGES]
     urls += [("/guias/", "0.7", "monthly", MODIFIED), ("/privacidade/", "0.3", "yearly", PUBLISHED)]
     body = "\n".join(f"  <url><loc>{BASE}{u}</loc><lastmod>{lm}</lastmod><changefreq>{c}</changefreq><priority>{pr}</priority></url>" for u, pr, c, lm in urls)
