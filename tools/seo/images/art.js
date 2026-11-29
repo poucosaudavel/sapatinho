@@ -638,6 +638,31 @@ function slipper(c, fur) {
 // ------------------------------------------------------------------ cenas
 // Cada cena desenha sobre o fundo e devolve o SVG interior.
 const W1 = 1200, H1 = 675, W2 = 1200, H2 = 800, G1 = 590, G2 = 640;
+// Tesoura e cartão dobrável (página das etiquetas e cartões para imprimir, 29 nov).
+function scissors(s, c) {
+  return g(0, 0, s, 0,
+    `<path d="M0 -6L170 -34L172 -24L4 8Z" fill="${C.mint}"/><path d="M0 6L170 34L172 24L4 -8Z" fill="${C.mint2}"/>` +
+    `<path d="M-6 -4L-40 -30M-6 4L-40 30" stroke="${c}" stroke-width="14" stroke-linecap="round"/>` +
+    `<circle cx="-62" cy="-40" r="26" fill="none" stroke="${c}" stroke-width="13"/><circle cx="-62" cy="40" r="26" fill="none" stroke="${c}" stroke-width="13"/>` +
+    `<circle r="7" fill="${C.ink}"/>`);
+}
+function tentCard(w, h, inner) {
+  // cartão de pé, dobrado ao meio: a face de trás espreita do lado direito
+  return shadow(w * .62) +
+    `<path d="M${-w / 2 + 30} 0L${w / 2 - 10} ${-h + 8}L${w / 2 + 60} 0Z" fill="${C.paper2}"/>` +
+    `<path d="M${-w / 2} 0L${-w / 2 + 40} ${-h}H${w / 2 - 10}L${w / 2 - 50} 0Z" fill="${C.paper}"/>` +
+    `<path d="M${w / 2 - 10} ${-h}L${w / 2 - 50} 0" stroke="${C.line}" stroke-width="4"/>` + (inner || '');
+}
+function flatCard(w, h) {
+  let s = shadow(w * .5);
+  s += `<rect x="${-w / 2}" y="${-h}" width="${w / 2}" height="${h}" fill="${C.paper2}"/><rect x="0" y="${-h}" width="${w / 2}" height="${h}" fill="${C.paper}"/>`;
+  s += `<rect x="${-w / 2}" y="${-h}" width="${w}" height="${h}" fill="none" stroke="${C.mint2}" stroke-width="4" stroke-dasharray="16 12"/>`;
+  s += `<path d="M0 ${-h + 10}V-10" stroke="${C.mint2}" stroke-width="4" stroke-dasharray="3 12" stroke-linecap="round"/>`;
+  s += g(w / 4, -h * .62, 1, 0, star(46, C.gold)) + txt(w / 4, -h * .32, 34, C.ember, 'PARA') + `<rect x="${w / 4 - 90}" y="${-h * .24}" width="180" height="6" rx="3" fill="${C.mint}"/>`;
+  s += g(-w / 4, -h * .55, 1, 0, `<path d="M0 -50L36 0H16L44 38H-44L-16 0H-36Z" fill="${C.leaf}"/><rect x="-8" y="38" width="16" height="18" fill="${C.woodD}"/>`);
+  return s;
+}
+
 const SCENES = {
   'regras-do-amigo-secreto': {
     capa: () => bgDark(W1, H1, 3) +
@@ -992,6 +1017,23 @@ const SCENES = {
       g(960, G2 - 60, 1, 0, padlock(1.1, { c: C.gold })) +
       dashed(`M600 260V380`, C.mint2) +
       sparkles([[380, 330, 14, C.gold, 's'], [830, 340, 14, C.gold], [1100, 120, 12, C.ember]]),
+  },
+  'cartoes-etiquetas-amigo-secreto-imprimir': {
+    capa: () => bgDark(W1, H1, 71) +
+      string(`M120 110Q520 230 900 110`) +
+      string(`M300 152V196`) + g(300, 250, 1, -8, hangTag(110, 120, C.paper, g(0, 18, 1, 0, star(26, C.ember)))) +
+      string(`M500 176V214`) + g(500, 270, 1, 4, hangTag(110, 120, C.goldL, txt(0, 44, 66, C.ink, '?'))) +
+      string(`M700 165V204`) + g(700, 260, 1, 10, hangTag(110, 120, C.paper, g(0, 22, 1, 0, heart(24, C.ember)))) +
+      g(930, G1, 1, 0, tentCard(250, 230, g(-10, -120, 1, 0, star(40, C.gold)) + `<rect x="-70" y="-62" width="110" height="10" rx="5" fill="${C.mint}"/>`)) +
+      g(260, G1, 1, 0, gift({ w: 170, h: 130, c: C.ember, r: C.gold, pat: 'dots' })) +
+      g(600, G1 - 40, 1, -12, scissors(1, C.ember)) +
+      sparkles([[1080, 160, 16, C.gold, 's'], [420, 120, 12], [140, 320, 12], [820, 330, 10]]),
+    dobrar: () => bgLight(W2, H2, 72) +
+      g(500, G2 - 20, 1, 0, flatCard(600, 400)) +
+      arcArrow(700, 300, 350, 300, 130, C.ember) +
+      g(1000, G2, 1, 0, gift({ w: 190, h: 150, c: C.green, r: C.gold })) +
+      string(`M1040 470Q1080 470 1090 510`) + g(1100, 560, 1, 12, hangTag(90, 100, C.paper, g(0, 14, 1, 0, star(20, C.ember)))) +
+      sparkles([[160, 160, 16, C.gold, 's'], [900, 180, 14, C.gold], [1120, 300, 12, C.ember]]),
   },
 };
 

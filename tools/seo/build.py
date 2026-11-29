@@ -101,7 +101,7 @@ HOME_GUIDES = ["ideias-de-prendas-amigo-secreto", "regras-do-amigo-secreto", "co
 FOOTER_GUIDES = HOME_GUIDES + ["prendas-amigo-secreto-ate-10-euros"]
 BYSLUG_F = {p["slug"]: p["short"] for p in PAGES}
 GUIDE_GROUPS = [
-    ("Organizar o amigo secreto", ["regras-do-amigo-secreto", "como-fazer-sorteio-amigo-secreto", "roleta-amigo-secreto", "pistas-e-mensagens-amigo-secreto", "troca-de-prendas-natal"]),
+    ("Organizar o amigo secreto", ["regras-do-amigo-secreto", "como-fazer-sorteio-amigo-secreto", "roleta-amigo-secreto", "pistas-e-mensagens-amigo-secreto", "cartoes-etiquetas-amigo-secreto-imprimir", "troca-de-prendas-natal"]),
     ("Prendas por preço", ["prendas-amigo-secreto-ate-5-euros", "prendas-amigo-secreto-ate-10-euros", "prendas-amigo-secreto-ate-15-euros", "prendas-amigo-secreto-ate-20-euros", "amigo-secreto-black-friday"]),
     ("Prendas por pessoa", ["ideias-de-prendas-amigo-secreto", "prendas-amigo-secreto-homem", "prendas-amigo-secreto-mulher", "prendas-amigo-secreto-colegas", "prendas-amigo-secreto-familia", "prendas-engracadas-amigo-secreto", "prendas-ultima-hora-amigo-secreto"]),
     ("Situações especiais", ["amigo-secreto-na-empresa", "amigo-secreto-a-distancia", "amigo-secreto-criancas", "como-funciona-o-sapatinho-privacidade"]),
@@ -263,7 +263,7 @@ def build_guide(p):
     if p.get("faq"):
         graph.append(faq_ld(p["faq"]))
     h = head(p["title"], p["description"], url, og_title=p["h1"], og_type="article",
-             jsonld={"@context": "https://schema.org", "@graph": graph}, og_image=og)
+             jsonld={"@context": "https://schema.org", "@graph": graph}, og_image=og, extra=p.get("extra_head", ""))
     body, has_aff = affiliate(add_quick(p, add_figures(p, p["body"])), p.get("amz_max"))
     if has_aff:
         body = AFF_NOTE + "\n" + body
@@ -283,7 +283,8 @@ def build_guide(p):
     </article>
     <nav class="related" aria-label="Outros guias">{rel}</nav>"""
     os.makedirs(f"{SITE}/{p['slug']}", exist_ok=True)
-    open(f"{SITE}/{p['slug']}/index.html", "w").write(page_shell(h, main))
+    # extra_head / scripts: CSS e JS próprios de uma página (ficheiros do site, nada inline; 29 nov, etiquetas para imprimir)
+    open(f"{SITE}/{p['slug']}/index.html", "w").write(page_shell(h, main, p.get("scripts", "")))
 
 PRIVACY_BODY = """
 <p>Esta política explica que dados pessoais o Sapatinho trata, para quê e durante quanto tempo. O Sapatinho foi pensado para guardar o mínimo possível.</p>
