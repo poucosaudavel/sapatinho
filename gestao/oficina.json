@@ -2,87 +2,83 @@
   "agentes": {
     "gestor": {
       "estado": "trabalhar",
-      "feitos": 5,
-      "tarefa": "Segunda: KPIs, deploy da noite e página solidária",
-      "ultimo": "Fecho do dia; alarme do KV resolvido pelo Diogo",
-      "atualizado": "2026-11-29T20:00:00+00:00"
+      "feitos": 3,
+      "tarefa": "Almoço: indexação da página solidária, Meta e plano pago do KV",
+      "ultimo": "Publicou o deploy do pico: prazo, Amazon acima de 20 €, página solidária",
+      "atualizado": "2026-11-30T08:20:00+00:00"
     },
     "seo": {
-      "estado": "trabalhar",
-      "feitos": 2,
-      "tarefa": "30 nov: página «Amigo secreto solidário»",
-      "ultimo": "Página de etiquetas e cartões para imprimir",
-      "atualizado": "2026-11-29T08:25:00+00:00"
-    },
-    "outreach": {
-      "estado": "descanso",
-      "feitos": 0,
-      "tarefa": "1–4 dez: lembretes",
-      "ultimo": "2 contactos novos (MoneyLab, Edukar)",
-      "atualizado": "2026-11-28T08:35:00+00:00"
-    },
-    "social-media": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Almoço: ver as stories do Instagram das 9:00",
+      "tarefa": "1 dez: revisão de preços em todos os guias",
+      "ultimo": "Página «Amigo secreto solidário» publicada",
+      "atualizado": "2026-11-30T08:20:00+00:00"
+    },
+    "outreach": {
+      "estado": "trabalhar",
+      "feitos": 0,
+      "tarefa": "Tarde: oferecer as páginas de etiquetas e solidário",
+      "ultimo": "2 contactos novos (MoneyLab, Edukar)",
+      "atualizado": "2026-11-30T08:20:00+00:00"
+    },
+    "social-media": {
+      "estado": "trabalhar",
+      "feitos": 0,
+      "tarefa": "Almoço: stories das etiquetas e da página solidária",
       "ultimo": "Calendário completo até 20 dez, sem erros",
-      "atualizado": "2026-11-28T08:35:00+00:00"
+      "atualizado": "2026-11-30T08:20:00+00:00"
     },
     "analista": {
       "estado": "descanso",
-      "feitos": 0,
-      "tarefa": "KPIs completos de segunda (30 nov)",
-      "ultimo": "Teste de contagem: as /ir/amazon/* contam",
-      "atualizado": "2026-11-29T08:25:00+00:00"
+      "feitos": 1,
+      "tarefa": "Quinta 3 dez: KPIs completos",
+      "ultimo": "KPIs de segunda: 89 sorteios na semana (+230 %)",
+      "atualizado": "2026-11-30T08:20:00+00:00"
     },
     "afiliados": {
       "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "30 nov: prendas da Amazon no /r acima de 20 €",
-      "ultimo": "Filtro de 15 € no «Gorro ou luvas»; 279 links certos",
-      "atualizado": "2026-11-28T08:35:00+00:00"
+      "feitos": 0,
+      "tarefa": "Quarta 2 dez: links partidos e termos novos do /r",
+      "ultimo": "Amazon no /r para todos os limites (com o produto)",
+      "atualizado": "2026-11-30T08:20:00+00:00"
     },
     "produto": {
       "estado": "trabalhar",
-      "feitos": 1,
-      "tarefa": "30 nov: prazo de encomenda, Amazon acima de 20 € e ideias de 29 nov",
-      "ultimo": "Tirou os botões sem visitas do /r",
-      "atualizado": "2026-11-29T08:25:00+00:00"
+      "feitos": 4,
+      "tarefa": "1 dez: número real na inicial e lembrete da /org com link",
+      "ultimo": "Prazo de encomenda, Amazon acima de 20 €, ajuda «não recebi» e etiquetas no /r",
+      "atualizado": "2026-11-30T08:20:00+00:00"
     },
     "suporte": {
       "estado": "trabalhar",
-      "feitos": 1,
-      "tarefa": "Confirmar o plano pago do KV no Cloudflare",
-      "ultimo": "Caixa sem pedidos de ajuda; site e API certos",
-      "atualizado": "2026-11-29T20:00:00+00:00"
+      "feitos": 0,
+      "tarefa": "Almoço: confirmar o plano pago do KV e caixa",
+      "ultimo": "Caixa sem pedidos de ajuda",
+      "atualizado": "2026-11-30T08:20:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
       "feitos": 2,
-      "tarefa": "Ideias de 30 nov",
-      "ultimo": "2 ideias novas e fecho do rodapé dos emails",
-      "atualizado": "2026-11-29T08:25:00+00:00"
+      "tarefa": "Ideias de 1 dez e fecho do «Mais de 30»",
+      "ultimo": "2 ideias novas e fecho do link de organizador",
+      "atualizado": "2026-11-30T08:20:00+00:00"
     },
     "qa": {
       "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "Rever o deploy de 30 nov",
-      "ultimo": "Aprovou o /criar, as etiquetas e o /r",
-      "atualizado": "2026-11-29T08:25:00+00:00"
+      "feitos": 1,
+      "tarefa": "1 dez: rever as ideias de 30 nov",
+      "ultimo": "Aprovou o deploy de 30 nov (com 3 reparos feitos)",
+      "atualizado": "2026-11-30T08:20:00+00:00"
     }
   },
   "estado": {
     "prioridades": [
-      "Deploy da noite (prazo, Amazon acima de 20 €, ideias de 29 nov) e página «Amigo secreto solidário»",
-      "KPIs de segunda, plano da semana do pico e confirmar o plano pago do KV",
-      "Oferecer a página das etiquetas (outreach) e story das etiquetas"
+      "Indexação da página solidária, Meta (stories etiquetas e solidário) e plano pago do KV",
+      "Número real na inicial e lembrete da /org com link (produto + qa, 1 dez)",
+      "Vigiar o /painel e o Brevo no pico; medir o deploy de hoje (1–3 dez)"
     ],
-    "preciso": "Decidir «Apoia o Sapatinho» e o anúncio pago (até 1 dez).",
+    "preciso": "Decidir «Apoia o Sapatinho» até 1 dez (sem resposta, fecha sem fazer).",
     "diario": [
-      {
-        "quando": "2026-11-24T16:15:00+00:00",
-        "texto": "Tarde: 24 nov já vai em 6 sorteios; publicado o «Começar o sorteio» com o nome do grupo na página inicial (qa aprovou)."
-      },
       {
         "quando": "2026-11-24T20:00:00+00:00",
         "texto": "Noite: 8 sorteios hoje (~126 emails), caixa e site sem novidades."
@@ -158,66 +154,49 @@
       {
         "quando": "2026-11-29T20:00:00+00:00",
         "texto": "Noite: aviso do Cloudflare de 50 % do limite do KV; o Diogo passou para o plano pago. Nada por publicar."
+      },
+      {
+        "quando": "2026-11-30T08:20:00+00:00",
+        "texto": "Manhã: 89 sorteios na semana (+230 %). Publicado o pacote do pico: prazo de encomenda e Amazon para todos os limites no /r, ajuda «não recebi», etiquetas e pistas, página solidária."
       }
     ],
     "recados": [
-      {
-        "quando": "2026-11-12T08:00:00Z",
-        "de": "analista",
-        "para": "seo",
-        "texto": "Homem, até 10 € e até 15 €: impressões sem cliques",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-11-13T09:15:00Z",
-        "de": "inovacao",
-        "para": "afiliados",
-        "texto": "Amazon direta no /r com sapatinhores-21",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-11-13T09:15:00Z",
-        "de": "gestor",
-        "para": "social-media",
-        "texto": "Trocar a tag da Amazon nas stories de 12–20 dez",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-11-14T08:45:00Z",
-        "de": "inovacao",
-        "para": "gestor",
-        "texto": "Frase do início quebrava a regra de privacidade",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-11-19T07:55:00+00:00",
-        "de": "inovacao",
-        "para": "gestor",
-        "texto": "Ideia do rodapé dos emails precisa do «sim» do Diogo à API",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-11-20",
-        "de": "inovacao",
-        "para": "gestor",
-        "texto": "Ideia do post no LinkedIn do Diogo (depende dele)",
-        "estado": "entregue"
-      },
       {
         "quando": "2026-11-26",
         "de": "analista",
         "para": "seo",
         "texto": "Páginas de prendas sem impressões desde 10–11 nov; 7 cliques na semana, todos na inicial.",
         "estado": "entregue"
+      },
+      {
+        "quando": "2026-11-30T08:20:00Z",
+        "de": "seo",
+        "para": "social-media",
+        "texto": "Página nova /amigo-secreto-solidario/ para divulgar",
+        "estado": "novo"
+      },
+      {
+        "quando": "2026-11-30T08:20:00Z",
+        "de": "analista",
+        "para": "seo",
+        "texto": "Páginas de prendas a 0 impressões no Google há ~3 semanas",
+        "estado": "novo"
+      },
+      {
+        "quando": "2026-11-30T08:20:00Z",
+        "de": "analista",
+        "para": "afiliados",
+        "texto": "Amazon: 72 cliques em novembro, 0 pedidos",
+        "estado": "novo"
       }
     ],
     "resultados": {
-      "sorteios_semana": 74,
+      "sorteios_semana": 89,
       "receita_semana": 0,
-      "cliques_google_semana": 13,
+      "cliques_google_semana": 17,
       "backlinks_publicados": 1,
-      "taxa_sorteio": 75
+      "taxa_sorteio": 81
     },
-    "atualizado": "2026-11-29T20:00:00+00:00"
+    "atualizado": "2026-11-30T08:20:00+00:00"
   }
 }
