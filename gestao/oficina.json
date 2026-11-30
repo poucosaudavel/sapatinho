@@ -1,11 +1,11 @@
 {
   "agentes": {
     "gestor": {
-      "estado": "trabalhar",
+      "estado": "descanso",
       "feitos": 3,
-      "tarefa": "Almoço: indexação da página solidária, Meta e plano pago do KV",
-      "ultimo": "Publicou o deploy do pico: prazo, Amazon acima de 20 €, página solidária",
-      "atualizado": "2026-11-30T08:20:00+00:00"
+      "tarefa": "Amanhã 7:44: relatório, Meta, outreach, número real na inicial",
+      "ultimo": "Noite: caixa, site e API verificados; 1 pedido de ajuda respondido",
+      "atualizado": "2026-11-30T20:00:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -50,11 +50,11 @@
       "atualizado": "2026-11-30T08:20:00+00:00"
     },
     "suporte": {
-      "estado": "trabalhar",
-      "feitos": 0,
-      "tarefa": "Almoço: confirmar o plano pago do KV e caixa",
-      "ultimo": "Caixa sem pedidos de ajuda",
-      "atualizado": "2026-11-30T08:20:00+00:00"
+      "estado": "descanso",
+      "feitos": 1,
+      "tarefa": "1 dez: caixa e plano pago do KV no Cloudflare",
+      "ultimo": "Respondeu a um organizador com um amigo sem convite («Copiar link»)",
+      "atualizado": "2026-11-30T20:00:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Meta (stories etiquetas e solidário) e plano pago do KV (tarde); indexação da página solidária pedida",
-      "Número real na inicial e lembrete da /org com link (produto + qa, 1 dez)",
-      "Vigiar o /painel e o Brevo no pico; medir o deploy de hoje (1–3 dez)"
+      "Meta: stories das etiquetas e da página solidária; outreach das 2 páginas novas (atrasados de 30 nov)",
+      "Número real na inicial e lembrete da /org com link (produto + qa); data do lembrete do /r alinhada com o prazo",
+      "Plano pago do KV confirmado no Cloudflare; vigiar /painel e Brevo no pico; medir o deploy de 30 nov"
     ],
-    "preciso": "Escolher o Chrome do PC para as tarefas agendadas (há 2 ligados à conta).",
+    "preciso": "Ligar um meio de pagamento (Stripe ou PayPal) no Buy Me a Coffee: até lá a página só mostra «Follow».",
     "diario": [
-      {
-        "quando": "2026-11-25T11:58:00+00:00",
-        "texto": "Almoço: 25 nov já com 7 sorteios; segundos emails a sair com o limite novo; caixa e site sem novidades."
-      },
       {
         "quando": "2026-11-25T12:00:00+00:00",
         "texto": "Almoço: modo 1 email aos 80 % do limite (pedido do Diogo) publicado na API e no site."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-11-30T15:55:00+00:00",
         "texto": "Tarde: site e API a funcionar; Chrome por escolher (2 ligados), caixa e Meta ficam para depois."
+      },
+      {
+        "quando": "2026-11-30T20:00:00+00:00",
+        "texto": "Noite: Chrome voltou; 1 pedido de ajuda respondido; site e API ok; Buy Me a Coffee ainda sem pagamentos."
       }
     ],
     "recados": [
@@ -197,6 +197,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 81
     },
-    "atualizado": "2026-11-30T15:55:00+00:00"
+    "atualizado": "2026-11-30T20:00:00+00:00"
   }
 }
