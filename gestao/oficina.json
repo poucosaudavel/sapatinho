@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Indexação da página solidária, Meta (stories etiquetas e solidário) e plano pago do KV",
+      "Meta (stories etiquetas e solidário) e plano pago do KV (tarde); indexação da página solidária pedida",
       "Número real na inicial e lembrete da /org com link (produto + qa, 1 dez)",
       "Vigiar o /painel e o Brevo no pico; medir o deploy de hoje (1–3 dez)"
     ],
-    "preciso": "Decidir «Apoia o Sapatinho» até 1 dez (sem resposta, fecha sem fazer).",
+    "preciso": "Stripe/Buy Me a Coffee: completar o método de pagamento (a página ainda só mostra «Follow»).",
     "diario": [
-      {
-        "quando": "2026-11-24T20:00:00+00:00",
-        "texto": "Noite: 8 sorteios hoje (~126 emails), caixa e site sem novidades."
-      },
       {
         "quando": "2026-11-25T08:35:00+00:00",
         "texto": "Manhã: plano B da quota publicado no /criar; 24 nov 11 sorteios; Google ainda sem recuperação; 6 emails de backlinks; Black Friday no /r aprovada"
@@ -158,6 +154,10 @@
       {
         "quando": "2026-11-30T08:20:00+00:00",
         "texto": "Manhã: 89 sorteios na semana (+230 %). Publicado o pacote do pico: prazo de encomenda e Amazon para todos os limites no /r, ajuda «não recebi», etiquetas e pistas, página solidária."
+      },
+      {
+        "quando": "2026-11-30T12:02:00+00:00",
+        "texto": "Almoço: caixa e site sem novidades; indexação pedida para a página solidária e para as regras."
       }
     ],
     "recados": [
