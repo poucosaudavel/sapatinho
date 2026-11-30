@@ -80,6 +80,8 @@ body="""
 <p>Para famílias espalhadas pelo país ou pelo estrangeiro: o sorteio faz-se por email e a revelação por videochamada. Temos um <a href="/amigo-secreto-a-distancia/">guia para o amigo secreto à distância</a>.</p>
 <h3>Grupos separados para adultos e crianças</h3>
 <p>Em famílias grandes, dois sorteios diferentes evitam que um adulto tenha de escolher uma prenda para uma criança que mal conhece, e vice-versa. Explicamos como adaptar as regras no <a href="/amigo-secreto-criancas/">amigo secreto com crianças</a>.</p>
+<h3>Amigo secreto solidário</h3>
+<p>O grupo combina ajudar também uma causa: parte do valor em donativo, uma recolha de bens para uma instituição, ou prendas feitas à mão ou em segunda mão. Vê as seis formas e as regras para combinar no <a href="/amigo-secreto-solidario/">amigo secreto solidário</a>.</p>
 
 <h2 id="erros">Erros comuns a evitar</h2>
 <ul>
@@ -2335,6 +2337,106 @@ faq=[
 related=["pistas-e-mensagens-amigo-secreto", "regras-do-amigo-secreto", "troca-de-prendas-natal"],
 ))
 
+# ---------------------------------------------------------------- amigo secreto solidário
+# Página de notoriedade sem links de venda (pedido do Diogo de 27 nov; 30 nov).
+PAGES.append(dict(
+slug="amigo-secreto-solidario",
+date="2026-11-30",
+nav="Amigo secreto solidário",
+short="Amigo secreto solidário",
+card="Prenda mais donativo, recolha para uma instituição, prendas feitas à mão ou em segunda mão: seis formas e as regras para combinar.",
+title="Amigo secreto solidário: 6 formas de ajudar uma causa | Sapatinho",
+h1="Amigo secreto solidário: como fazer e ideias para o grupo",
+dek="Seis formas de juntar um lado solidário ao amigo secreto, sem perder a graça do segredo: da prenda com donativo à recolha para uma instituição da tua zona. Com regras para o grupo combinar e ideias por limite.",
+description="Como fazer um amigo secreto solidário: prenda e donativo, recolha de bens para uma instituição, prendas feitas à mão ou em segunda mão. Regras e ideias por limite.",
+body="""
+<p class="lead-answer"><strong>Um amigo secreto solidário</strong> é um amigo secreto normal, com sorteio, limite e segredo até à troca, em que o grupo combina ajudar também uma causa. Pode ser uma prenda mais pequena e o resto em donativo, uma recolha de bens para uma instituição da tua zona, ou prendas feitas à mão, em segunda mão ou em tempo. O que conta é o grupo escolher a forma antes do sorteio e pôr a regra por escrito.</p>
+
+<nav class="toc" aria-label="Neste guia"><b>Neste guia</b><ol>
+<li><a href="#formas">Seis formas de fazer um amigo secreto solidário</a></li>
+<li><a href="#combinar">Regras para o grupo combinar</a></li>
+<li><a href="#por-limite">Ideias por limite</a></li>
+<li><a href="#causa">Como escolher a causa</a></li>
+<li><a href="#sorteio">Como fazer o sorteio</a></li>
+<li><a href="#perguntas">Perguntas frequentes</a></li>
+</ol></nav>
+
+<h2 id="formas">Seis formas de fazer um amigo secreto solidário</h2>
+<h3>1. Prenda mais pequena e o resto em donativo</h3>
+<p>O grupo mantém o limite de sempre, mas parte do valor vai para uma causa. Por exemplo, com um limite de 20 €, cada pessoa gasta metade na prenda e junta a outra metade ao donativo do grupo. A prenda continua a ser secreta; o donativo é de todos e pode ser anunciado no dia da troca.</p>
+<h3>2. Prenda acompanhada de um donativo em nome da pessoa</h3>
+<p>Cada pessoa oferece uma prenda simbólica (um postal, um doce, uma vela) e um donativo feito em nome de quem lhe saiu, para uma causa de que essa pessoa goste. Funciona bem quando conheces os gostos do teu amigo secreto: um amante de animais recebe um donativo para uma associação de proteção animal, por exemplo.</p>
+<h3>3. Recolha de bens para uma instituição</h3>
+<p>Além da prenda, cada pessoa leva um saco com bens para uma instituição: alimentos que não se estragam, produtos de higiene, roupa quente, brinquedos ou livros. No fim da troca, o grupo entrega tudo junto, por exemplo a um banco alimentar ou a um centro de acolhimento da tua zona. Pergunta antes à instituição o que lhe faz falta, porque nem todas aceitam tudo.</p>
+<h3>4. Prendas feitas à mão</h3>
+<p>Bolachas, compota, um cachecol de tricô, um desenho emoldurado, uma vela caseira. O lado solidário está no tempo que cada um dedica à prenda e no dinheiro que o grupo poupa e pode doar. Também dá para comprar os materiais ou as prendas em lojas de instituições que vendem trabalhos feitos pelos seus utentes.</p>
+<h3>5. Troca de tempo e de serviços</h3>
+<p>Em vez de um objeto, cada pessoa oferece um vale escrito à mão: «um jantar feito por mim», «uma tarde a tratar do teu jardim», «uma aula de guitarra», «uma noite a tomar conta dos miúdos». É grátis, é pessoal e fica na memória. Combina-se um prazo para usar o vale, para não ficar esquecido.</p>
+<h3>6. Prendas em segunda mão</h3>
+<p>Um livro de que gostaste, um jogo de tabuleiro completo, uma peça de roupa quase nova, um disco. Dá uma segunda vida a coisas que já existem e o grupo pode doar o que pouparia em prendas novas. A regra de ouro: a prenda tem de estar em bom estado e ser algo que gostarias de receber.</p>
+
+<h2 id="combinar">Regras para o grupo combinar</h2>
+<p>As regras normais do amigo secreto continuam a valer: sorteio, limite e segredo até à troca (estão todas nas <a href="/regras-do-amigo-secreto/">regras do amigo secreto</a>). O lado solidário pede só mais umas decisões, tomadas antes do sorteio:</p>
+<ul>
+<li><strong>Escolher uma só forma.</strong> Misturar formas (uns dão donativo, outros prenda cara) cria comparações. Escolham uma das seis e apliquem-na a todos.</li>
+<li><strong>Dizer o valor por escrito.</strong> Por exemplo: «10 € de prenda e 10 € para o donativo do grupo». Assim ninguém fica sem saber quanto deve gastar.</li>
+<li><strong>Participação voluntária.</strong> Quem não pode ou não quer contribuir para a causa entra só com a prenda, sem explicações. O donativo nunca deve ser uma obrigação.</li>
+<li><strong>Uma pessoa responsável pelo donativo.</strong> Se o grupo junta dinheiro, uma pessoa trata de o entregar à instituição e mostra o comprovativo ao grupo. Outra hipótese, mais simples: cada pessoa faz o donativo diretamente à instituição e diz só que já está feito.</li>
+<li><strong>Escolher a causa em conjunto.</strong> Uma votação rápida no grupo evita que alguém sinta que está a apoiar algo com que não concorda.</li>
+<li><strong>Combinar a data de entrega.</strong> Se houver recolha de bens, marquem o dia da entrega à instituição logo a seguir à troca, para os sacos não ficarem esquecidos num canto.</li>
+</ul>
+<p>Num grupo de trabalho, a participação voluntária e um limite igual para todos são ainda mais importantes. Há mais dicas no guia do <a href="/amigo-secreto-na-empresa/">amigo secreto na empresa</a>.</p>
+
+<h2 id="por-limite">Ideias por limite</h2>
+<h3>Sem gastar dinheiro</h3>
+<ul>
+<li>Um vale de tempo: um jantar, uma tarde de ajuda nas mudanças, uma aula do que sabes fazer.</li>
+<li>Um livro teu, em bom estado, com uma dedicatória na primeira página.</li>
+<li>Uma receita de família escrita à mão, com os ingredientes já medidos num frasco.</li>
+<li>Uma prenda feita à mão com materiais que já tens em casa.</li>
+</ul>
+<h3>Até 5 €</h3>
+<ul>
+<li>Bolachas ou compota caseira num frasco reaproveitado, e o que sobra do limite fica para a recolha do grupo.</li>
+<li>Um postal escrito à mão e um donativo pequeno em nome da pessoa.</li>
+<li>Uma planta feita a partir de uma estaca de uma planta tua, num vaso simples.</li>
+</ul>
+<h3>Até 10 €</h3>
+<ul>
+<li>Metade em prenda (um doce, uma vela, um caderno) e metade em donativo para a causa do grupo.</li>
+<li>Uma prenda comprada numa loja de uma instituição, com trabalhos feitos pelos seus utentes.</li>
+<li>Um saco de bens para a recolha (alimentos, produtos de higiene) mais uma prenda simbólica feita por ti.</li>
+</ul>
+<h3>Até 20 €</h3>
+<ul>
+<li>Um donativo em nome da pessoa para uma causa de que ela goste, com um postal a explicar porque a escolheste.</li>
+<li>Um jogo de tabuleiro em segunda mão completo, e o que poupaste vai para o donativo do grupo.</li>
+<li>Um cabaz feito por ti com produtos de pequenos produtores da tua zona.</li>
+</ul>
+<p>Se o grupo preferir um amigo secreto normal, sem lado solidário, as <a href="/ideias-de-prendas-amigo-secreto/">ideias de prendas para o amigo secreto</a> estão organizadas por preço e por pessoa.</p>
+
+<h2 id="causa">Como escolher a causa</h2>
+<ul>
+<li><strong>Perto de vocês.</strong> Uma instituição da vossa zona, da escola dos miúdos ou do bairro do escritório torna a ajuda mais concreta e facilita a entrega de bens.</li>
+<li><strong>Ligada ao grupo.</strong> Um grupo de amigos que gosta de animais pode escolher uma associação de proteção animal; uma família com avós pode escolher um lar ou um centro de dia.</li>
+<li><strong>Que aceite o que vão dar.</strong> Antes de começarem a recolha, confirmem com a instituição o que precisa e em que dias recebe.</li>
+<li><strong>Que conheçam.</strong> Prefiram instituições que alguém do grupo já conhece ou que tenham a informação de contacto e de donativos publicada de forma clara.</li>
+</ul>
+
+<h2 id="sorteio">Como fazer o sorteio</h2>
+<p>O sorteio é igual ao de um amigo secreto normal. No <a href="/criar">Sapatinho</a>, quem organiza escreve os nomes e os emails de cada pessoa, o limite e a data da troca, e cada pessoa recebe por email quem lhe saiu. É grátis e não precisa de registo. A página de quem organiza não mostra quem tirou quem.</p>
+<p>Uma dica: na mensagem do grupo, antes do sorteio, explica a forma solidária que escolheram e o valor da prenda e do donativo. Assim, quando o email chegar, toda a gente já sabe o que combinaram. Há outras formas de sortear, com papelinhos ou por mensagem, em <a href="/como-fazer-sorteio-amigo-secreto/">como fazer o sorteio do amigo secreto</a>.</p>
+""",
+faq=[
+("O que é um amigo secreto solidário?", "É um amigo secreto com sorteio, limite e segredo, em que o grupo combina ajudar também uma causa: parte do valor em donativo, uma recolha de bens para uma instituição, ou prendas feitas à mão, em segunda mão ou em tempo."),
+("Como se divide o valor entre a prenda e o donativo?", "O grupo decide antes do sorteio e põe a regra por escrito. Uma forma simples é manter o limite de sempre e dividir ao meio: metade na prenda, metade no donativo."),
+("Toda a gente tem de dar um donativo?", "Não. O lado solidário deve ser voluntário. Quem não pode ou não quer contribuir participa só com a prenda."),
+("Que bens se podem levar numa recolha para uma instituição?", "Depende da instituição. Alimentos que não se estragam, produtos de higiene, roupa quente, brinquedos e livros são comuns, mas pergunta sempre antes o que lhes faz falta."),
+("Como se faz o sorteio de um amigo secreto solidário?", "Como num amigo secreto normal. No Sapatinho, quem organiza escreve os nomes e os emails e cada pessoa recebe por email quem lhe saiu. É grátis."),
+],
+related=["regras-do-amigo-secreto", "troca-de-prendas-natal", "amigo-secreto-na-empresa"],
+))
+
 IMAGES = {
 "regras-do-amigo-secreto": dict(
     cover="Ilustração de uma prancheta com uma lista de verificação, rodeada de caixas de prenda e um sapatinho de Natal pendurado",
@@ -2400,6 +2502,9 @@ IMAGES = {
 "cartoes-etiquetas-amigo-secreto-imprimir": dict(
     cover="Ilustração de três etiquetas de prenda penduradas por um cordel, um cartão dobrado com uma estrela, uma tesoura e uma prenda",
     figures=[dict(file="dobrar", after="como-imprimir", alt="Um cartão aberto com uma árvore de Natal atrás e uma estrela na frente, com uma seta a mostrar a dobra ao meio, ao lado de uma prenda com etiqueta")]),
+"amigo-secreto-solidario": dict(
+    cover="Ilustração de uma caixa de recolha com um coração, cheia de frascos e um livro, ao lado de uma prenda e de um cachecol",
+    figures=[dict(file="formas", after="formas", alt="Formas de amigo secreto solidário: uma prenda pequena com um coração, um frasco de compota caseira, um livro em segunda mão e um vale de tempo")]),
 "como-funciona-o-sapatinho-privacidade": dict(
     cover="Ilustração de um envelope fechado com um cadeado, uma chave e um endereço de link do sorteio",
     figures=[dict(file="link", after="link", alt="Um endereço de link do sorteio com cadeado por cima de um envelope selado, entre uma chave e um cadeado")]),

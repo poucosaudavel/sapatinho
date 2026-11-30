@@ -663,6 +663,16 @@ function flatCard(w, h) {
   return s;
 }
 
+// Caixa de recolha com coração (página do amigo secreto solidário, 30 nov).
+function donationBox(w, h, inner) {
+  // inner: o que espreita por cima da caixa (frascos, livro), desenhado antes da frente
+  return shadow(w * .62) + (inner || '') +
+    `<path d="M${-w / 2} ${-h}H${w / 2}L${w / 2 - 12} 0H${-w / 2 + 12}Z" fill="${C.wood}"/>` +
+    `<path d="M${w * .18} ${-h}H${w / 2}L${w / 2 - 12} 0H${w * .18 - 4}Z" fill="#000" opacity=".1"/>` +
+    `<rect x="${-w / 2 - 10}" y="${-h - 4}" width="${w + 20}" height="22" rx="4" fill="${C.woodD}"/>` +
+    g(0, -h * .45, 1, 0, heart(h * .26, C.ember));
+}
+
 const SCENES = {
   'regras-do-amigo-secreto': {
     capa: () => bgDark(W1, H1, 3) +
@@ -1034,6 +1044,24 @@ const SCENES = {
       g(1000, G2, 1, 0, gift({ w: 190, h: 150, c: C.green, r: C.gold })) +
       string(`M1040 470Q1080 470 1090 510`) + g(1100, 560, 1, 12, hangTag(90, 100, C.paper, g(0, 14, 1, 0, star(20, C.ember)))) +
       sparkles([[160, 160, 16, C.gold, 's'], [900, 180, 14, C.gold], [1120, 300, 12, C.ember]]),
+  },
+  'amigo-secreto-solidario': {
+    capa: () => bgDark(W1, H1, 73) +
+      g(600, G1, 1, 0, donationBox(330, 220,
+        g(-90, -200, 1, -6, jar({ fill: C.ember, lid: C.gold, label: '' })) +
+        g(10, -205, 1, 4, jar({ fill: C.goldL, lid: C.green, label: '' })) +
+        g(110, -210, 1, 14, book(90, 130, C.green)))) +
+      g(250, G1, 1, 0, gift({ w: 180, h: 140, c: C.ember, r: C.gold, pat: 'dots' })) +
+      g(960, G1, .9, 0, scarf(C.green, C.paper)) +
+      string(`M330 420Q350 380 380 370`) + g(395, 360, 1, 10, hangTag(80, 90, C.paper, g(0, 12, 1, 0, heart(18, C.ember)))) +
+      sparkles([[1080, 150, 16, C.gold, 's'], [140, 160, 14, C.gold], [460, 110, 12], [780, 130, 12, C.ember], [880, 300, 10]]),
+    formas: () => bgLight(W2, H2, 74) +
+      g(190, G2, 1, 0, gift({ w: 170, h: 130, c: C.green, r: C.gold })) +
+      string(`M240 470Q270 450 280 430`, C.mint2) + g(290, 410, 1, 12, hangTag(80, 90, C.goldL, g(0, 12, 1, 0, heart(18, C.ember)))) +
+      g(450, G2, 1.1, 0, jar({ fill: C.ember, lid: C.gold, label: '' })) +
+      g(690, G2, 1, 0, bookStack([[200, 50, C.blue], [180, 44, C.ember, 8], [190, 46, C.green, -6]])) +
+      g(990, G2, 1, -4, voucher(300, 150, { c: C.ember, label: 'VALE', sub: 'um jantar' })) +
+      sparkles([[160, 180, 16, C.gold, 's'], [600, 220, 14, C.gold], [1100, 300, 12, C.ember], [860, 160, 12]]),
   },
 };
 
