@@ -146,7 +146,8 @@ function giftBlock(o){
   box.appendChild(afterBlock());
   return box;
 }
-/* Pesquisas da Amazon para o limite do grupo: escalões 5, 10, 15 e 20 € (como os botões), 30 € (21 a 30 €) e 50 € (31 a 50 €).
+/* Pesquisas da Amazon para o limite do grupo, sempre arredondado para baixo (nunca passa o limite):
+   5 (até 9 €), 10 (10–14), 15 (15–19), 20 (20–29), 30 (30–49) e 50 (50 €).
    Sem limite ou acima de 50 €: «Escolhe o preço» com 3 pesquisas (até 15, 30 e 50 €) em /ir/amazon/livre/ate-<N>/.
    Termos fixos por escalão. Cada pesquisa passa por um endereço de contagem fixo /ir/amazon/ate-<escalão>/<termo>/
    (gerado em tools/seo/build.py com o destino já escrito; o total por escalão soma-se pelo prefixo). O link leva
@@ -164,7 +165,7 @@ var AMZ_FREE = [15, 30, 50];
 function amazonTier(l){
   var n = validLimit(l);
   if (!n || n > 50) return 0;
-  return n < 10 ? 5 : n < 15 ? 10 : n < 20 ? 15 : n <= 20 ? 20 : n <= 30 ? 30 : 50;
+  return n < 10 ? 5 : n < 15 ? 10 : n < 20 ? 15 : n < 30 ? 20 : n < 50 ? 30 : 50;
 }
 /* «Encomenda até dia X» (ideia de 27 nov): de 1 a 15 dez pela data do dispositivo, só com data da troca e
    pelo menos 4 dias até lá. Margem fixa de 5 dias, dita como aproximada; nunca antes de hoje («encomenda hoje»).
@@ -190,10 +191,9 @@ function amzLink(href, text, label){
 function amazonBlock(o){
   var c = amazonTier(o.l), ob = orderBy(o.d), wrap = el("div", "amz");
   if (ob) {
-    var p = el("p", "note prazo", "A troca é a " + Sap.fmtDate(o.d) + ": para a prenda chegar a tempo, " +
-      (ob.today ? "encomenda hoje" : "encomenda até " + Sap.fmtDate(ob.iso)) + ". ");
+    var p = el("p", "note prazo", "Para a prenda chegar a tempo, " +
+      (ob.today ? "encomenda hoje" : "encomenda até " + Sap.fmtDate(ob.iso)) + " (prazo aproximado: confirma a entrega na Amazon). ");
     p.appendChild(amzLink("/ir/amazon/prazo/" + (c ? "ate-" + String(c) : "livre") + "/", "Ver prendas na Amazon", "Ver prendas na Amazon (abre noutra janela)"));
-    p.appendChild(document.createTextNode(" (prazo aproximado: confirma a entrega na Amazon)"));
     wrap.appendChild(p);
   }
   var row = el("div", "row");
