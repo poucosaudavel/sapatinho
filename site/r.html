@@ -57,6 +57,8 @@
 .amz .aff{font-size:.75rem}
 .amz .prazo{color:var(--ink);background:var(--paper-2);border-radius:4px;padding:10px 12px}
 .note a{color:var(--ink)}
+.support{font-size:.8rem;border-top:1px solid var(--line);padding-top:16px;margin:0}
+.remind:empty{display:none} /* troca já passada: sem lembrete, sem linha solta antes da linha de apoio */
 .remind{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direction:column;gap:10px}
 .remind h2{font-size:1.2rem;line-height:1.2;text-align:center;margin:0}
 .remind .btn{text-decoration:none}
@@ -114,6 +116,7 @@ function showResult(o, mailing){
   // Ideias de prenda e convite: construídos com createElement/textContent, nunca com HTML a partir do link.
   app.appendChild(giftBlock(o));
   app.appendChild(remindBlock(o));
+  app.appendChild(supportLine());
 }
 function validLimit(l){ return (typeof l === "number" && isFinite(l) && Math.floor(l) === l && l > 0) ? l : 0; }
 /* Página de prendas para o limite do grupo. A faixa nunca passa do limite (12 € -> até 10 €), como no email;
@@ -218,6 +221,15 @@ function afterBlock(){
   var a = el("a", "", "etiqueta para imprimir"); a.href = "/ir/r/etiquetas/";
   var b = el("a", "", "ideias de pistas para o bilhete"); b.href = "/ir/r/pistas/";
   p.appendChild(a); p.appendChild(document.createTextNode(" · ")); p.appendChild(b);
+  return p;
+}
+
+/* «Apoia o Sapatinho» (30 nov): linha discreta no fim, sem botão. Endereço de contagem fixo, sem nada do link do convite;
+   abre noutra janela sem referrer. */
+function supportLine(){
+  var p = el("p", "note support", "O Sapatinho é grátis e vai continuar grátis. O envio dos emails é pago: se te deu jeito, podes ");
+  var a = el("a", "", "oferecer um café"); a.href = "/ir/apoio/r/"; a.target = "_blank"; a.rel = "noopener noreferrer";
+  p.appendChild(a); p.appendChild(document.createTextNode(" a quem o faz (opcional)."));
   return p;
 }
 

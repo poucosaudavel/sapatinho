@@ -69,6 +69,9 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
 .maxnote{background:var(--paper-2);border-left:3px solid var(--gold);border-radius:4px;padding:10px 12px;font-size:.9rem;color:var(--ink)}
 .maxnote:empty{padding:0;border:0;background:none;margin-top:-18px} /* vazia: anula o gap de 18px do .panel */
 .maxnote p{margin:0}
+/* «Apoia o Sapatinho» (30 nov): linha discreta no fim do ecrã final, sem botão. */
+.support{font-size:.82rem;color:var(--muted);margin:0;text-align:center}
+.support a{color:var(--ink)}
 .maxnote a{display:inline-flex;align-items:center;min-height:44px;color:var(--ember-d);font-weight:600}
 .pairs{display:flex;flex-direction:column;gap:10px}
 .pair{display:grid;grid-template-columns:1fr auto 1fr 38px;gap:8px;align-items:center}
@@ -204,6 +207,7 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
       </div>
       <p class="leavewarn" id="leaveWarn" role="alert" hidden>Ainda não guardaste o teu link de organizador. Sem ele não consegues reenviar um convite a quem o perder. Usa «Copiar link» ou «Guardar num ficheiro» acima, ou carrega outra vez no botão para criar outro sorteio sem o guardar (este link perde-se).</p>
       <div class="row-actions"><a class="ghostbtn" href="/criar" id="again" style="text-decoration:none">Criar outro sorteio</a></div>
+      <p class="support">O Sapatinho é grátis e vai continuar grátis. O envio dos emails é pago: se te deu jeito, podes <a href="/ir/apoio/criar/" target="_blank" rel="noopener noreferrer">oferecer um café</a> a quem o faz (opcional).</p>
     </section>
   </main>
 
