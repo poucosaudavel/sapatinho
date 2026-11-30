@@ -55,6 +55,8 @@
 .amz .row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .amz .row a{font-size:.88rem;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none}
 .amz .aff{font-size:.75rem}
+.amz .prazo{color:var(--ink);background:var(--paper-2);border-radius:4px;padding:10px 12px}
+.note a{color:var(--ink)}
 .remind{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direction:column;gap:10px}
 .remind h2{font-size:1.2rem;line-height:1.2;text-align:center;margin:0}
 .remind .btn{text-decoration:none}
@@ -110,7 +112,7 @@ function showResult(o, mailing){
     '<p class="note">'+(o.l ? 'Escolhe uma prenda até '+esc(o.l)+' €. ' : '')+(o.d ? 'A troca é a '+esc(Sap.fmtDate(o.d))+'. ' : '')+'Bom Natal!</p>'+
     (mailing ? '<p class="note" id="mailnote">A enviar-te um email com o nome…</p>' : '');
   // Ideias de prenda e convite: construídos com createElement/textContent, nunca com HTML a partir do link.
-  app.appendChild(giftBlock(o.l));
+  app.appendChild(giftBlock(o));
   app.appendChild(remindBlock(o));
 }
 function validLimit(l){ return (typeof l === "number" && isFinite(l) && Math.floor(l) === l && l > 0) ? l : 0; }
@@ -132,39 +134,50 @@ function giftLinks(l){
   return out;
 }
 function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
-function giftBlock(l){
-  var n = validLimit(l), box = el("div", "gifts");
+function giftBlock(o){
+  var l = o.l, n = validLimit(l), box = el("div", "gifts");
   box.appendChild(el("h2", "", "Já sabes a quem vais dar. " + (n ? "Precisas de ideias até " + String(n) + " €?" : "Precisas de ideias de prendas?")));
   giftLinks(l).forEach(function(p, i){
     var a = el("a", i === 0 ? "btn wide" : "btn ghost wide", p[1]);
     a.href = p[0];
     box.appendChild(a);
   });
-  var amz = amazonBlock(l);
-  if (amz) box.appendChild(amz);
+  box.appendChild(amazonBlock(o));
+  box.appendChild(afterBlock());
   return box;
 }
-/* Pesquisas da Amazon dentro do limite do grupo (mesmos escalões dos botões: 5, 10, 15 e 20 €).
+/* Pesquisas da Amazon para o limite do grupo: escalões 5, 10, 15 e 20 € (como os botões), 30 € (21 a 30 €) e 50 € (31 a 50 €).
+   Sem limite ou acima de 50 €: «Escolhe o preço» com 3 pesquisas (até 15, 30 e 50 €) em /ir/amazon/livre/ate-<N>/.
    Termos fixos por escalão. Cada pesquisa passa por um endereço de contagem fixo /ir/amazon/ate-<escalão>/<termo>/
    (gerado em tools/seo/build.py com o destino já escrito; o total por escalão soma-se pelo prefixo). O link leva
    «noreferrer»: o endereço do /r tem o payload e não pode chegar à página de contagem nem à Amazon.
-   Código de afiliado próprio do /r (sapatinhores-21, escrito nos destinos do build.py) para medir à parte.
-   Acima de 20 € ou sem limite não há pesquisas (sem filtro de preço honesto). */
+   Código de afiliado próprio do /r (sapatinhores-21, escrito nos destinos do build.py) para medir à parte. */
 var AMZ_TERMS = {
   5:  [["chocolates", "Chocolates"], ["meias", "Meias de Natal"], ["canecas", "Canecas"]],
   10: [["cartas", "Jogos de cartas"], ["velas", "Velas perfumadas"], ["porta-chaves", "Porta-chaves"]],
   15: [["mantas", "Mantas"], ["canecas-termicas", "Canecas térmicas"], ["puzzles", "Puzzles"]],
-  20: [["colunas", "Colunas bluetooth"], ["jogos", "Jogos de tabuleiro"], ["garrafas", "Garrafas térmicas"]]
+  20: [["colunas", "Colunas bluetooth"], ["jogos", "Jogos de tabuleiro"], ["garrafas", "Garrafas térmicas"]],
+  30: [["auscultadores", "Auscultadores sem fios"], ["perfumes", "Perfumes"], ["construcoes", "Jogos de construção"]],
+  50: [["relogios", "Relógios inteligentes"], ["mochilas", "Mochilas"], ["cafeteiras", "Máquinas de café"]]
 };
+var AMZ_FREE = [15, 30, 50];
 function amazonTier(l){
   var n = validLimit(l);
-  if (!n || n > 20) return 0;
-  return n < 10 ? 5 : n < 15 ? 10 : n < 20 ? 15 : 20;
+  if (!n || n > 50) return 0;
+  return n < 10 ? 5 : n < 15 ? 10 : n < 20 ? 15 : n <= 20 ? 20 : n <= 30 ? 30 : 50;
 }
-/* Black Friday (ideia de 25 nov): de 26 a 30 nov 2026, pela data do dispositivo; fora disso não aparece. */
-function isBlackFriday(){
-  var d = new Date();
-  return d.getFullYear() === 2026 && d.getMonth() === 10 && d.getDate() >= 26 && d.getDate() <= 30;
+/* «Encomenda até dia X» (ideia de 27 nov): de 1 a 15 dez pela data do dispositivo, só com data da troca e
+   pelo menos 4 dias até lá. Margem fixa de 5 dias, dita como aproximada; nunca antes de hoje («encomenda hoje»).
+   Só usa a data e o limite (já validados por Sap.safe); o destino é fixo por escalão, sem nada do link. */
+function orderBy(d){
+  var now = new Date();
+  if (!d || now.getMonth() !== 11 || now.getDate() > 15) return null;
+  var p = d.split("-"), DAY = 86400000;
+  var t = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  var x = Date.UTC(+p[0], +p[1]-1, +p[2]);
+  if (isNaN(x) || x - t < 4*DAY) return null;
+  var o = Math.max(x - 5*DAY, t);
+  return { today: o === t, iso: new Date(o).toISOString().slice(0, 10) };
 }
 function amzLink(href, text, label){
   var a = el("a", "", text);
@@ -174,26 +187,38 @@ function amzLink(href, text, label){
   a.setAttribute("aria-label", label);
   return a;
 }
-function amazonBlock(l){
-  var c = amazonTier(l), bf = isBlackFriday();
-  var terms = c ? AMZ_TERMS[c] : null;
-  if (!terms && !bf) return null;
-  var wrap = el("div", "amz");
-  if (bf) {
-    var p = el("p", "note");
-    p.appendChild(amzLink("/ir/amazon/bf/", "Black Friday: ver as ofertas da Amazon", "Black Friday: ver as ofertas da Amazon (abre noutra janela)"));
+function amazonBlock(o){
+  var c = amazonTier(o.l), ob = orderBy(o.d), wrap = el("div", "amz");
+  if (ob) {
+    var p = el("p", "note prazo", "A troca é a " + Sap.fmtDate(o.d) + ": para a prenda chegar a tempo, " +
+      (ob.today ? "encomenda hoje" : "encomenda até " + Sap.fmtDate(ob.iso)) + ". ");
+    p.appendChild(amzLink("/ir/amazon/prazo/" + (c ? "ate-" + String(c) : "livre") + "/", "Ver prendas na Amazon", "Ver prendas na Amazon (abre noutra janela)"));
+    p.appendChild(document.createTextNode(" (prazo aproximado: confirma a entrega na Amazon)"));
     wrap.appendChild(p);
   }
-  if (terms) {
-    var row = el("div", "row");
+  var row = el("div", "row");
+  if (c) {
     wrap.appendChild(el("p", "note", "Ou vê já na Amazon, até " + String(c) + " €:"));
-    terms.forEach(function(t){
+    AMZ_TERMS[c].forEach(function(t){
       row.appendChild(amzLink("/ir/amazon/ate-" + String(c) + "/" + t[0] + "/", t[1], t[1] + " até " + String(c) + " € na Amazon (abre noutra janela)"));
     });
-    wrap.appendChild(row);
+  } else {
+    wrap.appendChild(el("p", "note", "Ou vê já na Amazon. Escolhe o preço:"));
+    AMZ_FREE.forEach(function(n){
+      row.appendChild(amzLink("/ir/amazon/livre/ate-" + String(n) + "/", "até " + String(n) + " €", "Prendas até " + String(n) + " € na Amazon (abre noutra janela)"));
+    });
   }
+  wrap.appendChild(row);
   wrap.appendChild(el("p", "note aff", "Links de afiliado: se comprares, o Sapatinho pode receber uma pequena comissão, sem custo extra para ti. Como Associado da Amazon, o Sapatinho recebe por compras qualificadas. Preços aproximados: confirma antes de comprar."));
   return wrap;
+}
+/* «Depois de escolheres a prenda» (ideia de 29 nov): 2 páginas do site por endereços de contagem fixos, sem nada do link. */
+function afterBlock(){
+  var p = el("p", "note after", "Depois de escolheres a prenda: ");
+  var a = el("a", "", "etiqueta para imprimir"); a.href = "/ir/r/etiquetas/";
+  var b = el("a", "", "ideias de pistas para o bilhete"); b.href = "/ir/r/pistas/";
+  p.appendChild(a); p.appendChild(document.createTextNode(" · ")); p.appendChild(b);
+  return p;
 }
 
 /* «Lembra-me de comprar a prenda»: evento de calendário gerado aqui no navegador.

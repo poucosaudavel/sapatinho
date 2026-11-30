@@ -68,6 +68,8 @@ section{padding-block:40px}
 .join h2{font-size:1.9rem}
 .join form{display:flex;gap:10px;flex-wrap:wrap}
 .join input{flex:1 1 180px;min-width:0;font:500 1rem var(--body);padding:14px 14px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink)}
+.join .join-help{font-size:.88rem;color:var(--muted)}
+.join .join-help a{color:var(--ink)}
 .join .err{width:100%;font-size:.85rem;color:var(--ember)}
 
 .faq{display:grid;grid-template-columns:1fr 1fr;gap:18px 40px}
@@ -147,6 +149,7 @@ section{padding-block:40px}
           <div class="eyebrow">Já recebeste o convite?</div>
           <h2>Entrar no meu sorteio</h2>
           <p class="lead">Abre o link do email do Sapatinho ou cola-o aqui.</p>
+          <p class="join-help">Não encontras o email? Procura «Sapatinho» no spam e em Promoções; se não estiver lá, pede a quem organizou para te reenviar o convite. <a href="/ir/nao-recebi/">Mais ajuda</a></p>
         </div>
         <form id="codeForm" novalidate>
           <input id="code" name="code" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="Link ou código do convite" aria-label="Código do convite">
@@ -180,7 +183,7 @@ section{padding-block:40px}
         <details><summary>Quem organiza fica a saber os resultados?</summary><p>A página de quem organiza não mostra os resultados. Quem organiza recebe os links de todos para poder reenviar convites, por isso só veria o resultado de outra pessoa se abrisse o link dela.</p></details>
         <details><summary>Posso sair-me a mim próprio?</summary><p>Não. O teu nome nunca entra no teu sorteio. Com papelinhos isto acontece muitas vezes: comparamos as alternativas em <a href="/como-fazer-sorteio-amigo-secreto/">como fazer o sorteio do amigo secreto</a>.</p></details>
         <details><summary>Dá para fazer amigo secreto à distância?</summary><p>Sim. O sorteio é por email, por isso ninguém precisa de estar junto. Vê o guia do <a href="/amigo-secreto-a-distancia/">amigo secreto à distância</a>.</p></details>
-        <details><summary>Não recebi o email. E agora?</summary><p>Procura na pasta de spam ou promoções por um email do Sapatinho. Se não estiver lá, pede a quem organizou para te reenviar o convite. O teu resultado não se perde.</p></details>
+        <details id="nao-recebi"><summary>Não recebi o email. E agora?</summary><p>Procura na pasta de spam ou promoções por um email do Sapatinho. Se não estiver lá, pede a quem organizou para te reenviar o convite. O teu resultado não se perde.</p></details>
         <details id="limite-de-emails"><summary>Porque é que às vezes não dá para enviar os convites?</summary><p>O Sapatinho é grátis e envia os emails através de um serviço que tem um limite de emails por dia. Quando os convites de um grupo ultrapassariam esse limite, o sorteio não é feito nesse dia, para não ficar só uma parte do grupo com o convite. O limite recomeça à meia-noite (hora de Portugal): se deixaste a página do sorteio aberta, basta carregar outra vez no botão de enviar depois dessa hora. Também podes copiar a lista do grupo para a teres guardada.</p></details>
         <details id="quantas-pessoas"><summary>Quantas pessoas podem participar?</summary><p>Entre 3 e 30 pessoas por sorteio. Para grupos maiores, como empresas, faz um sorteio por equipa.</p></details>
       </div>
