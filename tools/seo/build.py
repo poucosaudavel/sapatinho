@@ -557,7 +557,7 @@ IR = {
     "amazon/ate-20/jogos": ("https://www.amazon.es/s?k=juego%20de%20mesa&rh=p_36%3A-2000&tag=sapatinhores-21", "a Amazon"),
     "amazon/ate-20/garrafas": ("https://www.amazon.es/s?k=botella%20termica&rh=p_36%3A-2000&tag=sapatinhores-21", "a Amazon"),
     "amazon/bf": ("https://www.amazon.es/blackfriday?tag=sapatinhores-21", "as ofertas da Amazon"),  # linha da Black Friday retirada do /r a 30 nov; endereço mantido
-    # Grupos de 21 a 30 € e de 31 a 50 € (30 nov): 3 pesquisas com o filtro do escalão. Soma-se pelo prefixo /ir/amazon/ate-30/ e /ir/amazon/ate-50/.
+    # Grupos de 30 a 49 € e de 50 € (30 nov; arredondado para baixo, nunca passa o limite): 3 pesquisas com o filtro do escalão. Soma-se pelo prefixo /ir/amazon/ate-30/ e /ir/amazon/ate-50/.
     "amazon/ate-30/auscultadores": ("https://www.amazon.es/s?k=auriculares%20inalambricos&rh=p_36%3A-3000&tag=sapatinhores-21", "a Amazon"),
     "amazon/ate-30/perfumes": ("https://www.amazon.es/s?k=perfume&rh=p_36%3A-3000&tag=sapatinhores-21", "a Amazon"),
     "amazon/ate-30/construcoes": ("https://www.amazon.es/s?k=juego%20de%20construccion&rh=p_36%3A-3000&tag=sapatinhores-21", "a Amazon"),
