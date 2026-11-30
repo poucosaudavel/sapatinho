@@ -362,7 +362,10 @@ HOW_SECTION = """<section id="como-funciona">
 
 # Perguntas com endereço próprio na página inicial (/#<id>): o script da página abre a resposta.
 FAQ_IDS = {"Porque é que às vezes não dá para enviar os convites?": "limite-de-emails",
-           "Quantas pessoas podem participar?": "quantas-pessoas"}
+           "Quantas pessoas podem participar?": "quantas-pessoas",
+           "Não recebi o email. E agora?": "nao-recebi"}
+JOIN_HELP = '<p class="join-help">Não encontras o email? Procura «Sapatinho» no spam e em Promoções; se não estiver lá, pede a quem organizou para te reenviar o convite. <a href="/ir/nao-recebi/">Mais ajuda</a></p>'
+
 def faq_id(q):
     return f' id="{FAQ_IDS[q]}"' if q in FAQ_IDS else ""
 
@@ -443,6 +446,14 @@ def patch_home():
     # «Ver um exemplo» saiu da página inicial a 17 nov (produto): um objetivo por página, «Criar um sorteio».
     # A página /exemplo/ continua publicada; só deixou de ter link no início. Se o link voltar ao HTML, tira-se.
     h = re.sub(r'\n\s*<p class="ex-link"[^\n]*?href="/exemplo/".*?</p>', '', h, count=1)
+    # Linha de ajuda em «Entrar no meu sorteio» (30 nov): a mensagem do grupo (/ir/grupo/) passou a abrir esta secção.
+    h = re.sub(r'\n\s*<p class="join-help">.*?</p>', '', h, count=1, flags=re.S)
+    lead = '<p class="lead">Abre o link do email do Sapatinho ou cola-o aqui.</p>'
+    if lead not in h:
+        raise SystemExit("index.html: não encontrei a frase da secção #entrar para a linha de ajuda")
+    h = h.replace(lead, lead + '\n          ' + JOIN_HELP, 1)
+    if ".join .join-help{" not in h:
+        h = h.replace(".join .err{", ".join .join-help{font-size:.88rem;color:var(--muted)}\n.join .join-help a{color:var(--ink)}\n.join .err{", 1)
     if ".faq details p a{" not in h:
         h = h.replace(".faq details p{color:var(--soft);margin-top:10px;max-width:60ch}",
                       ".faq details p{color:var(--soft);margin-top:10px;max-width:60ch}\n.faq details p a{color:var(--paper)}")
@@ -491,7 +502,12 @@ def write_404():
 # A Cloudflare Web Analytics conta a visita ao caminho /ir/<origem>/. Nunca levam nomes, payload nem parâmetros.
 # Ficam fora do sitemap e têm noindex. Sem JavaScript: só meta refresh e um link visível.
 IR = {
-    "grupo": ("/", "a página inicial"),                                 # mensagem que quem organiza partilha no grupo (/criar)
+    "grupo": ("/#entrar", "o teu convite"),                             # mensagem que quem organiza partilha no grupo (/criar); desde 30 nov vai para «Entrar no meu sorteio» (quem a lê é convidado)
+    # «Mais ajuda» na linha «Não encontras o email?» da secção #entrar da página inicial (30 nov).
+    "nao-recebi": ("/#nao-recebi", "a resposta nas perguntas frequentes"),
+    # «Depois de escolheres a prenda» no /r e no /sorteio (30 nov): sem nada do link do convite.
+    "r/etiquetas": ("/cartoes-etiquetas-amigo-secreto-imprimir/", "as etiquetas para imprimir"),
+    "r/pistas": ("/pistas-e-mensagens-amigo-secreto/", "as ideias de pistas"),
     "sorteio": ("/criar", "criar um sorteio"),                          # «Faz o sorteio dele aqui, grátis» no /r e no /sorteio: ligação retirada a 29 nov (0 visitas em 25–27 nov), endereço mantido
     "calendario": ("/ideias-de-prendas-amigo-secreto/", "ideias de prendas"),  # lembrete do calendário no /r
     "guia": ("/criar", "criar um sorteio"),                             # botões «Criar sorteio» dentro dos guias
@@ -540,7 +556,27 @@ IR = {
     "amazon/ate-20/colunas": ("https://www.amazon.es/s?k=altavoz%20bluetooth&rh=p_36%3A-2000&tag=sapatinhores-21", "a Amazon"),
     "amazon/ate-20/jogos": ("https://www.amazon.es/s?k=juego%20de%20mesa&rh=p_36%3A-2000&tag=sapatinhores-21", "a Amazon"),
     "amazon/ate-20/garrafas": ("https://www.amazon.es/s?k=botella%20termica&rh=p_36%3A-2000&tag=sapatinhores-21", "a Amazon"),
-    "amazon/bf": ("https://www.amazon.es/blackfriday?tag=sapatinhores-21", "as ofertas da Amazon"),
+    "amazon/bf": ("https://www.amazon.es/blackfriday?tag=sapatinhores-21", "as ofertas da Amazon"),  # linha da Black Friday retirada do /r a 30 nov; endereço mantido
+    # Grupos de 21 a 30 € e de 31 a 50 € (30 nov): 3 pesquisas com o filtro do escalão. Soma-se pelo prefixo /ir/amazon/ate-30/ e /ir/amazon/ate-50/.
+    "amazon/ate-30/auscultadores": ("https://www.amazon.es/s?k=auriculares%20inalambricos&rh=p_36%3A-3000&tag=sapatinhores-21", "a Amazon"),
+    "amazon/ate-30/perfumes": ("https://www.amazon.es/s?k=perfume&rh=p_36%3A-3000&tag=sapatinhores-21", "a Amazon"),
+    "amazon/ate-30/construcoes": ("https://www.amazon.es/s?k=juego%20de%20construccion&rh=p_36%3A-3000&tag=sapatinhores-21", "a Amazon"),
+    "amazon/ate-50/relogios": ("https://www.amazon.es/s?k=smartwatch&rh=p_36%3A-5000&tag=sapatinhores-21", "a Amazon"),
+    "amazon/ate-50/mochilas": ("https://www.amazon.es/s?k=mochila&rh=p_36%3A-5000&tag=sapatinhores-21", "a Amazon"),
+    "amazon/ate-50/cafeteiras": ("https://www.amazon.es/s?k=cafetera&rh=p_36%3A-5000&tag=sapatinhores-21", "a Amazon"),
+    # Grupos sem limite (ou acima de 50 €): «Escolhe o preço». Soma-se pelo prefixo /ir/amazon/livre/.
+    "amazon/livre/ate-15": ("https://www.amazon.es/s?k=regalo%20navidad&rh=p_36%3A-1500&tag=sapatinhores-21", "a Amazon"),
+    "amazon/livre/ate-30": ("https://www.amazon.es/s?k=regalo%20navidad&rh=p_36%3A-3000&tag=sapatinhores-21", "a Amazon"),
+    "amazon/livre/ate-50": ("https://www.amazon.es/s?k=regalo%20navidad&rh=p_36%3A-5000&tag=sapatinhores-21", "a Amazon"),
+    # «Encomenda até dia X» (1 a 15 dez, 30 nov): um endereço por escalão do grupo; sem limite, prendas de Natal sem filtro.
+    # O total soma-se pelo prefixo /ir/amazon/prazo/.
+    "amazon/prazo/ate-5": ("https://www.amazon.es/s?k=regalo%20navidad&rh=p_36%3A-500&tag=sapatinhores-21", "a Amazon"),
+    "amazon/prazo/ate-10": ("https://www.amazon.es/s?k=regalo%20navidad&rh=p_36%3A-1000&tag=sapatinhores-21", "a Amazon"),
+    "amazon/prazo/ate-15": ("https://www.amazon.es/s?k=regalo%20navidad&rh=p_36%3A-1500&tag=sapatinhores-21", "a Amazon"),
+    "amazon/prazo/ate-20": ("https://www.amazon.es/s?k=regalo%20navidad&rh=p_36%3A-2000&tag=sapatinhores-21", "a Amazon"),
+    "amazon/prazo/ate-30": ("https://www.amazon.es/s?k=regalo%20navidad&rh=p_36%3A-3000&tag=sapatinhores-21", "a Amazon"),
+    "amazon/prazo/ate-50": ("https://www.amazon.es/s?k=regalo%20navidad&rh=p_36%3A-5000&tag=sapatinhores-21", "a Amazon"),
+    "amazon/prazo/livre": ("https://www.amazon.es/s?k=regalo%20navidad&tag=sapatinhores-21", "a Amazon"),
 }
 
 def write_ir():
