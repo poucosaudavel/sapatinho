@@ -309,7 +309,7 @@ PRIVACY_BODY = """
 <p>Para evitar abusos (por exemplo, alguém usar o site para enviar emails em massa), guardamos durante 24 horas um código irreversível calculado a partir do endereço IP de quem cria um sorteio, só para contar quantos sorteios esse endereço criou nesse dia. Também guardamos durante 12 horas um código irreversível de cada link que pediu o email com o resultado, para não enviar o mesmo email repetidamente. Nenhum destes códigos permite saber o IP, o nome ou o email.</p>
 
 <h2>Contributos voluntários</h2>
-<p>Se quiseres apoiar o Sapatinho, a ligação «oferecer um café» leva-te ao Buy Me a Coffee, um serviço externo com a sua própria política de privacidade. O pagamento é feito nesse serviço: o Sapatinho não recebe os teus dados de pagamento, só o nome e a mensagem que lá deixares (se deixares). A ligação não leva nada do teu sorteio.</p>
+<p>Se quiseres apoiar o Sapatinho, a ligação «oferecer um café» leva-te ao Buy Me a Coffee, um serviço externo com a sua própria política de privacidade. O pagamento é feito nesse serviço: o Sapatinho não recebe os teus dados de pagamento, só o que esse serviço mostra a quem recebe o café (como o nome e a mensagem que lá deixares). A ligação não leva nada do teu sorteio.</p>
 
 <h2>Responsabilidade de quem organiza</h2>
 <p>Quem cria um sorteio indica os emails de outras pessoas. Ao fazê-lo, confirma que essas pessoas aceitam participar e receber os emails do Sapatinho.</p>
