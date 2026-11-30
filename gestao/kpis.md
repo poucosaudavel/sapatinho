@@ -146,6 +146,43 @@ Só números lidos nas fontes, com a data em que foram lidos. As tabelas acima f
 | Meta | semana 15–21 nov: FB 6 visualizadores, IG alcance 2, 49 conteúdos. 30 dias (24 out–22 nov) FB: 60 visualizações, 21 visualizadores, 116 visitas, 1 interação, 1 seguidor. Cliques em ligações: sem dados | 15 a 22 nov | Meta Business Suite | 23 nov |
 | Visitas ao site (origem do pico de 22 nov) | sem dados: precisa de login do Diogo (a Cloudflare pediu início de sessão) | 22 nov | Cloudflare Web Analytics | 23 nov |
 
+## 30 nov 2026 (segunda) · KPIs completos
+
+Lido pelo `analista` a 30 nov de manhã (Lisboa). Painel lido pelo gestor às 7:50. Search Console com dados até 28 nov. Amazon atualizado a 30 nov às 02:45 CET. Cloudflare em dias WET, sem bots.
+
+### Os 5 números do gestor (semana a semana)
+
+| Número | Esta semana | Semana anterior | Variação | Fonte e hora |
+| --- | --- | --- | --- | --- |
+| Sorteios por semana | **23–29 nov: 89** (por dia 11 · 11 · 16 · 13 · 14 · 8 · 16; inclui poucos de teste) | 16–22 nov: 27 (28 no painel) | **+230 %** | `/painel` (gestor), 7:50 |
+| Receita de afiliados por semana | 23–29 nov: **0,00 €** (51 cliques, 0 pedidos) | 16–22 nov: 0,00 € (7 cliques) | igual (cliques ×7) | Amazon Afiliados (30 nov 02:45 CET) |
+| Cliques do Google por semana | 22–28 nov: **17 cliques / 40 impressões** (16 na página inicial) | 15–21 nov: 0 / 7 | +17 (base zero) | Search Console |
+| Backlinks publicados | **1** (TechBit) | 1 | igual | sem fonte nova |
+| Sortearam ÷ convites | semana 23–29 nov: **81 %** (624 de 772); total 76 % (854 de 1 119) | 16–22 nov: ~60 % (145 de 243, com testes) | +21 pontos | `/painel` (diferença dos totais) |
+
+### Leituras
+
+| Indicador | Valor | Período | Fonte |
+| --- | --- | --- | --- |
+| Painel (total) | 137 sorteios / 1 119 convites / 854 sortearam (76 %); 29 nov 16 / 140 / 127 | até 30 nov, 7:50 | `/painel` |
+| Google 7 dias | 17 cliques / 40 impressões / CTR 42,5 % / posição 34,5; por dia 22 nov 0/1 · 23 2/4 · 24 5/9 · 25 5/8 · 26 1/3 · 27 1/4 · 28 3/11 | 22–28 nov | Search Console |
+| Google, páginas | / 16 / 27 · /privacidade/ 1 / 1 · /regras-do-amigo-secreto/ 0 / 12 · /criar 0 / 3; nenhuma página de prendas com impressões | 22–28 nov | Search Console |
+| Google 28 dias | 69 cliques / 1,38 mil impressões / CTR 5 % / posição 12,6; «prendas engraçadas para amigo secreto até 5€» 5 / 66 | 1–28 nov | Search Console |
+| Amazon | novembro (1–29): **72 cliques**, 0 pedidos, 0,00 €; por dia 23 nov 3 · 24 8 · 25 27 · 26 3 · 27 7 · 28 3; por código: sem dados (só aparece sapatinhonata-21) | 1–29 nov | Amazon Afiliados |
+| Visitas ao site | **23–29 nov: 845 visitas / 1,17 mil páginas vistas**; 16–22 nov: 390 / 530 (amostragem) → ~+117 % | 2 semanas | Cloudflare Web Analytics |
+| Origem (páginas vistas) | direto 763, sapatinho-natal.pt 329, google 26, m.facebook 16, app Gmail 15, facebook.com 14, bing 6 | 23–29 nov | Cloudflare |
+| Início → /criar | **55 %** (/criar 226 ÷ / 413) | 23–29 nov | Cloudflare |
+| Páginas mais vistas | / 413 · /criar 226 · /ideias-de-prendas-amigo-secreto/ 74 · /org 54 · /prendas-engracadas-amigo-secreto/ 40 · até 10 € 32 · até 5 € 31 | 23–29 nov | Cloudflare |
+| `/ir/*` 26–29 nov | 74 vistas: /ir/prendas/* 44 (ideias 18, até 5 € 8, última hora 7, até 20 € 5, engraçadas 4, até 10 € 2) · /ir/grupo/ 15 · /ir/email-prendas/* 7 · /ir/guia/ 4 · /ir/email/ 1 · /ir/amazon/bf/ 1 (provável teste) · /ir/sorteio/ 1 · /ir/mais-30/ 0 ou 1 | 26–29 nov | Cloudflare |
+| Brevo | **23–29 nov: 1 408 enviados**, 98,08 % entregues, aberturas estimadas 89,37 %, clicadores 53,66 %, queixas 0,00 %, hard bounce 1,07 %; 16–22 nov: 388 enviados → +263 %; por dia 23 nov 126 · 24 167 · 25 254 · 26 177 · 27 284 · 28+29 400 juntos | 23–29 nov | Brevo |
+
+### Alarmes
+
+- Google sem recuperação nas páginas de prendas (0 impressões há ~3 semanas; alarme dos 14 dias continua disparado).
+- Amazon: 51 cliques na semana, 0 pedidos.
+- Brevo acima de 200 em 25, 27 e ~29 nov, nunca dois dias seguidos; sem risco de quota com o Starter. Hard bounce 1,07 % em vigia.
+- Limites do worker: sem risco (máximo 144 convites num dia, longe do modo 1 email).
+
 ## 26 nov 2026 (quinta) · KPIs completos
 
 Lido pelo `analista` entre as 7:47 e as 8:00 (Lisboa). Testes descontados: 25 nov 1 sorteio / 3 convites / 1 sorteou (indicado pelo gestor) e 26 nov 1 / 3 / 1 («Teste entrega 26 nov» do `suporte`, emails sapatinhonatal+e261/2/3, criado às 7:50).
