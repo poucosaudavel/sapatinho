@@ -308,13 +308,16 @@ PRIVACY_BODY = """
 <p>Guardamos também contagens anónimas por dia (número de sorteios, de convites e de pessoas que já sortearam, faixa do limite da prenda e tamanho do grupo), sem nomes, emails nem resultados, para sabermos como o serviço é usado.</p>
 <p>Para evitar abusos (por exemplo, alguém usar o site para enviar emails em massa), guardamos durante 24 horas um código irreversível calculado a partir do endereço IP de quem cria um sorteio, só para contar quantos sorteios esse endereço criou nesse dia. Também guardamos durante 12 horas um código irreversível de cada link que pediu o email com o resultado, para não enviar o mesmo email repetidamente. Nenhum destes códigos permite saber o IP, o nome ou o email.</p>
 
+<h2>Contributos voluntários</h2>
+<p>Se quiseres apoiar o Sapatinho, a ligação «oferecer um café» leva-te ao Buy Me a Coffee, um serviço externo com a sua própria política de privacidade. O pagamento é feito nesse serviço: o Sapatinho não recebe os teus dados de pagamento, só o que esse serviço mostra a quem recebe o café (como o nome e a mensagem que lá deixares). A ligação não leva nada do teu sorteio.</p>
+
 <h2>Responsabilidade de quem organiza</h2>
 <p>Quem cria um sorteio indica os emails de outras pessoas. Ao fazê-lo, confirma que essas pessoas aceitam participar e receber os emails do Sapatinho.</p>
 
 <h2>Os teus direitos</h2>
 <p>Podes pedir informação sobre os teus dados, a sua correção ou eliminação, escrevendo para <strong>ajuda@sapatinho-natal.pt</strong>. Se considerares que os teus direitos não foram respeitados, podes apresentar queixa à Comissão Nacional de Proteção de Dados (CNPD).</p>
 
-<p class="note">Última atualização: 26 de outubro de 2026.</p>
+<p class="note">Última atualização: 30 de novembro de 2026.</p>
 """
 
 def build_privacy():
@@ -577,15 +580,22 @@ IR = {
     "amazon/prazo/ate-30": ("https://www.amazon.es/s?k=regalo%20navidad&rh=p_36%3A-3000&tag=sapatinhores-21", "a Amazon"),
     "amazon/prazo/ate-50": ("https://www.amazon.es/s?k=regalo%20navidad&rh=p_36%3A-5000&tag=sapatinhores-21", "a Amazon"),
     "amazon/prazo/livre": ("https://www.amazon.es/s?k=regalo%20navidad&tag=sapatinhores-21", "a Amazon"),
+    # «Apoia o Sapatinho» (ideia de 28 nov, produto 30 nov): «oferecer um café» no fim do ecrã final do /criar e do /r (e do /sorteio).
+    # Contributo voluntário na página do Diogo no Buy Me a Coffee. Sem referrer e sem nada do convite ou do link de organizador.
+    # O total soma-se pelo prefixo /ir/apoio/ na Cloudflare Web Analytics.
+    "apoio/criar": ("https://buymeacoffee.com/sapatinho", "a página de contributos"),
+    "apoio/r": ("https://buymeacoffee.com/sapatinho", "a página de contributos"),
 }
 
 def write_ir():
     for origem, (dest, label) in IR.items():
         # Destinos fora do site (Amazon): «strict-origin» (igual ao /r) para a Amazon ver só o domínio (as regras pedem que se saiba de que
         # site vem o clique; o caminho /ir/... não leva nada pessoal) e o link visível com rel de afiliado.
+        # Outros destinos fora do site (apoio, 30 nov): sem referrer e sem rel de afiliado.
         ext = dest.startswith("https://")
-        ref = "strict-origin" if ext else "no-referrer"
-        rel = ' rel="sponsored nofollow"' if ext else ""
+        aff = ext and dest.startswith("https://www.amazon.")
+        ref = "strict-origin" if aff else "no-referrer"
+        rel = ' rel="sponsored nofollow"' if aff else (' rel="noopener noreferrer"' if ext else "")
         dest = html.escape(dest)  # & -> &amp; no meta refresh e no link
         os.makedirs(f"{SITE}/ir/{origem}", exist_ok=True)
         open(f"{SITE}/ir/{origem}/index.html", "w").write(f"""<!doctype html>
