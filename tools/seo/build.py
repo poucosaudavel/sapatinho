@@ -367,6 +367,10 @@ HOW_SECTION = """<section id="como-funciona">
 FAQ_IDS = {"Porque é que às vezes não dá para enviar os convites?": "limite-de-emails",
            "Quantas pessoas podem participar?": "quantas-pessoas",
            "Não recebi o email. E agora?": "nao-recebi"}
+# Número real na página inicial (ideia do CIO de 30 nov, aprovada): texto fixo, sem contador nem pedidos à API.
+# Arredonda-se sempre para baixo, ao milhar abaixo dos convites reais do /painel (sem os de teste). Só muda quando o
+# gestor confirma no /painel que se passou o patamar seguinte (2 000, …). 2 dez: 1 366 convites → «mais de 1 000».
+HOME_PROOF = '<p class="proof">Este Natal, mais de 1&nbsp;000 pessoas já foram convidadas para um amigo secreto no Sapatinho.</p>'
 JOIN_HELP = '<p class="join-help">Não encontras o email? Procura «Sapatinho» no spam e em Promoções; se não estiver lá, pede a quem organizou para te reenviar o convite. <a href="/ir/nao-recebi/">Mais ajuda</a></p>'
 
 def faq_id(q):
@@ -457,6 +461,14 @@ def patch_home():
     h = h.replace(lead, lead + '\n          ' + JOIN_HELP, 1)
     if ".join .join-help{" not in h:
         h = h.replace(".join .err{", ".join .join-help{font-size:.88rem;color:var(--muted)}\n.join .join-help a{color:var(--ink)}\n.join .err{", 1)
+    # Linha do número real logo abaixo do botão «Começar o sorteio», dentro do formulário (discreta, não é um botão).
+    h = re.sub(r'\n\s*<p class="proof">.*?</p>', '', h, count=1, flags=re.S)
+    row_end = '            <button class="btn" type="submit">Começar o sorteio</button>\n          </div>'
+    if row_end not in h:
+        raise SystemExit("index.html: não encontrei o botão «Começar o sorteio» para a linha do número real")
+    h = h.replace(row_end, row_end + '\n          ' + HOME_PROOF, 1)
+    if ".start .proof{" not in h:
+        h = h.replace(".start .btn{", ".start .proof{font-size:.85rem;color:var(--soft);margin:2px 0 0}\n.start .btn{", 1)
     if ".faq details p a{" not in h:
         h = h.replace(".faq details p{color:var(--soft);margin-top:10px;max-width:60ch}",
                       ".faq details p{color:var(--soft);margin-top:10px;max-width:60ch}\n.faq details p a{color:var(--paper)}")
