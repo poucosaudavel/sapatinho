@@ -74,3 +74,15 @@ Feito a partir do shell do PC, sem Chrome (ocupado pelo gestor) e sem git. A Awi
 **Links** (build de hoje; só mudou o link do gorro): 279 links da Amazon em 14 páginas dos guias, todos com `tag=sapatinhonata-21` e `rel="sponsored nofollow noopener"`; 87 com filtro de preço, nenhum acima do limite da página (até 5/10/15/20 €: 11/20/27/25; Black Friday 10/15/20 €; última hora 15 €). /r e /sorteio iguais, 13 páginas /ir/amazon/* com `sapatinhores-21`, `p_36` igual ao escalão e `rel` certo; termos fixos, sem nomes. Redes: `build_cal.py` sem mudanças (`sapatinhoredes-21` desde 11 nov). Worker: nenhum link da Amazon.
 
 **Awin:** painel pediu login (não feito). Recusadas: Worten (6 nov), Douglas (13 nov), Sephora (27 nov). Pendentes: Colvin, PcComponentes, Startselect, Wanapix, Decathlon, Druni.
+
+## Rotina de 2 dez 2026 (quarta, afiliados)
+
+**Links** (build de hoje no worktree; saiu igual ao `site/`): 279 links da Amazon em 14 páginas dos guias, todos com `tag=sapatinhonata-21` e `rel="sponsored nofollow noopener"`. /r e /sorteio iguais: só ligam a /ir/amazon/* com `rel="sponsored nofollow noopener noreferrer"`; as 29 páginas /ir/amazon/* têm `sapatinhores-21`, `p_36` igual ao escalão, termos fixos, sem nomes (a /ir/amazon/bf é a página de ofertas, não pesquisa; já não está ligada no /r). Redes: 24 links, 18 com `sapatinhoredes-21` e 6 antigos com `sapatinhonata-21`, como previsto. Nenhum link sem tag.
+
+**Escalões do /r:** arredondam para baixo a partir de 5 €, mas um grupo com limite de 1 a 4 € recebia as pesquisas «até 5 €» (acima do limite). Correção no ramo `afiliados/2dez`: nesses grupos o bloco da Amazon não aparece (por rever pelo `qa`).
+
+**Amazon a responder** (Chrome, sem tag): prazo até 5/10/20/50 € e sem limite, meias até 5, porta-chaves até 10, perfumes até 30, cafeteiras até 50: todas com 58 a 60 resultados, mediana dentro do limite (prazo até 5 €: mediana 4,46 €; até 10 €: 9,14 €; até 20 €: 14,22 €; até 50 €: 15,20 €). Só o IVA leva alguns a ~1–2 % acima do limite, como antes.
+
+**Preços** (14 ideias das «Escolhas rápidas» dos guias de 5, 10 e 15 €, com o filtro da página): todas cabem. Mais justa: «mapa mundi rascar» (29 resultados, mediana 14,13 €). Nada a corrigir.
+
+**Awin** (Gmail do sapatinhonatal): nenhum email novo desde a recusa da Sephora (27 nov). Pendentes: Colvin, PcComponentes, Startselect, Wanapix, Decathlon, Druni. Decisão de 22 nov mantém-se: só Amazon até ao Natal.
