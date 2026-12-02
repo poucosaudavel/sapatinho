@@ -270,8 +270,11 @@ function icsFile(day, details){
 }
 /* Linhas do .ics com no máximo 75 bytes (RFC 5545): parte-se de 60 em 60 caracteres. */
 function icsFold(line){ var out = []; while (line.length > 60) { out.push(line.slice(0, 60)); line = line.slice(60); } out.push(line); return out.join("\r\n "); }
+/* Com a linha do prazo («encomenda até…», orderBy) à vista, o lembrete cai no mesmo dia (reparo do qa, 30 nov):
+   antes propunha 3 dias antes da troca (15 dez) quando a linha dizia 13 dez. Com «encomenda hoje», o lembrete é hoje. */
 function remindBlock(o){
-  var box = el("div", "remind"), day = remindDay(o.d);
+  var ob = orderBy(o.d), p = ob ? ob.iso.split("-") : null;
+  var box = el("div", "remind"), day = p ? new Date(Date.UTC(+p[0], +p[1]-1, +p[2])) : remindDay(o.d);
   if (!day) return box;
   var details = calDetails(o);
   box.appendChild(el("h2", "", "Lembra-me de comprar a prenda"));
