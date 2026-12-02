@@ -145,12 +145,12 @@ function giftBlock(o){
     a.href = p[0];
     box.appendChild(a);
   });
-  box.appendChild(amazonBlock(o));
+  if (!n || n >= 5) box.appendChild(amazonBlock(o)); /* limite de 1 a 4 €: a pesquisa mais baixa é até 5 €, passava o limite; sem bloco da Amazon */
   box.appendChild(afterBlock());
   return box;
 }
 /* Pesquisas da Amazon para o limite do grupo, sempre arredondado para baixo (nunca passa o limite):
-   5 (até 9 €), 10 (10–14), 15 (15–19), 20 (20–29), 30 (30–49) e 50 (50 €).
+   5 (5–9 €; abaixo de 5 € não há bloco da Amazon), 10 (10–14), 15 (15–19), 20 (20–29), 30 (30–49) e 50 (50 €).
    Sem limite ou acima de 50 €: «Escolhe o preço» com 3 pesquisas (até 15, 30 e 50 €) em /ir/amazon/livre/ate-<N>/.
    Termos fixos por escalão. Cada pesquisa passa por um endereço de contagem fixo /ir/amazon/ate-<escalão>/<termo>/
    (gerado em tools/seo/build.py com o destino já escrito; o total por escalão soma-se pelo prefixo). O link leva
@@ -270,8 +270,11 @@ function icsFile(day, details){
 }
 /* Linhas do .ics com no máximo 75 bytes (RFC 5545): parte-se de 60 em 60 caracteres. */
 function icsFold(line){ var out = []; while (line.length > 60) { out.push(line.slice(0, 60)); line = line.slice(60); } out.push(line); return out.join("\r\n "); }
+/* Com a linha do prazo («encomenda até…», orderBy) à vista, o lembrete cai no mesmo dia (reparo do qa, 30 nov):
+   antes propunha 3 dias antes da troca (15 dez) quando a linha dizia 13 dez. Com «encomenda hoje», o lembrete é hoje. */
 function remindBlock(o){
-  var box = el("div", "remind"), day = remindDay(o.d);
+  var ob = orderBy(o.d), p = ob ? ob.iso.split("-") : null;
+  var box = el("div", "remind"), day = p ? new Date(Date.UTC(+p[0], +p[1]-1, +p[2])) : remindDay(o.d);
   if (!day) return box;
   var details = calDetails(o);
   box.appendChild(el("h2", "", "Lembra-me de comprar a prenda"));

@@ -673,6 +673,46 @@ function donationBox(w, h, inner) {
     g(0, -h * .45, 1, 0, heart(h * .26, C.ember));
 }
 
+// Sapatinho de criança, de lado, e lareira (página da origem do amigo secreto, 2 dez).
+function shoe(c, o) {
+  const { sole = C.ink, lace = C.paper } = o || {};
+  const cd = darken(c, .2);
+  return shadow(92) +
+    `<path d="M-84 -10Q-84 -88 -62 -96H8Q14 -96 14 -88V-62L52 -52Q90 -42 90 -14V-8H-84Z" fill="${c}"/>` +
+    `<path d="M14 -62L52 -52Q90 -42 90 -14V-8H40Q46 -40 14 -50Z" fill="${cd}"/>` +
+    `<ellipse cx="-26" cy="-94" rx="38" ry="8" fill="${darken(c, .45)}"/>` +
+    `<path d="M-6 -78L22 -70M-4 -64L30 -58M2 -50L38 -46" stroke="${lace}" stroke-width="5" stroke-linecap="round"/>` +
+    `<rect x="-90" y="-12" width="186" height="14" rx="7" fill="${sole}"/>`;
+}
+function fireplace(w, h) {
+  const ow = w * .56, oh = h * .58;
+  const id = uid('fp');
+  let s = shadow(w * .6);
+  s += `<defs><clipPath id="${id}"><rect x="${-w / 2}" y="${-h}" width="${w}" height="${h}" rx="6"/></clipPath></defs>`;
+  s += `<rect x="${-w / 2}" y="${-h}" width="${w}" height="${h}" rx="6" fill="${C.emberD}"/><g clip-path="url(#${id})">`;
+  for (let yy = -h + 34; yy < -10; yy += 34) for (let xx = -w / 2 - 30 + ((yy / 34) % 2 ? 0 : 30); xx < w / 2; xx += 60)
+    s += `<rect x="${xx + 4}" y="${yy}" width="52" height="28" rx="3" fill="${C.ember}" opacity=".7"/>`;
+  s += `</g>`;
+  s += `<path d="M${-ow / 2} 0V${-oh + ow / 2}A${ow / 2} ${ow / 2} 0 0 1 ${ow / 2} ${-oh + ow / 2}V0Z" fill="${C.ink}"/>`;
+  s += g(0, -6, 1, 0, `<path d="M-70 0Q-80 -60 -40 -90Q-46 -50 -14 -40Q-20 -100 20 -130Q14 -70 46 -60Q60 -90 56 -110Q90 -60 70 0Z" fill="${C.ember}"/>` +
+    `<path d="M-40 0Q-46 -40 -16 -60Q-14 -30 6 -26Q4 -66 30 -84Q30 -40 48 0Z" fill="${C.goldL}"/>`);
+  s += `<rect x="-90" y="-14" width="180" height="14" rx="7" fill="${C.woodD}"/>`;
+  s += `<rect x="${-w / 2 - 30}" y="${-h - 30}" width="${w + 60}" height="34" rx="6" fill="${C.wood}"/><rect x="${-w / 2 - 30}" y="${-h - 4}" width="${w + 60}" height="8" fill="${C.woodD}"/>`;
+  return s;
+}
+function door(w, h) {
+  let s = `<rect x="${-w / 2 - 18}" y="${-h - 18}" width="${w + 36}" height="${h + 18}" rx="6" fill="${C.mint2}"/>`;
+  s += `<rect x="${-w / 2}" y="${-h}" width="${w}" height="${h}" rx="4" fill="${C.green}"/>`;
+  s += `<rect x="${-w / 2 + 24}" y="${-h + 24}" width="${w - 48}" height="${h * .38}" rx="4" fill="#000" opacity=".1"/>`;
+  s += `<rect x="${-w / 2 + 24}" y="${-h * .5}" width="${w - 48}" height="${h * .38}" rx="4" fill="#000" opacity=".1"/>`;
+  s += `<circle cx="0" cy="${-h * .62}" r="20" fill="none" stroke="${C.gold}" stroke-width="7"/><circle cx="${w / 2 - 34}" cy="${-h * .45}" r="9" fill="${C.gold}"/>`;
+  return s;
+}
+function logPiece(l) {
+  return shadow(l * .55) + `<rect x="${-l / 2}" y="-44" width="${l}" height="44" rx="22" fill="${C.wood}"/>` +
+    `<ellipse cx="${l / 2 - 20}" cy="-22" rx="18" ry="22" fill="${C.woodL}"/><ellipse cx="${l / 2 - 20}" cy="-22" rx="8" ry="10" fill="none" stroke="${C.woodD}" stroke-width="3"/>`;
+}
+
 const SCENES = {
   'regras-do-amigo-secreto': {
     capa: () => bgDark(W1, H1, 3) +
@@ -1062,6 +1102,22 @@ const SCENES = {
       g(690, G2, 1, 0, bookStack([[200, 50, C.blue], [180, 44, C.ember, 8], [190, 46, C.green, -6]])) +
       g(990, G2, 1, -4, voucher(300, 150, { c: C.ember, label: 'VALE', sub: 'um jantar' })) +
       sparkles([[160, 180, 16, C.gold, 's'], [600, 220, 14, C.gold], [1100, 300, 12, C.ember], [860, 160, 12]]),
+  },
+  'origem-do-amigo-secreto': {
+    capa: () => bgDark(W1, H1, 81) +
+      g(600, G1, 1, 0, fireplace(440, 330)) +
+      string(`M470 236V270`) + g(470, 400, .9, 0, stocking({ c: C.green })) +
+      g(370, G1, 1, 0, shoe(C.ember)) +
+      g(830, G1, 1, 0, shoe(C.blue)) + g(820, G1 - 100, .55, 6, gift({ w: 120, h: 90, c: C.gold, r: C.ember, noShadow: true })) +
+      g(1030, G1, 1, -6, envelope(170, 110, { seal: C.ember })) +
+      sparkles([[150, 160, 16, C.gold, 's'], [1080, 170, 14, C.gold], [300, 110, 12], [920, 120, 12, C.ember], [760, 90, 10]]),
+    julklapp: () => bgLight(W2, H2, 82) +
+      g(420, G2, 1, 0, door(300, 470)) +
+      dashed(`M1080 250Q900 170 760 300`, C.mint2) +
+      g(690, 420, .9, -16, gift({ w: 150, h: 110, c: C.ember, r: C.gold, pat: 'dots', noShadow: true })) +
+      g(800, G2, 1, -4, logPiece(200)) +
+      g(1040, G2, 1, 4, postcard(220, 150)) +
+      sparkles([[180, 200, 16, C.gold, 's'], [700, 180, 14, C.gold], [1100, 260, 12, C.ember], [620, 420, 10]]),
   },
 };
 
