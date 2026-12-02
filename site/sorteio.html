@@ -145,12 +145,12 @@ function giftBlock(o){
     a.href = p[0];
     box.appendChild(a);
   });
-  box.appendChild(amazonBlock(o));
+  if (!n || n >= 5) box.appendChild(amazonBlock(o)); /* limite de 1 a 4 €: a pesquisa mais baixa é até 5 €, passava o limite; sem bloco da Amazon */
   box.appendChild(afterBlock());
   return box;
 }
 /* Pesquisas da Amazon para o limite do grupo, sempre arredondado para baixo (nunca passa o limite):
-   5 (até 9 €), 10 (10–14), 15 (15–19), 20 (20–29), 30 (30–49) e 50 (50 €).
+   5 (5–9 €; abaixo de 5 € não há bloco da Amazon), 10 (10–14), 15 (15–19), 20 (20–29), 30 (30–49) e 50 (50 €).
    Sem limite ou acima de 50 €: «Escolhe o preço» com 3 pesquisas (até 15, 30 e 50 €) em /ir/amazon/livre/ate-<N>/.
    Termos fixos por escalão. Cada pesquisa passa por um endereço de contagem fixo /ir/amazon/ate-<escalão>/<termo>/
    (gerado em tools/seo/build.py com o destino já escrito; o total por escalão soma-se pelo prefixo). O link leva
