@@ -3,7 +3,7 @@
 # Each page: slug, title (<title>), h1, dek, description, sections HTML, faq list, related slugs.
 
 PUBLISHED = "2026-10-26"
-MODIFIED = "2026-11-29"  # /guias/ (29 nov: etiquetas e cartões para imprimir)
+MODIFIED = "2026-12-02"  # /guias/ (2 dez: origem do amigo secreto)
 
 PAGES = []
 
@@ -2437,6 +2437,74 @@ faq=[
 related=["regras-do-amigo-secreto", "troca-de-prendas-natal", "amigo-secreto-na-empresa"],
 ))
 
+# ---------------------------------------------------------------- origem do amigo secreto
+# Página de notoriedade sem links de venda (pedido do Diogo de 27 nov; 2 dez). Só factos com fonte citada no fim.
+PAGES.append(dict(
+slug="origem-do-amigo-secreto",
+date="2026-12-02",
+nav="Origem do amigo secreto",
+short="Origem do amigo secreto",
+card="De onde vem o amigo secreto e porque se põe o sapatinho na chaminé: o que se sabe, com fontes.",
+title="Origem do amigo secreto e do sapatinho de Natal | Sapatinho",
+h1="De onde vem o amigo secreto? A origem e o sapatinho de Natal",
+dek="O que se sabe, e o que não se sabe, sobre a origem do amigo secreto: a julklapp sueca, São Nicolau, o sapatinho na chaminé e o Menino Jesus que trazia as prendas em Portugal. Com as fontes no fim.",
+description="De onde vem o amigo secreto? Ninguém sabe ao certo. As raízes mais citadas, São Nicolau e porque se põe o sapatinho na chaminé em Portugal, com fontes.",
+body="""
+<p class="lead-answer"><strong>Ninguém sabe ao certo de onde vem o amigo secreto.</strong> Não há um documento que diga quem inventou o jogo nem quando. O que existe são tradições antigas de dar prendas sem dizer de quem vêm, como a <em>julklapp</em> sueca, e a lenda de São Nicolau, que está também na origem do sapatinho na chaminé. Aqui juntamos o que se pode confirmar, com as fontes no fim da página.</p>
+
+<nav class="toc" aria-label="Neste guia"><b>Neste guia</b><ol>
+<li><a href="#origem">O que se sabe sobre a origem do amigo secreto</a></li>
+<li><a href="#julklapp">A julklapp: bater à porta e atirar a prenda</a></li>
+<li><a href="#sao-nicolau">São Nicolau e os sapatos junto à lareira</a></li>
+<li><a href="#portugal">O sapatinho na chaminé, em Portugal</a></li>
+<li><a href="#hoje">O amigo secreto hoje</a></li>
+<li><a href="#fontes">Fontes</a></li>
+<li><a href="#perguntas">Perguntas frequentes</a></li>
+</ol></nav>
+
+<h2 id="origem">O que se sabe sobre a origem do amigo secreto</h2>
+<p>O jogo é simples: cada pessoa tira um nome à sorte e oferece uma prenda a essa pessoa, sem dizer que foi ela. Em Portugal e em Espanha chama-se amigo secreto. Na Alemanha chama-se <em>Wichteln</em>, do nome de um pequeno duende de Natal, o <em>Wichtel</em>. Em inglês é <em>Secret Santa</em>. No Brasil também se ouve «amigo oculto»: as regras são as mesmas.</p>
+<p>Sobre quem começou, as fontes são prudentes. O site britânico Why Christmas diz que o jogo «pode ter começado» na Suécia, com a <em>julklapp</em>. É uma hipótese, não uma certeza. Desconfia de textos que dão uma data exata ou o nome de um inventor sem dizer onde o foram buscar.</p>
+
+<h2 id="julklapp">A julklapp: bater à porta e atirar a prenda</h2>
+<p><em>Julklapp</em> é a palavra sueca para prenda de Natal. Segundo o Nordiska museet, um museu de Estocolmo, a palavra vem de um costume da véspera de Natal: bater à porta de alguém e atirar lá para dentro uma prenda de brincadeira, como um pedaço de lenha ou um boneco de madeira esculpido. O costume andava ligado a versos de Natal, que acompanhavam a prenda com graça e alguma provocação.</p>
+<p>O mesmo museu diz que a <em>julklapp</em> se tornou comum nas casas burguesas suecas no século XIX. O que liga este costume ao amigo secreto é a surpresa: a prenda chega sem que se veja quem a trouxe. Os versos lembram as pistas e os bilhetes que hoje se põem na prenda. Temos ideias para isso nas <a href="/pistas-e-mensagens-amigo-secreto/">pistas e mensagens para o amigo secreto</a>.</p>
+
+<h2 id="sao-nicolau">São Nicolau e os sapatos junto à lareira</h2>
+<p>São Nicolau terá vivido no século IV e foi bispo de Mira, na Lícia, perto da atual Demre, na Turquia. A Enciclopédia Britânica avisa que nenhum documento histórico confirma a sua existência: o que sabemos dele vem da tradição. A festa é a 6 de dezembro.</p>
+<p>A lenda mais conhecida fala de três raparigas pobres que não tinham dote para casar. Nicolau ter-lhes-á dado o dote em ouro. Na versão contada pelo St. Nicholas Center, os sacos de ouro foram atirados por uma janela aberta, em três ocasiões, e caíram nas meias ou nos sapatos que estavam a secar junto ao lume. Dar sem ser visto: é a mesma ideia do amigo secreto.</p>
+<p>É desta lenda que o St. Nicholas Center faz vir o costume das meias penduradas e dos sapatos deixados à espera de prendas. Nos países onde se festeja o dia de São Nicolau, as crianças deixam os sapatos ou as meias junto à lareira, ou à porta do quarto, na noite de 5 de dezembro. Nos Países Baixos, deixam nos sapatos cenouras e feno para o cavalo do santo. O nome neerlandês do santo, <em>Sinterklaas</em>, foi levado no século XVII pelos colonos neerlandeses para Nova Amesterdão (a atual Nova Iorque). Daí veio o <em>Santa Claus</em> de língua inglesa.</p>
+
+<h2 id="portugal">O sapatinho na chaminé, em Portugal</h2>
+<p>Em Portugal ainda se diz «pôr o sapatinho na chaminé». Durante muito tempo, Portugal foi um dos poucos países europeus em que as prendas das crianças não vinham dos Reis Magos nem do Pai Natal, mas do Menino Jesus. Numa reportagem de 2020 sobre os Natais de antigamente, o Diário de Notícias conta que, até meados dos anos 1980, as crianças punham a meia ou o sapatinho na chaminé, ou debaixo da árvore, e esperavam pela manhã seguinte.</p>
+<p>Segundo o mesmo jornal, o Pai Natal começou a aparecer nos anos 1970, primeiro como ajudante do Menino Jesus, e só em meados dos anos 1980 ganhou o lugar que tem hoje. Em 1985, os CTT criaram um serviço de resposta às cartas das crianças, e o destinatário já não era o Menino Jesus, mas o Pai Natal.</p>
+<p>Há outras lendas sobre a origem dos sapatos junto ao lume. A RFM conta a de Crispim e Crispiano, dois irmãos sapateiros: fizeram sapatos para o filho de uma mulher pobre que os acolheu e deixaram-nos junto ao lume; na manhã seguinte, a mãe e o filho encontraram os sapatos cheios de comida e de roupa. Como quase sempre nas tradições de Natal, as lendas são várias e não se excluem.</p>
+
+<h2 id="hoje">O amigo secreto hoje</h2>
+<p>O amigo secreto de hoje guarda o essencial destas tradições: a prenda dada sem se saber de quem vem e a surpresa no fim. O que mudou foi o sorteio. Em vez de papelinhos num chapéu, muitos grupos sorteiam online.</p>
+<p>No <a href="/criar">Sapatinho</a>, quem organiza escreve os nomes e os emails, o limite e a data da troca, e cada pessoa recebe por email o seu link e descobre quem lhe saiu. É grátis e não precisa de registo. A página de quem organiza não mostra quem tirou quem. As regras para combinar com o grupo estão nas <a href="/regras-do-amigo-secreto/">regras do amigo secreto</a>, e há outros jogos de Natal na <a href="/troca-de-prendas-natal/">troca de prendas de Natal</a>.</p>
+
+<h2 id="fontes">Fontes</h2>
+<ul class="sources">
+<li>Nordiska museet, «Christmas»: origem da palavra <em>julklapp</em>, os versos e o século XIX. <a href="https://www.nordiskamuseet.se/en/traditions-celebrations/christmas/" rel="noopener">nordiskamuseet.se</a></li>
+<li>Why Christmas, «Secret Santa»: a hipótese sueca, o <em>Wichteln</em> e o nome «amigo secreto». <a href="https://whychristmas.com/customs/secret-santa" rel="noopener">whychristmas.com</a></li>
+<li>Encyclopaedia Britannica, «St. Nicholas»: Mira, século IV, falta de documentos, 6 de dezembro, <em>Sinterklaas</em> e Nova Amesterdão. <a href="https://www.britannica.com/biography/Saint-Nicholas" rel="noopener">britannica.com</a></li>
+<li>Britannica Kids, «Saint Nicholas Day»: sapatos e meias junto à lareira na noite de 5 de dezembro. <a href="https://kids.britannica.com/students/article/Saint-Nicholas-Day/343752" rel="noopener">kids.britannica.com</a></li>
+<li>St. Nicholas Center, «Who is St. Nicholas?»: a lenda do dote e os sapatos com cenouras e feno nos Países Baixos. <a href="https://www.stnicholascenter.org/who-is-st-nicholas" rel="noopener">stnicholascenter.org</a></li>
+<li>Diário de Notícias, Maria João Martins, «Antes do Pai Natal, havia as cartas ao Menino Jesus» (23 dez 2020): o sapatinho na chaminé, o Menino Jesus e os CTT em 1985. <a href="https://www.dn.pt/arquivo/diario-de-noticias/antes-do-pai-natal-havia-as-cartas-ao-menino-jesus-13151534.html" rel="noopener">dn.pt</a></li>
+<li>RFM, Ana Margarida Oliveira, «Porque é que pomos, no Natal, meias na lareira?» (17 dez 2018): a lenda de Crispim e Crispiano. <a href="https://rfm.pt/atualidade/5128/porque-e-que-pomos-no-natal-meias-na-lareira" rel="noopener">rfm.pt</a></li>
+</ul>
+""",
+faq=[
+("Quem inventou o amigo secreto?", "Ninguém sabe ao certo. Não há um documento com o nome de um inventor nem uma data. Uma das hipóteses mais citadas liga o jogo à julklapp sueca, em que se batia à porta e se atirava uma prenda para dentro sem se ver quem a trazia."),
+("Porque se põe o sapatinho na chaminé?", "A explicação mais conhecida vem da lenda de São Nicolau, que terá atirado ouro por uma janela para os sapatos ou as meias que secavam junto ao lume. Em Portugal, até meados dos anos 1980, as crianças punham o sapatinho na chaminé à espera das prendas do Menino Jesus."),
+("Quem trazia as prendas em Portugal antes do Pai Natal?", "O Menino Jesus. O Pai Natal começou a aparecer nos anos 1970 e só em meados dos anos 1980 passou a ser a figura principal, segundo uma reportagem do Diário de Notícias."),
+("Qual é a diferença entre amigo secreto e amigo oculto?", "Nenhuma: é o mesmo jogo. «Amigo oculto» é um dos nomes usados no Brasil; em Portugal diz-se amigo secreto."),
+("Quando é o dia de São Nicolau?", "A 6 de dezembro. Nos países onde se festeja, as crianças deixam os sapatos ou as meias junto à lareira na noite de 5 de dezembro."),
+],
+related=["regras-do-amigo-secreto", "troca-de-prendas-natal", "pistas-e-mensagens-amigo-secreto"],
+))
+
 IMAGES = {
 "regras-do-amigo-secreto": dict(
     cover="Ilustração de uma prancheta com uma lista de verificação, rodeada de caixas de prenda e um sapatinho de Natal pendurado",
@@ -2505,6 +2573,9 @@ IMAGES = {
 "amigo-secreto-solidario": dict(
     cover="Ilustração de uma caixa de recolha com um coração, cheia de frascos e um livro, ao lado de uma prenda e de um cachecol",
     figures=[dict(file="formas", after="formas", alt="Formas de amigo secreto solidário: uma prenda pequena com um coração, um frasco de compota caseira, um livro em segunda mão e um vale de tempo")]),
+"origem-do-amigo-secreto": dict(
+    cover="Ilustração de uma lareira acesa com uma meia pendurada, dois sapatinhos à frente, um deles com uma prenda, e um envelope fechado",
+    figures=[dict(file="julklapp", after="julklapp", alt="Uma porta com uma aldraba, uma prenda a voar em direção a ela, um pedaço de lenha no chão e um postal com versos")]),
 "como-funciona-o-sapatinho-privacidade": dict(
     cover="Ilustração de um envelope fechado com um cadeado, uma chave e um endereço de link do sorteio",
     figures=[dict(file="link", after="link", alt="Um endereço de link do sorteio com cadeado por cima de um envelope selado, entre uma chave e um cadeado")]),
