@@ -519,6 +519,8 @@ def write_404():
 IR = {
     "grupo": ("/#entrar", "o teu convite"),                             # mensagem que quem organiza partilha no grupo (/criar); desde 30 nov vai para «Entrar no meu sorteio» (quem a lê é convidado)
     # «Mais ajuda» na linha «Não encontras o email?» da secção #entrar da página inicial (30 nov).
+    # «Copiar lembrete para o grupo» na /org (2 dez): link igual para todos, sem nomes nem nada do link de organizador.
+    "org-lembrete": ("/#entrar", "o teu convite"),
     "nao-recebi": ("/#nao-recebi", "a resposta nas perguntas frequentes"),
     # «Depois de escolheres a prenda» no /r e no /sorteio (30 nov): sem nada do link do convite.
     "r/etiquetas": ("/cartoes-etiquetas-amigo-secreto-imprimir/", "as etiquetas para imprimir"),
