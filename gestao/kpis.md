@@ -146,6 +146,43 @@ Só números lidos nas fontes, com a data em que foram lidos. As tabelas acima f
 | Meta | semana 15–21 nov: FB 6 visualizadores, IG alcance 2, 49 conteúdos. 30 dias (24 out–22 nov) FB: 60 visualizações, 21 visualizadores, 116 visitas, 1 interação, 1 seguidor. Cliques em ligações: sem dados | 15 a 22 nov | Meta Business Suite | 23 nov |
 | Visitas ao site (origem do pico de 22 nov) | sem dados: precisa de login do Diogo (a Cloudflare pediu início de sessão) | 22 nov | Cloudflare Web Analytics | 23 nov |
 
+## 2 dez 2026 (quarta) · leitura rápida + medições do dia
+
+Lido pelo `analista` a 2 dez, ~8:00–8:20 (Lisboa). Painel lido pelo gestor às 7:55. Amazon atualizado a 2 dez às 02:35 CET. Search Console com dados até 30 nov. Cloudflare em dias UTC, sem bots, páginas vistas (amostragem adaptativa).
+
+### Números
+
+| Indicador | Valor | Período | Fonte |
+| --- | --- | --- | --- |
+| Painel | 1 dez 11 sorteios / 90 convites / 84 sortearam; 30 nov 14 / 157 / 113; total 162 / 1 366 / 1 052 (77 %); semana 30 nov–6 dez 25 até agora (23–29 nov: 89) | até 2 dez, 7:55 | `/painel` (gestor) |
+| **Amazon: 1.º pedido** | **30 nov: 1 produto pedido, 6,99 €** (3 cliques nesse dia); enviado a 1 dez → **ganhos 0,28 €** (comissão 4,01 %). É um produto **indireto** (compraram outra coisa, não o produto da ligação) | 30 nov–1 dez | Amazon Afiliados |
+| Amazon 1 dez / dezembro | 1 dez: 2 cliques, 0 pedidos, 1 enviado (6,99 €, 0,28 €). Dezembro até agora = só 1 dez | 1 dez | Amazon Afiliados |
+| Amazon novembro | 75 cliques (2–30 nov), 1 pedido, 6,99 € de vendas; 30 dias (2 nov–1 dez) 77 cliques, 1 pedido, conversão 1,30 %, ganhos 0,28 € | 2 nov–1 dez | Amazon Afiliados |
+| Amazon por código | **Lê-se agrupando por «Número de referência»:** sapatinhonata-21 46 cliques, 0 pedidos · **«Other» 31 cliques, 1 pedido (o de 6,99 €)**. A conta só tem o código sapatinhonata-21 registado (é o único nas listas), por isso `sapatinhores-21` (/r) e `sapatinhoredes-21` (redes) aparecem juntos como «Other» e não se separam | 2 nov–1 dez | Amazon Afiliados |
+| Visitas ao site | 1 dez **178 páginas vistas / 138 visitas**; 30 nov 311 / 245; 2 dez 19 / 15 até ~8:10 | dias UTC | Cloudflare Web Analytics |
+| Início → /criar | 1 dez: / 32, /criar 61 (o /criar teve mais vistas do que o início: muita gente entra direto no /criar); 30 nov: / 124, /criar 72 (58 %) | 30 nov–1 dez | Cloudflare |
+| Origem 1 dez (páginas vistas) | direto 128, sapatinho-natal.pt 40, facebook.com 4, app Gmail 4, bing 2; **google 0** | 1 dez | Cloudflare |
+| `/ir/` pedidas | /ir/amazon/prazo/* **0** · /ir/amazon/ate-*/ **1** (ate-30/perfumes, 30 nov) · /ir/amazon/livre/* **2** (livre/ate-50, 1 dez) · /ir/r/etiquetas/ **0** · /ir/r/pistas/ **0** · /ir/nao-recebi/ **1** (30 nov) · /ir/grupo/ 30 nov 11, 1 dez 3, 2 dez 4 · /ir/mais-30/ **0** · /ir/apoio/* **0** | 30 nov–2 dez | Cloudflare |
+| Outras `/ir/` | **/ir/guia/ 1 dez 19** (30 nov 3) · /ir/prendas/ate-10/ 7 + 4 · /ir/prendas/ideias/ 7 + 3 · /ir/prendas/ultima-hora/ 2 + 4 · /ir/email-prendas/* 2 + 2 · /ir/email/ 0 + 1 (30 nov + 1 dez) | 30 nov–1 dez | Cloudflare |
+| Páginas medidas (site) | /prendas-amigo-secreto-ate-5-euros/ 30 nov 2, 1 dez 4 · /amigo-secreto-solidario/ 30 nov 1, 1 dez 0 · /cartoes-etiquetas-amigo-secreto-imprimir/ 0 · /r 0 | 30 nov–1 dez | Cloudflare |
+| Google 7 dias | **23 cliques / 53 impressões / CTR 43,4 % / posição 28,7**; por dia 24 nov 5/9 · 25 5/8 · 26 1/3 · 27 1/4 · 28 3/11 · 29 6/11 · 30 2/7 | 24–30 nov | Search Console |
+| Google, páginas | / 22 / 38 / pos. 7,9 · /privacidade/ 1 / 1 · /regras-do-amigo-secreto/ 0 / 12 / 98,8 · /criar 0 / 4 / 3,2 · /amigo-secreto-na-empresa/ 0 / 1 · **/prendas-amigo-secreto-ate-5-euros/ 0 / 1 / pos. 25** (melhorada a 26 nov; era 0) · /amigo-secreto-solidario/ e /cartoes-etiquetas-…/ **0 impressões** (novas, 29–30 nov) | 24–30 nov | Search Console |
+| Google, pesquisas | «amigo secreto» 0 / 12 / **pos. 98,8** · «amigo secreto online»: sem dados (não aparece) · «prendas até 5 euros» 0 / 1 / 25 · «sorteio amigo secreto» 0 / 1 / 66 · «sorteio amigo secreto email» 0 / 1 / 60 | 24–30 nov | Search Console |
+| Buy Me a Coffee | a página pública continua só com «Follow» (sem botão do café); «Recent supporters» vazio. Contributos: sem dados (no Chrome a sessão do BMC não está aberta, aparece «Login») | 2 dez | buymeacoffee.com/sapatinho |
+
+### O que mudou
+
+- Subiu: Google 23 cliques / 53 impressões (22–28 nov: 17 / 40), quase tudo na página inicial (posição 7,9). Amazon com o **1.º pedido** (0,28 € de ganhos).
+- Desceu: visitas 1 dez 178 pv contra 311 a 30 nov; Amazon só 2–3 cliques por dia desde 26 nov.
+- Prendas da Amazon no /r (tarefa de hoje): os códigos do /r e das redes juntos tiveram 31 cliques em 30 dias e o único pedido; as /ir/amazon/* do /r tiveram 3 vistas em 30 nov–1 dez e as /ir/amazon/prazo/* 0.
+
+### Alarmes
+
+- Google sem recuperação nas páginas de prendas (só até 5 € com 1 impressão; restantes a 0 há ~3 semanas); «amigo secreto» na posição ~99; Google trouxe 0 visitas a 1 dez na Cloudflare.
+- Amazon: códigos `sapatinhores-21` e `sapatinhoredes-21` não estão registados na conta (aparecem como «Other») → o /r e as redes não se medem em separado.
+- Buy Me a Coffee: botão do café ainda não aparece (desde a criação).
+- /ir/r/etiquetas/, /ir/r/pistas/, /ir/mais-30/, /ir/apoio/* a 0 desde a publicação de 30 nov.
+
 ## 30 nov 2026 (segunda) · KPIs completos
 
 Lido pelo `analista` a 30 nov de manhã (Lisboa). Painel lido pelo gestor às 7:50. Search Console com dados até 28 nov. Amazon atualizado a 30 nov às 02:45 CET. Cloudflare em dias WET, sem bots.
@@ -260,3 +297,4 @@ Lido pelo `analista` entre as 7:47 e as 8:00 (Lisboa). Testes descontados: 25 no
 
 - 28 nov (leitura rápida), ~7:45–8:00 (analista + suporte): **Painel:** 27 nov fechou com 14 sorteios / 144 convites / 137 sortearam, 0 «sem 2.º email»; 28 nov 2 / 18 / 11 até 8:00; total 115 / 930 / 675 (73 %); semana 23–29 nov 67 com testes (~65 reais; 16–22 nov: 27). **Brevo:** 27 nov 284 enviados, 275 entregues, 6 rejeitados; 21–28 nov 1 306 enviados, 97,47 % entregues, 0 % queixas. **Amazon** (atualizado 28 nov 02:45 CET): 27 nov (Black Friday) 7 cliques, 0 pedidos, 0 €; 1–27 nov 69 cliques, 0 pedidos, 0 €. **Google** (20–26 nov): 13 cliques / 27 impressões / posição 40,8; «amigo secreto» 9 impressões, 0 cliques, posição 99,6. **Cloudflare:** início → /criar 46 % / 65 % / 68 % (25/26/27 nov); /ir/sorteio/ 0, /ir/grupo/ 6, /ir/emails/ 0, /ir/lembrete/ 0 (25–27 nov); /ir/email*/ 5 (26–28 nov); /ir/amazon/* 0 reais (só o teste). **Meta** (FB, 29 out–26 nov): 66 visualizações, 23 pessoas, 1 seguidor novo.
 - 29 nov (leitura rápida), ~7:55 (gestor): **Painel:** 28 nov fechou com 8 sorteios / 67 convites / 60 sortearam, 0 «sem 2.º email»; 29 nov 1 / 6 / 10 até 7:55; total 122 / 985 / 734 (75 %), 8,1 pessoas por sorteio; semana 23–29 nov 74 no painel (~71 reais; 16–22 nov: 27). Limites: até 5 € 12, até 10 € 43, até 15 € 5, até 20 € 23, até 30 € 4, mais de 30 € 9, sem limite 26. Amazon, Google e Brevo não lidos neste turno.
+- 2 dez, ~8:00–8:20 (analista, leitura rápida): ver secção «2 dez 2026 (quarta)». **Amazon: 1.º pedido** (30 nov, 6,99 €, enviado a 1 dez, 0,28 € de ganhos; 30 dias 77 cliques); por código: sapatinhonata-21 46 cliques, «Other» (/r + redes) 31 cliques e o pedido. Google 24–30 nov 23 cliques / 53 impressões / posição 28,7; até 5 € 1 impressão (pos. 25). Cloudflare 1 dez 178 pv / 138 visitas; /ir/amazon/* 3, /ir/r/* 0, /ir/apoio/* 0, /ir/guia/ 19. BMC sem botão do café.
