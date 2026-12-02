@@ -2,10 +2,10 @@
   "agentes": {
     "gestor": {
       "estado": "trabalhar",
-      "feitos": 4,
-      "tarefa": "Pedir indexação da página da origem no almoço",
-      "ultimo": "Site publicado com 3 melhorias e a página da origem",
-      "atualizado": "2026-12-02T09:20:00Z"
+      "feitos": 5,
+      "tarefa": "Turno da tarde: caixa, recados e reparos do qa de 3 dez",
+      "ultimo": "Indexação da página da origem pedida",
+      "atualizado": "2026-12-02T12:15:00Z"
     },
     "seo": {
       "estado": "descanso",
@@ -17,16 +17,16 @@
     "outreach": {
       "estado": "trabalhar",
       "feitos": 5,
-      "tarefa": "Lembretes de 3 dez (contactos de 26 nov)",
+      "tarefa": "Lembretes de 3 dez e oferecer a página da origem a blogues de educadoras",
       "ultimo": "3 contactos novos e 2 lembretes enviados",
-      "atualizado": "2026-12-02T09:20:00Z"
+      "atualizado": "2026-12-02T12:15:00Z"
     },
     "social-media": {
       "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "Story da origem do amigo secreto",
-      "ultimo": "Stories das etiquetas e da página solidária agendadas",
-      "atualizado": "2026-12-02T09:20:00Z"
+      "feitos": 3,
+      "tarefa": "Confirmar as stories de hoje",
+      "ultimo": "Story da origem do amigo secreto agendada (5 dez)",
+      "atualizado": "2026-12-02T12:15:00Z"
     },
     "analista": {
       "estado": "trabalhar",
@@ -79,10 +79,6 @@
     ],
     "preciso": "Ver na Amazon se os códigos sapatinhores-21 e sapatinhoredes-21 estão criados; ativar os pagamentos do Buy Me a Coffee (senão a linha sai a 4 dez).",
     "diario": [
-      {
-        "quando": "2026-11-25T20:05:00+00:00",
-        "texto": "Noite: 25 nov com 13 sorteios e 101 a sortear (máximo); semana já com 34 sorteios. Story de 11 dez agendada: Meta completo até 20 dez. 1 pedido de ajuda respondido."
-      },
       {
         "quando": "2026-11-26T08:50:00+00:00",
         "texto": "Manhã de 26 nov: 25 nov fechou com 15 sorteios reais (recorde); semana 37 (+37 %). Página até 5 € publicada; teste de entrega certo; 9 832 emails no plano."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-02T09:20:00Z",
         "texto": "Manhã: publicado o site (número real na inicial, lembrete da /org, página da origem); 1.º pedido da Amazon; 3 contactos e 2 stories."
+      },
+      {
+        "quando": "2026-12-02T12:15:00Z",
+        "texto": "Almoço: indexação da página da origem pedida; story da origem agendada para sábado; caixa sem novidades."
       }
     ],
     "recados": [
@@ -218,6 +218,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 77
     },
-    "atualizado": "2026-12-02T09:20:00Z"
+    "atualizado": "2026-12-02T12:15:00Z"
   }
 }
