@@ -80,10 +80,6 @@
     "preciso": "Ver na Amazon se os códigos sapatinhores-21 e sapatinhoredes-21 estão criados; ativar os pagamentos do Buy Me a Coffee (senão a linha sai a 4 dez).",
     "diario": [
       {
-        "quando": "2026-11-26T08:50:00+00:00",
-        "texto": "Manhã de 26 nov: 25 nov fechou com 15 sorteios reais (recorde); semana 37 (+37 %). Página até 5 € publicada; teste de entrega certo; 9 832 emails no plano."
-      },
-      {
         "quando": "2026-11-26T11:55:00Z",
         "texto": "Almoço: manhã sem sorteios reais; teste de ponta a ponta certo (site, /r e contador a funcionar)."
       },
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-02T12:15:00Z",
         "texto": "Almoço: indexação da página da origem pedida; story da origem agendada para sábado; caixa sem novidades."
+      },
+      {
+        "quando": "2026-12-02T15:55:00Z",
+        "texto": "Tarde: caixa sem novidades; site e API certos; nada para publicar (o trabalho de hoje saiu de manhã)."
       }
     ],
     "recados": [
@@ -218,6 +218,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 77
     },
-    "atualizado": "2026-12-02T12:15:00Z"
+    "atualizado": "2026-12-02T15:55:00Z"
   }
 }
