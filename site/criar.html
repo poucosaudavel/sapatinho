@@ -58,6 +58,7 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
 .orgsave .btn.ghost:hover{border-color:var(--ink)}
 .orgsave input{background:#fff;font-size:.9rem}
 .orgsave .row-actions .btn{flex:1 1 auto;min-height:48px}
+.orgsave .row-actions a.btn{text-align:center} /* «Abrir a minha página de organizador» parte em 2 linhas a 360 px */
 .orgsave .note{font-size:.88rem;color:var(--ink);margin:0}
 .leavewarn{background:var(--paper-2);border-left:3px solid var(--ember);border-radius:4px;padding:10px 12px;font-size:.9rem;color:var(--ink);margin:0}
 .x{flex:none;width:38px;height:44px;border:1px solid var(--line);background:transparent;border-radius:4px;color:var(--muted);font-size:1.1rem;cursor:pointer}
@@ -195,6 +196,9 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
           <button type="button" class="btn" id="copyOrg">Copiar link</button>
           <button type="button" class="btn ghost" id="saveOrg">Guardar num ficheiro</button>
           <button type="button" class="btn ghost" id="shareOrg" hidden>Enviar para mim</button>
+          <!-- «Abrir a minha página de organizador» (ideia do CIO de 2 dez): abre a /org noutro separador, que fica no
+               histórico deste navegador; conta como guardado (orgKept). O href só é posto por orgReady(). -->
+          <a class="btn ghost" id="openOrg" href="/org" target="_blank" rel="noopener" aria-label="Abrir a minha página de organizador (abre noutro separador)">Abrir a minha página de organizador</a>
         </div>
         <p class="note">É a única forma de reenviares um convite a quem o perder. Este link não vai por email e nós não guardamos cópia: se o perderes, não o conseguimos recuperar. Quem tiver este link consegue abrir o convite de cada pessoa, por isso guarda-o só para ti e não abras os convites dos outros, ou ficas a saber quem lhes saiu.</p>
       </div>
@@ -379,7 +383,7 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
     err.hidden = false; err.scrollIntoView({behavior:"smooth", block:"center"});
   }
 
-  /* Link de organizador (produto, 26 nov): copiar, guardar num .txt ou enviar para si próprio.
+  /* Link de organizador (produto, 26 nov): copiar, guardar num .txt, enviar para si próprio ou (2 dez) abrir a /org noutro separador.
      O link só existe nesta página (não vai por email nem fica guardado no Sapatinho).
      Reparos do qa (27 nov): orgKept só fica verdadeiro quando copiar, guardar ou enviar resulta mesmo;
      enquanto for falso, sair da página pede confirmação (beforeunload) e «Criar outro sorteio» precisa de 2 cliques,
@@ -436,6 +440,9 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
         markKept(); flash(save, "Ficheiro guardado");
       } catch (ex) { save.textContent = "Não foi possível guardar: usa «Copiar link»"; save.disabled = true; }
     };
+    var openBtn = document.getElementById("openOrg");
+    openBtn.href = org;
+    openBtn.onclick = function(){ markKept(); };
     var share = document.getElementById("shareOrg");
     if (navigator.share) {
       share.hidden = false;

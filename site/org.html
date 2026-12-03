@@ -27,6 +27,8 @@
 .page{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:24px;padding-block:16px 0}
 .page h1{font-size:clamp(2rem,5vw,2.8rem);line-height:1.05;margin-top:10px}
 .panel{padding:30px 28px 26px;display:flex;flex-direction:column;gap:14px}
+/* «Guarda esta página nos favoritos» (ideia do CIO de 2 dez). */
+.fav{margin:0;font-size:.95rem;color:var(--ink)}
 .warn{background:var(--paper-2);border-radius:4px;padding:12px 14px;font-size:.92rem;color:var(--ink)}
 .res{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;border-top:1px solid var(--line);padding-top:12px}
 .res b{font-family:var(--display);font-weight:400;font-size:1.25rem;color:var(--ink)}
@@ -82,6 +84,7 @@
   }
   document.getElementById("title").textContent = o.g;
   box.innerHTML =
+    '<p class="fav">Guarda esta página nos favoritos: é aqui que reenvias um convite a quem o perder.</p>' +
     '<div class="warn">Se alguém perdeu o convite, copia o link dessa pessoa e envia-lho por email. Não abras os links dos outros, ou ficas a saber quem lhes saiu.</div>' +
     o.links.map(function(x,i){
       return '<div class="res"><div style="min-width:0"><b>'+Sap.esc(x.n)+'</b><small>'+Sap.esc(x.e || "")+'</small></div>'+

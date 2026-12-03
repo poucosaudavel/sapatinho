@@ -345,6 +345,7 @@ HOME_FAQ = [
 ("Posso sair-me a mim próprio?", 'Não. O teu nome nunca entra no teu sorteio. Com papelinhos isto acontece muitas vezes: comparamos as alternativas em <a href="/como-fazer-sorteio-amigo-secreto/">como fazer o sorteio do amigo secreto</a>.'),
 ("Dá para fazer amigo secreto à distância?", 'Sim. O sorteio é por email, por isso ninguém precisa de estar junto. Vê o guia do <a href="/amigo-secreto-a-distancia/">amigo secreto à distância</a>.'),
 ("Não recebi o email. E agora?", "Procura na pasta de spam ou promoções por um email do Sapatinho. Se não estiver lá, pede a quem organizou para te reenviar o convite. O teu resultado não se perde."),
+("Perdi o link de organizador. E agora?", "Procura nas Transferências o ficheiro «sapatinho-organizador-….txt», se carregaste em «Guardar num ficheiro», e vê se o separador com a página de organizador ainda está aberto. Se abriste essa página neste navegador, escreve «sapatinho-natal.pt/org» na barra de endereços: o navegador pode sugeri-la a partir do histórico. O Sapatinho não guarda cópia do link de organizador e não o pode enviar. Se nada disto resultar, quem não recebeu o convite só o recebe com um sorteio novo."),
 ("Porque é que às vezes não dá para enviar os convites?", "O Sapatinho é grátis e envia os emails através de um serviço que tem um limite de emails por dia. Quando os convites de um grupo ultrapassariam esse limite, o sorteio não é feito nesse dia, para não ficar só uma parte do grupo com o convite. O limite recomeça à meia-noite (hora de Portugal): se deixaste a página do sorteio aberta, basta carregar outra vez no botão de enviar depois dessa hora. Também podes copiar a lista do grupo para a teres guardada."),
 ("Quantas pessoas podem participar?", "Entre 3 e 30 pessoas por sorteio. Para grupos maiores, como empresas, faz um sorteio por equipa."),
 ]
@@ -366,12 +367,13 @@ HOW_SECTION = """<section id="como-funciona">
 # Perguntas com endereço próprio na página inicial (/#<id>): o script da página abre a resposta.
 FAQ_IDS = {"Porque é que às vezes não dá para enviar os convites?": "limite-de-emails",
            "Quantas pessoas podem participar?": "quantas-pessoas",
-           "Não recebi o email. E agora?": "nao-recebi"}
+           "Não recebi o email. E agora?": "nao-recebi",
+           "Perdi o link de organizador. E agora?": "perdi-link-organizador"}
 # Número real na página inicial (ideia do CIO de 30 nov, aprovada): texto fixo, sem contador nem pedidos à API.
 # Arredonda-se sempre para baixo, ao milhar abaixo dos convites reais do /painel (sem os de teste). Só muda quando o
 # gestor confirma no /painel que se passou o patamar seguinte (2 000, …). 2 dez: 1 366 convites → «mais de 1 000».
 HOME_PROOF = '<p class="proof">Este Natal, mais de 1&nbsp;000 pessoas já foram convidadas para um amigo secreto no Sapatinho.</p>'
-JOIN_HELP = '<p class="join-help">Não encontras o email? Procura «Sapatinho» no spam e em Promoções; se não estiver lá, pede a quem organizou para te reenviar o convite. <a href="/ir/nao-recebi/">Mais ajuda</a></p>'
+JOIN_HELP = '<p class="join-help">Não encontras o email? Procura «Sapatinho» no spam e em Promoções; se não estiver lá, pede a quem organizou para te reenviar o convite. <a href="/ir/nao-recebi/">Mais ajuda</a> · <a href="/ir/org-perdido/">Perdeste o link de organizador?</a></p>'
 
 def faq_id(q):
     return f' id="{FAQ_IDS[q]}"' if q in FAQ_IDS else ""
@@ -522,6 +524,9 @@ IR = {
     # «Copiar lembrete para o grupo» na /org (2 dez): link igual para todos, sem nomes nem nada do link de organizador.
     "org-lembrete": ("/#entrar", "o teu convite"),
     "nao-recebi": ("/#nao-recebi", "a resposta nas perguntas frequentes"),
+    # «Perdeste o link de organizador?» na mesma linha (ideia do CIO de 2 dez): a resposta «Perdi o link de organizador. E agora?».
+    # Passa por /ir/ (e não só pela âncora) porque a página inicial só abre a pergunta ao carregar.
+    "org-perdido": ("/#perdi-link-organizador", "a resposta nas perguntas frequentes"),
     # «Depois de escolheres a prenda» no /r e no /sorteio (30 nov): sem nada do link do convite.
     "r/etiquetas": ("/cartoes-etiquetas-amigo-secreto-imprimir/", "as etiquetas para imprimir"),
     "r/pistas": ("/pistas-e-mensagens-amigo-secreto/", "as ideias de pistas"),
