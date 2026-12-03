@@ -1250,6 +1250,7 @@ related=["ideias-de-prendas-amigo-secreto", "prendas-amigo-secreto-ate-10-euros"
 PAGES.append(dict(
 slug="prendas-amigo-secreto-ate-15-euros",
 date="2026-10-31",
+modified="2026-12-03",
 nav="Prendas até 15 €",
 short="Prendas até 15 €",
 card="36 ideias para o meio-termo entre 10 e 20 €, por tipo de pessoa.",
@@ -1272,6 +1273,7 @@ body="""
 </ol></nav>
 
 <p>Os preços entre parênteses são aproximados e mudam de loja para loja e com as promoções. Confirma o valor antes de comprar.</p>
+<p><strong>Já sabes quem te saiu e a troca é daqui a poucos dias?</strong> Quase tudo nesta página também se compra numa loja física: em cada secção dizemos onde costuma haver. As encomendas online demoram mais perto do Natal; se o prazo estiver apertado, vê também as <a href="/prendas-ultima-hora-amigo-secreto/">prendas de última hora</a>.</p>
 
 <h2 id="cozinha">Para quem gosta de cozinhar</h2>
 <ul>
@@ -1282,6 +1284,7 @@ body="""
 <li>Um conjunto de colheres e chávenas de medida em inox (8 a 14 €)</li>
 <li>Um pacote de café de especialidade em grão ou moído (8 a 15 €)</li>
 </ul>
+<p>Onde encontrar: molhos, mel, vinagres e café na zona gourmet do supermercado ou numa mercearia fina; raladores e colheres de medida numa loja de utensílios de cozinha ou no IKEA.</p>
 <p class="shop">Procurar na Amazon: [[amz:salsa picante artesanal|molhos picantes]] · [[amz:rallador microplane|raladores finos]] · [[amz:cucharas medidoras acero inoxidable|colheres de medida]]</p>
 
 <h2 id="ler">Para quem gosta de ler</h2>
@@ -1292,6 +1295,7 @@ body="""
 <li>Um caderno de capa de tecido, para guardar citações (8 a 14 €)</li>
 <li>Um livro de bolso com uma tablete de chocolate e um chá, num conjunto montado por ti (12 a 15 €)</li>
 </ul>
+<p>Onde encontrar: livros e romances gráficos numa livraria ou na FNAC; marcadores e cadernos numa papelaria ou na Flying Tiger.</p>
 <p class="shop">Procurar na Amazon: [[amz:marcapaginas magneticos|marcadores magnéticos]] · [[amz:cuaderno tapa tela|cadernos de tecido]]</p>
 
 <h2 id="jogos">Para quem gosta de jogos</h2>
@@ -1302,6 +1306,7 @@ body="""
 <li>Um livro de enigmas, de lógica ou de sudokus difíceis (8 a 14 €)</li>
 <li>Um jogo de cartas de desenhar e adivinhar (10 a 15 €)</li>
 </ul>
+<p>Onde encontrar: numa loja de jogos de tabuleiro, na FNAC ou numa loja de brinquedos; os livros de enigmas também na livraria.</p>
 <p class="shop">Procurar na Amazon: [[amz:juego de cartas dos jugadores|jogos para dois]] · [[amz:ajedrez magnetico viaje|xadrez de viagem]] · [[amz:libro de acertijos logica|livros de enigmas]]</p>
 
 <h2 id="colega">Para um colega de trabalho</h2>
@@ -1312,6 +1317,7 @@ body="""
 <li>Um porta-cartões ou uma carteira fina (10 a 15 €)</li>
 <li>Um conjunto de marcadores fluorescentes e notas autocolantes bonitas (8 a 14 €)</li>
 </ul>
+<p>Onde encontrar: tapetes de rato e candeeiros na Worten ou no IKEA; garrafas térmicas com filtro numa loja de chás ou de utensílios de cozinha; marcadores e notas numa papelaria.</p>
 <p class="shop">Procurar na Amazon: [[amz:alfombrilla raton grande escritorio|tapetes de rato grandes]] · [[amz:lampara led escritorio usb|candeeiros de secretária]] · [[amz:termo te con filtro|garrafas para chá]] · [[amz:tarjetero minimalista|porta-cartões]]</p>
 <p>Mais ideias, por limite, nas <a href="/prendas-amigo-secreto-colegas/">prendas para colegas de trabalho</a>. Para organizar a troca, vê o guia do <a href="/amigo-secreto-na-empresa/">amigo secreto na empresa</a>.</p>
 
@@ -1323,6 +1329,7 @@ body="""
 <li>Um sabonete artesanal português com uma toalha de mãos (10 a 15 €)</li>
 <li>Uma vela LED com temporizador, que não tem chama (8 a 15 €)</li>
 </ul>
+<p>Onde encontrar: canecas feitas à mão numa loja de artesanato ou num mercado de Natal; almofadas, sprays e velas LED no IKEA, na Flying Tiger ou numa loja de decoração; sabonetes numa loja de produtos portugueses.</p>
 <p class="shop">Procurar na Amazon: [[amz:almohadilla termica semillas microondas|almofadas de sementes]] · [[amz:spray almohada lavanda|sprays de almofada]] · [[amz:velas led temporizador|velas LED]]</p>
 
 <h2 id="desporto">Para quem faz desporto</h2>
@@ -1333,6 +1340,7 @@ body="""
 <li>Um conjunto de bandas elásticas para exercício em casa (10 a 15 €)</li>
 <li>Uma bolsa de cintura para caminhadas (10 a 15 €)</li>
 </ul>
+<p>Onde encontrar: tudo isto numa loja de desporto, como a Decathlon.</p>
 <p class="shop">Procurar na Amazon: [[amz:toalla microfibra deporte|toalhas de microfibra]] · [[amz:brazalete movil correr|braçadeiras]] · [[amz:bandas elasticas ejercicio|bandas elásticas]] · [[amz:riñonera running|bolsas de cintura]]</p>
 
 <h2 id="tudo">Para quem «tem tudo»</h2>
@@ -1343,6 +1351,7 @@ body="""
 <li>Um mapa de raspar, para marcar os sítios por onde a pessoa já passou (10 a 15 €)</li>
 <li>Um alecrim ou um loureiro num vaso de barro (8 a 15 €)</li>
 </ul>
+<p>Onde encontrar: doces na pastelaria; licores numa garrafeira ou no supermercado; bilhetes na bilheteira ou no site do cinema; plantas num viveiro, numa florista ou no mercado.</p>
 <p class="shop">Procurar na Amazon: [[amz:mapa mundi rascar|mapas de raspar]] · [[amz:maceta barro|vasos de barro]]</p>
 <p>Também há ideias até 15 € arrumadas por gostos nas <a href="/prendas-amigo-secreto-homem/#ate-15">prendas de amigo secreto para homem</a> e nas <a href="/prendas-amigo-secreto-mulher/#ate-15">prendas de amigo secreto para mulher</a>.</p>
 
@@ -2605,13 +2614,15 @@ QUICK = {
     ("especiarias", "Conjunto de especiarias", "até 10 €", "Para quem gosta de cozinhar.", "set especias regalo"),
     ("garrafa", "Garrafa reutilizável", "até 10 €", "Para quem leva água para todo o lado.", "botella reutilizable"),
 ]),
-"prendas-amigo-secreto-ate-15-euros": dict(items=[
-    ("molho", "Molho picante artesanal", "6 a 12 €", "Para quem põe picante em tudo.", "salsa picante artesanal"),
-    ("cartas", "Jogo de cartas para dois", "10 a 15 €", "Para quem joga a dois em casa.", "juego de cartas dos jugadores"),
-    ("candeeiro", "Candeeiro LED de secretária", "10 a 15 €", "Para um colega de trabalho.", "lampara led escritorio usb"),
-    ("termica", "Garrafa térmica para chá", "10 a 15 €", "Para quem bebe chá o dia todo.", "termo te con filtro"),
-    ("vela", "Vela LED com temporizador", "8 a 15 €", "Para quem gosta de estar em casa, sem chama.", "velas led temporizador"),
-    ("mapa", "Mapa de raspar", "10 a 15 €", "Para quem «tem tudo» e gosta de viajar.", "mapa mundi rascar"),
+"prendas-amigo-secreto-ate-15-euros": dict(
+    intro="Encontram-se online e também em lojas físicas: em cada uma dizemos o tipo de loja onde costuma haver. Os preços são aproximados e mudam com as promoções: confirma o valor antes de comprar.",
+    items=[
+    ("molho", "Molho picante artesanal", "6 a 12 €", "Para quem põe picante em tudo.", "salsa picante artesanal", "supermercado (zona gourmet) ou mercearia fina"),
+    ("cartas", "Jogo de cartas para dois", "10 a 15 €", "Para quem joga a dois em casa.", "juego de cartas dos jugadores", "loja de jogos, FNAC ou loja de brinquedos"),
+    ("candeeiro", "Candeeiro LED de secretária", "10 a 15 €", "Para um colega de trabalho.", "lampara led escritorio usb", "Worten ou IKEA"),
+    ("termica", "Garrafa térmica para chá", "10 a 15 €", "Para quem bebe chá o dia todo.", "termo te con filtro", "Loja de chás ou de utensílios de cozinha"),
+    ("vela", "Vela LED com temporizador", "8 a 15 €", "Para quem gosta de estar em casa, sem chama.", "velas led temporizador", "IKEA, Flying Tiger ou loja de decoração"),
+    ("mapa", "Mapa de raspar", "10 a 15 €", "Para quem «tem tudo» e gosta de viajar.", "mapa mundi rascar", "loja de presentes"),
 ]),
 "prendas-amigo-secreto-ate-20-euros": dict(items=[
     ("dados", "Jogo de tabuleiro pequeno", "12 a 20 €", "Para famílias e grupos de amigos.", "juego de mesa familiar"),
