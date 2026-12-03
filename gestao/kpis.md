@@ -146,6 +146,53 @@ Só números lidos nas fontes, com a data em que foram lidos. As tabelas acima f
 | Meta | semana 15–21 nov: FB 6 visualizadores, IG alcance 2, 49 conteúdos. 30 dias (24 out–22 nov) FB: 60 visualizações, 21 visualizadores, 116 visitas, 1 interação, 1 seguidor. Cliques em ligações: sem dados | 15 a 22 nov | Meta Business Suite | 23 nov |
 | Visitas ao site (origem do pico de 22 nov) | sem dados: precisa de login do Diogo (a Cloudflare pediu início de sessão) | 22 nov | Cloudflare Web Analytics | 23 nov |
 
+## 3 dez 2026 (quinta, KPIs completos)
+
+Lido pelo `analista` a 3 dez, ~7:50–8:20 (Lisboa). Painel lido pelo gestor às 7:46. Search Console com dados até 1 dez. Amazon atualizado a 3 dez às 02:33 CET. Cloudflare em dias UTC, sem bots, páginas vistas (amostragem adaptativa), via GraphQL da sessão do painel. Awin: sem dados (pede login). Brevo e Meta não lidos neste turno.
+
+### Os 5 números do gestor (semana a semana)
+
+| Número | Esta semana | Semana anterior | Variação | Fonte e hora |
+| --- | --- | --- | --- | --- |
+| Sorteios por semana | **30 nov–6 dez: 46 até agora** (30 nov 14 · 1 dez 11 · 2 dez 21 · 3 dez 0 até 7:46) | 23–29 nov: 89 (mesmos 3 dias, 23–25 nov: 38) | **+21 %** nos mesmos dias | `/painel` (gestor), 7:46 |
+| Receita de afiliados por semana | 26 nov–2 dez: **0,28 €** de ganhos (1 pedido de 6,99 € a 30 nov, enviado a 1 dez); 41 cliques | 19–25 nov: 0,00 € (44 cliques) | +0,28 € (base zero); cliques −7 % | Amazon Afiliados (3 dez 02:33 CET) |
+| Cliques do Google por semana | 25 nov–1 dez: **18 cliques / 45 impressões / CTR 40 % / posição 26,8** | 18–24 nov: 7 / 18 / 38,9 % / 49,8 | **+157 %** (base pequena) | Search Console (comparação «7 dias anteriores») |
+| Backlinks publicados | sem dados (último conhecido: 1, TechBit) | 1 | sem dados | não lido |
+| Sortearam ÷ convites | semana 30 nov–2 dez: **81 %** (398 de 490); total **78 %** (1 263 de 1 609) | 23–29 nov: 81 %; total a 2 dez 77 % | igual na semana; total +1 ponto | `/painel` (gestor) |
+
+### Leituras
+
+| Indicador | Valor | Período | Fonte |
+| --- | --- | --- | --- |
+| Painel | 2 dez fechou com **21 sorteios / 243 convites / 201 sortearam** (máximo de convites e de sortearam num dia); 3 dez 0 / 0 / 14 até 7:46; total 183 / 1 609 / 1 263 (78 %) | até 3 dez, 7:46 | `/painel` (gestor) |
+| Google por dia (cliques / impressões) | 25 nov 5/8 · 26 1/3 · 27 1/4 · 28 3/11 · 29 6/11 · 30 2/7 · **1 dez 0/1** | 25 nov–1 dez | Search Console |
+| Google, páginas | / 17 / 33 / pos. 8,6 · /privacidade/ 1 / 1 / 10 · /regras-do-amigo-secreto/ 0 / 9 / 98,4 · /criar 0 / 4 / 3,2 · /amigo-secreto-na-empresa/ 0 / 1 / 3 · /prendas-amigo-secreto-ate-5-euros/ 0 / 1 / 25 | 25 nov–1 dez | Search Console |
+| Google, pesquisas | «amigo secreto» 0 / 9 (semana anterior 8) · «prendas até 5 euros» 0 / 1 · «sorteio amigo secreto email» 0 / 1 · «sorteio amigo secreto» 0 / 1 (as dos 18 cliques estão ocultas pelo Google) | 25 nov–1 dez | Search Console |
+| Páginas de notoriedade | **Google: 0 impressões** em /amigo-secreto-solidario/, /cartoes-etiquetas-amigo-secreto-imprimir/ e /origem-do-amigo-secreto/ (não aparecem na lista de páginas). Estado de indexação: sem dados (a inspeção de URL não abriu por link direto). Cloudflare: solidário 30 nov 1 · 2 dez 2; cartões 2 dez 3; origem 2 dez 1 | 25 nov–2 dez | Search Console + Cloudflare |
+| Amazon dezembro | 1–2 dez: **25 cliques**, 0 pedidos, 1 produto enviado (6,99 €), **0,28 €** de ganhos | 1–2 dez | Amazon Afiliados |
+| Amazon por dia (cliques) | 24 nov 8 · 25 27 · 26 3 · 27 7 · 28 3 · 29 0 · 30 3 (1 pedido) · 1 dez 2 · **2 dez 23** | 24 nov–2 dez | Amazon Afiliados |
+| Amazon 30 dias e por código | 3 nov–2 dez: 98 cliques, 1 pedido, conversão 1,02 %, ganhos 0,28 €. Por «Número de referência»: **«Other» 52 cliques** / 1 pedido (a 2 dez: 31) · sapatinhonata-21 46 / 0 (a 2 dez: 46) → os cliques novos de 2 dez são quase todos «Other» (/r ou redes, que não se separam) | 3 nov–2 dez | Amazon Afiliados |
+| Visitas ao site | 30 nov **311 pv / 245 visitas** · 1 dez 178 / 138 · **2 dez 338 / 242** · 3 dez 23 / 20 até ~8:00; 30 nov–2 dez: 827 pv / 625 visitas | dias UTC | Cloudflare Web Analytics |
+| Início → /criar (pv /criar ÷ pv /) | 30 nov 58 % (72 ÷ 124) · 1 dez 191 % (61 ÷ 32) · 2 dez 60 % (62 ÷ 103); 3 dias 75 % (195 ÷ 259) | 30 nov–2 dez | Cloudflare |
+| /org | 30 nov 6 · 1 dez 5 · 2 dez 16 · 3 dez 2 | 30 nov–3 dez | Cloudflare |
+| `/ir/` das experiências de 30 nov (para os fechos de 4 dez) | **/ir/r/etiquetas/ 0 · /ir/r/pistas/ 0** · /ir/nao-recebi/ 1 (30 nov) · /ir/grupo/ 30 nov 11, 1 dez 3, 2 dez 7 · /ir/prendas/ultima-hora/ 2 · 4 · 2 · **/ir/amazon/prazo/*: 2** (2 dez: prazo/ate-15 1, prazo/ate-5 1) · /ir/amazon/ate-*: 3 (ate-30/perfumes 1 a 30 nov, ate-10/velas 2 a 2 dez) · /ir/amazon/livre/ate-50/ 2 (1 dez) · /ir/org-lembrete/ 1 (2 dez). Acima de 20 € (ate-30 + livre/ate-50): 3 | 30 nov–2 dez (3 dez sem nenhuma destas até ~8:00) | Cloudflare |
+| Outras `/ir/` | /ir/guia/ 3 · 19 · 4 · /ir/prendas/ate-15/ 1 · 0 · **12** · /ir/prendas/ideias/ 7 · 3 · 8 · /ir/prendas/ate-10/ 7 · 4 · 2 · /ir/prendas/engracadas/ 0 · 2 · 6 · /ir/email-prendas/ate-5/ 0 · 1 · 6 · /ir/email-prendas/ate-15/ 2 dez 3 · /ir/email/ 1 dez 1 (30 nov · 1 dez · 2 dez) | 30 nov–2 dez | Cloudflare |
+| Páginas mais vistas 2 dez | / 103 · /criar 62 · **/prendas-amigo-secreto-ate-5-euros/ 24** (1 dez 4) · **/prendas-amigo-secreto-ate-15-euros/ 20** · /org 16 · ideias 15 · engraçadas 14 | 2 dez | Cloudflare |
+| Origem 2 dez (páginas vistas) | direto 224, sapatinho-natal.pt 96, **google 7**, bing 5, app Gmail 3, facebook.com 2, yahoo 1 (1 dez: google 0) | 2 dez | Cloudflare |
+
+### O que mudou
+
+- Subiu: 2 dez foi o melhor dia em convites (243) e sortearam (201); visitas 338 pv (o dobro de 1 dez). Amazon 23 cliques a 2 dez, quase todos com código «Other». Google 25 nov–1 dez 18 cliques (+157 %), e a Cloudflare voltou a ver 7 visitas do Google a 2 dez.
+- Desceu: Google a 1 dez só 1 impressão e 0 cliques (os 18 cliques são de 25–30 nov). Receita: só os 0,28 € do pedido de 30 nov; 0 pedidos em dezembro.
+- Experiências de 30 nov (prazo, Amazon acima de 20 €, etiquetas e pistas no /r, «não recebi»): em 3 dias, etiquetas 0, pistas 0, prazo 2, acima de 20 € 3, «não recebi» 1. Os 23 cliques da Amazon a 2 dez não batem com as 4 vistas de /ir/amazon/* nesse dia: vieram de outro lado (hipótese: redes ou links diretos; não se separa porque os códigos não estão registados).
+
+### Alarmes
+
+- **Segundos emails perto do modo 1 email:** 2 dez 201 sortearam (≈ segundos emails, estimativa) contra 240 do modo 1 email (84 %) e 300 do teto. Se o pico continuar, um dia de 25+ sorteios liga o modo 1 email. Brevo 2 dez ≈ 444 emails (243 convites + ~201, estimativa; não lido); 30 nov ≈ 270, 1 dez ≈ 174 → se 3 dez passar 200, são dois dias seguidos acima de 200.
+- Google: páginas de notoriedade com 0 impressões (publicadas 29 nov–2 dez); páginas de prendas quase a 0 (só até 5 € com 1 impressão); «amigo secreto» posição ~98.
+- /ir/r/etiquetas/ e /ir/r/pistas/ a 0 em 3 dias de pico.
+- Queda de >30 % nos cliques: não (sobe +157 %).
+
 ## 2 dez 2026 (quarta) · leitura rápida + medições do dia
 
 Lido pelo `analista` a 2 dez, ~8:00–8:20 (Lisboa). Painel lido pelo gestor às 7:55. Amazon atualizado a 2 dez às 02:35 CET. Search Console com dados até 30 nov. Cloudflare em dias UTC, sem bots, páginas vistas (amostragem adaptativa).
@@ -299,3 +346,5 @@ Lido pelo `analista` entre as 7:47 e as 8:00 (Lisboa). Testes descontados: 25 no
 - 29 nov (leitura rápida), ~7:55 (gestor): **Painel:** 28 nov fechou com 8 sorteios / 67 convites / 60 sortearam, 0 «sem 2.º email»; 29 nov 1 / 6 / 10 até 7:55; total 122 / 985 / 734 (75 %), 8,1 pessoas por sorteio; semana 23–29 nov 74 no painel (~71 reais; 16–22 nov: 27). Limites: até 5 € 12, até 10 € 43, até 15 € 5, até 20 € 23, até 30 € 4, mais de 30 € 9, sem limite 26. Amazon, Google e Brevo não lidos neste turno.
 - 2 dez, ~8:00–8:20 (analista, leitura rápida): ver secção «2 dez 2026 (quarta)». **Amazon: 1.º pedido** (30 nov, 6,99 €, enviado a 1 dez, 0,28 € de ganhos; 30 dias 77 cliques); por código: sapatinhonata-21 46 cliques, «Other» (/r + redes) 31 cliques e o pedido. Google 24–30 nov 23 cliques / 53 impressões / posição 28,7; até 5 € 1 impressão (pos. 25). Cloudflare 1 dez 178 pv / 138 visitas; /ir/amazon/* 3, /ir/r/* 0, /ir/apoio/* 0, /ir/guia/ 19. BMC sem botão do café.
 | Painel (noite) | **2 dez: 19 sorteios / 227 convites / 180 sortearam** (máximo de convites num dia); total 181 / 1 593 / 1 228 (77 %); semana 30 nov–6 dez 44 até agora | 2 dez, ~19:50 | `/painel` (gestor) |
+
+- 3 dez, ~7:50–8:20 (analista, KPIs completos): ver secção «3 dez 2026 (quinta, KPIs completos)». Sorteios 30 nov–6 dez 46 até agora (+21 % nos mesmos dias); Amazon 26 nov–2 dez 0,28 € / 41 cliques, 2 dez 23 cliques («Other»); Google 25 nov–1 dez 18 cliques / 45 impressões (+157 %); sortearam 81 % na semana. /ir/r/etiquetas/ e /ir/r/pistas/ 0; prazo 2. Alarme: 201 segundos emails a 2 dez (84 % do modo 1 email).
