@@ -1317,7 +1317,7 @@ body="""
 <li>Um porta-cartões ou uma carteira fina (10 a 15 €)</li>
 <li>Um conjunto de marcadores fluorescentes e notas autocolantes bonitas (8 a 14 €)</li>
 </ul>
-<p>Onde encontrar: tapetes de rato e candeeiros na Worten ou no IKEA; garrafas térmicas na Decathlon ou numa loja de chás; marcadores e notas numa papelaria.</p>
+<p>Onde encontrar: tapetes de rato e candeeiros na Worten ou no IKEA; garrafas térmicas com filtro numa loja de chás ou de utensílios de cozinha; marcadores e notas numa papelaria.</p>
 <p class="shop">Procurar na Amazon: [[amz:alfombrilla raton grande escritorio|tapetes de rato grandes]] · [[amz:lampara led escritorio usb|candeeiros de secretária]] · [[amz:termo te con filtro|garrafas para chá]] · [[amz:tarjetero minimalista|porta-cartões]]</p>
 <p>Mais ideias, por limite, nas <a href="/prendas-amigo-secreto-colegas/">prendas para colegas de trabalho</a>. Para organizar a troca, vê o guia do <a href="/amigo-secreto-na-empresa/">amigo secreto na empresa</a>.</p>
 
@@ -2620,7 +2620,7 @@ QUICK = {
     ("molho", "Molho picante artesanal", "6 a 12 €", "Para quem põe picante em tudo.", "salsa picante artesanal", "supermercado (zona gourmet) ou mercearia fina"),
     ("cartas", "Jogo de cartas para dois", "10 a 15 €", "Para quem joga a dois em casa.", "juego de cartas dos jugadores", "loja de jogos, FNAC ou loja de brinquedos"),
     ("candeeiro", "Candeeiro LED de secretária", "10 a 15 €", "Para um colega de trabalho.", "lampara led escritorio usb", "Worten ou IKEA"),
-    ("termica", "Garrafa térmica para chá", "10 a 15 €", "Para quem bebe chá o dia todo.", "termo te con filtro", "Decathlon ou loja de chás"),
+    ("termica", "Garrafa térmica para chá", "10 a 15 €", "Para quem bebe chá o dia todo.", "termo te con filtro", "Loja de chás ou de utensílios de cozinha"),
     ("vela", "Vela LED com temporizador", "8 a 15 €", "Para quem gosta de estar em casa, sem chama.", "velas led temporizador", "IKEA, Flying Tiger ou loja de decoração"),
     ("mapa", "Mapa de raspar", "10 a 15 €", "Para quem «tem tudo» e gosta de viajar.", "mapa mundi rascar", "loja de presentes"),
 ]),
