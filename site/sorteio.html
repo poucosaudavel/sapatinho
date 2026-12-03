@@ -124,7 +124,7 @@ function validLimit(l){ return (typeof l === "number" && isFinite(l) && Math.flo
    Limite de 1 a 4 € (reparo do qa, 2 dez): nada de «Prendas até 5 €», que passava o limite; vai para as prendas
    feitas por ti (secção #feito da página até 5 €) e lowBudgetNote() diz com honestidade que o resto começa nos 5 €.
    Cada botão passa por um endereço de contagem fixo /ir/prendas/<página>/ (gerado em tools/seo/build.py, sem parâmetros). */
-function giftLinks(l){
+function giftLinks(l, soon){
   var n = validLimit(l), out = [];
   if (n && n < 5) {
     out.push(["/ir/prendas/feitas-por-ti/", "Prendas feitas por ti"]);
@@ -137,14 +137,15 @@ function giftLinks(l){
   } else {
     out.push(["/ir/prendas/ideias/", "Ideias de prendas por preço"]);
   }
-  out.push(["/ir/prendas/ultima-hora/", "Prendas de última hora"]);
+  var last = ["/ir/prendas/ultima-hora/", "Prendas de última hora"];
+  if (soon) out.unshift(last); else out.push(last); /* troca a 0–3 dias: «Prendas de última hora» passa a 1.º */
   return out;
 }
 function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
 function giftBlock(o){
   var l = o.l, n = validLimit(l), box = el("div", "gifts");
   box.appendChild(el("h2", "", "Já sabes a quem vais dar. " + (n ? "Precisas de ideias até " + String(n) + " €?" : "Precisas de ideias de prendas?")));
-  giftLinks(l).forEach(function(p, i){
+  giftLinks(l, tradeSoon(o.d)).forEach(function(p, i){
     var a = el("a", i === 0 ? "btn wide" : "btn ghost wide", p[1]);
     a.href = p[0];
     box.appendChild(a);
@@ -182,15 +183,23 @@ function amazonTier(l){
    pelo menos 4 dias até lá. Margem fixa de 5 dias, dita como aproximada; nunca antes de hoje («encomenda hoje»).
    Só usa a data e o limite (já validados por Sap.safe); o destino é fixo por escalão, sem nada do link. */
 function orderBy(d){
-  var now = new Date();
-  if (!d || now.getMonth() !== 11 || now.getDate() > 15) return null;
-  var p = d.split("-"), DAY = 86400000;
+  var now = new Date(), n = daysLeft(d), DAY = 86400000;
+  if (n === null || now.getMonth() !== 11 || now.getDate() > 15 || n < 4) return null;
   var t = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
-  var x = Date.UTC(+p[0], +p[1]-1, +p[2]);
-  if (isNaN(x) || x - t < 4*DAY) return null;
-  var o = Math.max(x - 5*DAY, t);
+  var o = t + Math.max(n - 5, 0) * DAY;
   return { today: o === t, iso: new Date(o).toISOString().slice(0, 10) };
 }
+/* Dias inteiros de hoje (data do dispositivo) até à troca; null sem data. Usada pelo orderBy() e pela troca próxima. */
+function daysLeft(d){
+  if (!d) return null;
+  var now = new Date(), p = d.split("-");
+  var t = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  var x = Date.UTC(+p[0], +p[1]-1, +p[2]);
+  return isNaN(x) ? null : Math.round((x - t) / 86400000);
+}
+/* «Troca daqui a menos de 4 dias» (ideia do CIO de 2 dez): faltam 0 a 3 dias. Sem data, com 4 ou mais dias
+   ou com a troca já passada, fica tudo como antes. Só usa a data já validada por Sap.safe(). */
+function tradeSoon(d){ var n = daysLeft(d); return n !== null && n >= 0 && n <= 3; }
 function amzLink(href, text, label){
   var a = el("a", "", text);
   a.href = href;
@@ -201,6 +210,15 @@ function amzLink(href, text, label){
 }
 function amazonBlock(o){
   var c = amazonTier(o.l), ob = orderBy(o.d), wrap = el("div", "amz");
+  if (tradeSoon(o.d)) {
+    /* Troca a 0–3 dias (2 dez): aviso honesto por cima das pesquisas, com ligação às prendas de última hora.
+       Texto feito com textContent; a data vem do link já validada por Sap.safe(). (Nunca aparece com a linha do prazo:
+       essa só existe com 4 ou mais dias.) */
+    var s = el("p", "note prazo", "A troca é já a " + Sap.shortDate(o.d) + ": uma encomenda pode não chegar a tempo. ");
+    var u = el("a", "", "Vê ideias para comprar perto de ti."); u.href = "/ir/prendas/ultima-hora/";
+    s.appendChild(u);
+    wrap.appendChild(s);
+  }
   if (ob) {
     var p = el("p", "note prazo", "Para a prenda chegar a tempo, " +
       (ob.today ? "encomenda hoje" : "encomenda até " + Sap.fmtDate(ob.iso)) + " (prazo aproximado: confirma a entrega na Amazon). ");
