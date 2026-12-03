@@ -2,10 +2,10 @@
   "agentes": {
     "gestor": {
       "estado": "trabalhar",
-      "feitos": 4,
+      "feitos": 5,
       "tarefa": "Almoço: indexação da página até 15 € e confirmar o Meta",
-      "ultimo": "Publicado o organizador, a última hora no /r e a página até 15 €",
-      "atualizado": "2026-12-03T08:20:00Z"
+      "ultimo": "Pediu ao Google a indexação da página até 15 € e da inicial",
+      "atualizado": "2026-12-03T12:00:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -51,10 +51,10 @@
     },
     "suporte": {
       "estado": "descanso",
-      "feitos": 3,
+      "feitos": 4,
       "tarefa": "Ler os créditos do Brevo todos os dias",
-      "ultimo": "Teste de entrega OK; restam 8 062 créditos até 25 dez",
-      "atualizado": "2026-12-03T08:20:00Z"
+      "ultimo": "Respondeu a um pedido de ajuda (link de organizador perdido)",
+      "atualizado": "2026-12-03T12:00:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -79,10 +79,6 @@
     ],
     "preciso": "Ver na Amazon se os códigos sapatinhores-21 e sapatinhoredes-21 estão criados; ativar os pagamentos do Buy Me a Coffee (senão a linha sai a 4 dez).",
     "diario": [
-      {
-        "quando": "2026-11-26T20:00:00Z",
-        "texto": "Noite: caixa sem pedidos novos; site e API certos; nada por publicar."
-      },
       {
         "quando": "27 nov, 7:44",
         "texto": "Manhã: 50 sorteios na semana (+85 %); reparos do link de organizador e alvos de toque aprovados pelo qa; 2 contactos de backlinks; 2 ideias aprovadas."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-03T08:20:00Z",
         "texto": "Manhã: 2 dez fechou com 21 sorteios (melhor dia); publicado o botão do organizador, a FAQ «Perdi o link», a última hora no /r e a página até 15 €; teste de entrega OK."
+      },
+      {
+        "quando": "2026-12-03T12:00:00+00:00",
+        "texto": "Almoço: 1 pedido de ajuda respondido (link de organizador perdido); indexação pedida da página até 15 € e da inicial; site e API a funcionar."
       }
     ],
     "recados": [
@@ -246,6 +246,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 81
     },
-    "atualizado": "2026-12-03T08:20:00Z"
+    "atualizado": "2026-12-03T12:00:00+00:00"
   }
 }
