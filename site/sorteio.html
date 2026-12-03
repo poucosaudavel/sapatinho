@@ -214,7 +214,9 @@ function amazonBlock(o){
     /* Troca a 0–3 dias (2 dez): aviso honesto por cima das pesquisas, com ligação às prendas de última hora.
        Texto feito com textContent; a data vem do link já validada por Sap.safe(). (Nunca aparece com a linha do prazo:
        essa só existe com 4 ou mais dias.) */
-    var s = el("p", "note prazo", "A troca é já a " + Sap.shortDate(o.d) + ": uma encomenda pode não chegar a tempo. ");
+    var dl = daysLeft(o.d);
+    var s = el("p", "note prazo", dl === 0 ? "A troca é hoje: uma encomenda já não chega a tempo. " :
+      (dl === 1 ? "A troca é amanhã" : "A troca é já a " + Sap.shortDate(o.d)) + ": uma encomenda pode não chegar a tempo. ");
     var u = el("a", "", "Vê ideias para comprar perto de ti."); u.href = "/ir/prendas/ultima-hora/";
     s.appendChild(u);
     wrap.appendChild(s);
