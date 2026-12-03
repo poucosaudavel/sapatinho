@@ -91,7 +91,7 @@
     var b = ev.target.closest(".sbtn"); if (!b) return;
     Sap.copy(o.links[+b.dataset.i].link, b);
   });
-  var REMIND = "Olá! Já fiz o sorteio do amigo secreto. Cada pessoa recebeu um convite por email, enviado pelo Sapatinho, com o link para ver quem lhe saiu. Se não o encontrares na caixa de entrada, procura em Promoções ou Spam. Não encontras o email? Vê aqui: sapatinho-natal.pt/ir/org-lembrete/";
+  var REMIND = "Olá! Já fiz o sorteio do amigo secreto. Cada pessoa recebeu um convite por email, enviado pelo Sapatinho, com o link para ver quem lhe saiu. Se não o encontrares na caixa de entrada, procura em Promoções ou Spam, ou vê aqui: sapatinho-natal.pt/ir/org-lembrete/";
   var rb = document.getElementById("remindbtn");
   rb.addEventListener("click", function(){
     Sap.copy(REMIND, rb, "Copiado. Cola no grupo");

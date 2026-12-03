@@ -544,6 +544,8 @@ IR = {
     "prendas/engracadas": ("/prendas-engracadas-amigo-secreto/", "prendas engraçadas"),
     "prendas/ideias": ("/ideias-de-prendas-amigo-secreto/", "ideias de prendas"),
     "prendas/ultima-hora": ("/prendas-ultima-hora-amigo-secreto/", "prendas de última hora"),
+    # Grupos de 1 a 4 € (reparo do qa, 2 dez): no lugar de «Prendas até 5 €», que passava o limite.
+    "prendas/feitas-por-ti": ("/prendas-amigo-secreto-ate-5-euros/#feito", "prendas feitas por ti"),
     # Emails do worker (19 nov): rodapé «Tens outro grupo?» nos 2 emails e «Ver mais ideias» do email de confirmação.
     # Um endereço por faixa de suggestions() em worker/worker.js; o total soma-se pelo prefixo /ir/email-prendas/.
     "email": ("/criar", "criar um sorteio"),

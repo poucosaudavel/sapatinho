@@ -120,11 +120,15 @@ function showResult(o, mailing){
 }
 function validLimit(l){ return (typeof l === "number" && isFinite(l) && Math.floor(l) === l && l > 0) ? l : 0; }
 /* Página de prendas para o limite do grupo. A faixa nunca passa do limite (12 € -> até 10 €), como no email;
-   abaixo de 5 € vai para «até 5 €»; acima de 20 € ou sem limite, para o guia geral. Só números, nunca nomes.
+   de 5 a 9 € vai para «até 5 €»; acima de 20 € ou sem limite, para o guia geral. Só números, nunca nomes.
+   Limite de 1 a 4 € (reparo do qa, 2 dez): nada de «Prendas até 5 €», que passava o limite; vai para as prendas
+   feitas por ti (secção #feito da página até 5 €) e lowBudgetNote() diz com honestidade que o resto começa nos 5 €.
    Cada botão passa por um endereço de contagem fixo /ir/prendas/<página>/ (gerado em tools/seo/build.py, sem parâmetros). */
 function giftLinks(l){
   var n = validLimit(l), out = [];
-  if (n && n < 10) {
+  if (n && n < 5) {
+    out.push(["/ir/prendas/feitas-por-ti/", "Prendas feitas por ti"]);
+  } else if (n && n < 10) {
     out.push(["/ir/prendas/ate-5/", "Prendas até 5 €"]);
     if (n <= 5) out.push(["/ir/prendas/engracadas/", "Prendas engraçadas"]);
   } else if (n && n <= 20) {
@@ -145,10 +149,14 @@ function giftBlock(o){
     a.href = p[0];
     box.appendChild(a);
   });
-  if (!n || n >= 5) box.appendChild(amazonBlock(o)); /* limite de 1 a 4 €: a pesquisa mais baixa é até 5 €, passava o limite; sem bloco da Amazon */
+  if (hasAmazon(o)) box.appendChild(amazonBlock(o));
+  else box.appendChild(el("p", "note", "Com um limite de " + String(n) + " €, o mais certo é uma prenda feita por ti. As outras ideias do site começam nos 5 €: confirma sempre o preço antes de comprar."));
   box.appendChild(afterBlock());
   return box;
 }
+/* Limite de 1 a 4 €: a pesquisa mais baixa da Amazon é até 5 € e passava o limite, por isso não há bloco da Amazon
+   (nem a linha do prazo, nem a data de encomenda no lembrete: reparo do qa, 2 dez). */
+function hasAmazon(o){ var n = validLimit(o.l); return !n || n >= 5; }
 /* Pesquisas da Amazon para o limite do grupo, sempre arredondado para baixo (nunca passa o limite):
    5 (5–9 €; abaixo de 5 € não há bloco da Amazon), 10 (10–14), 15 (15–19), 20 (20–29), 30 (30–49) e 50 (50 €).
    Sem limite ou acima de 50 €: «Escolhe o preço» com 3 pesquisas (até 15, 30 e 50 €) em /ir/amazon/livre/ate-<N>/.
@@ -271,9 +279,10 @@ function icsFile(day, details){
 /* Linhas do .ics com no máximo 75 bytes (RFC 5545): parte-se de 60 em 60 caracteres. */
 function icsFold(line){ var out = []; while (line.length > 60) { out.push(line.slice(0, 60)); line = line.slice(60); } out.push(line); return out.join("\r\n "); }
 /* Com a linha do prazo («encomenda até…», orderBy) à vista, o lembrete cai no mesmo dia (reparo do qa, 30 nov):
-   antes propunha 3 dias antes da troca (15 dez) quando a linha dizia 13 dez. Com «encomenda hoje», o lembrete é hoje. */
+   antes propunha 3 dias antes da troca (15 dez) quando a linha dizia 13 dez. Com «encomenda hoje», o lembrete é hoje.
+   Só quando a linha do prazo aparece de facto (bloco da Amazon, hasAmazon): grupos de 1 a 4 € ficam com 3 dias antes da troca. */
 function remindBlock(o){
-  var ob = orderBy(o.d), p = ob ? ob.iso.split("-") : null;
+  var ob = hasAmazon(o) ? orderBy(o.d) : null, p = ob ? ob.iso.split("-") : null;
   var box = el("div", "remind"), day = p ? new Date(Date.UTC(+p[0], +p[1]-1, +p[2])) : remindDay(o.d);
   if (!day) return box;
   var details = calDetails(o);
