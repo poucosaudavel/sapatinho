@@ -57,7 +57,6 @@
 .amz .aff{font-size:.75rem}
 .amz .prazo{color:var(--ink);background:var(--paper-2);border-radius:4px;padding:10px 12px}
 .note a{color:var(--ink)}
-.support{font-size:.8rem;border-top:1px solid var(--line);padding-top:16px;margin:0}
 .remind:empty{display:none} /* troca já passada: sem lembrete, sem linha solta antes da linha de apoio */
 .remind{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direction:column;gap:10px}
 .remind h2{font-size:1.2rem;line-height:1.2;text-align:center;margin:0}
@@ -116,7 +115,6 @@ function showResult(o, mailing){
   // Ideias de prenda e convite: construídos com createElement/textContent, nunca com HTML a partir do link.
   app.appendChild(giftBlock(o));
   app.appendChild(remindBlock(o));
-  app.appendChild(supportLine());
 }
 function validLimit(l){ return (typeof l === "number" && isFinite(l) && Math.floor(l) === l && l > 0) ? l : 0; }
 /* Página de prendas para o limite do grupo. A faixa nunca passa do limite (12 € -> até 10 €), como no email;
@@ -152,7 +150,6 @@ function giftBlock(o){
   });
   if (hasAmazon(o)) box.appendChild(amazonBlock(o));
   else box.appendChild(el("p", "note", "Com um limite de " + String(n) + " €, o mais certo é uma prenda feita por ti. As outras ideias do site começam nos 5 €: confirma sempre o preço antes de comprar."));
-  box.appendChild(afterBlock());
   return box;
 }
 /* Limite de 1 a 4 €: a pesquisa mais baixa da Amazon é até 5 € e passava o limite, por isso não há bloco da Amazon
@@ -179,17 +176,7 @@ function amazonTier(l){
   if (!n || n > 50) return 0;
   return n < 10 ? 5 : n < 15 ? 10 : n < 20 ? 15 : n < 30 ? 20 : n < 50 ? 30 : 50;
 }
-/* «Encomenda até dia X» (ideia de 27 nov): de 1 a 15 dez pela data do dispositivo, só com data da troca e
-   pelo menos 4 dias até lá. Margem fixa de 5 dias, dita como aproximada; nunca antes de hoje («encomenda hoje»).
-   Só usa a data e o limite (já validados por Sap.safe); o destino é fixo por escalão, sem nada do link. */
-function orderBy(d){
-  var now = new Date(), n = daysLeft(d), DAY = 86400000;
-  if (n === null || now.getMonth() !== 11 || now.getDate() > 15 || n < 4) return null;
-  var t = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
-  var o = t + Math.max(n - 5, 0) * DAY;
-  return { today: o === t, iso: new Date(o).toISOString().slice(0, 10) };
-}
-/* Dias inteiros de hoje (data do dispositivo) até à troca; null sem data. Usada pelo orderBy() e pela troca próxima. */
+/* Dias inteiros de hoje (data do dispositivo) até à troca; null sem data. Usada pela troca próxima. */
 function daysLeft(d){
   if (!d) return null;
   var now = new Date(), p = d.split("-");
@@ -209,23 +196,16 @@ function amzLink(href, text, label){
   return a;
 }
 function amazonBlock(o){
-  var c = amazonTier(o.l), ob = orderBy(o.d), wrap = el("div", "amz");
+  var c = amazonTier(o.l), wrap = el("div", "amz");
   if (tradeSoon(o.d)) {
     /* Troca a 0–3 dias (2 dez): aviso honesto por cima das pesquisas, com ligação às prendas de última hora.
-       Texto feito com textContent; a data vem do link já validada por Sap.safe(). (Nunca aparece com a linha do prazo:
-       essa só existe com 4 ou mais dias.) */
+       Texto feito com textContent; a data vem do link já validada por Sap.safe(). */
     var dl = daysLeft(o.d);
     var s = el("p", "note prazo", dl === 0 ? "A troca é hoje: uma encomenda já não chega a tempo. " :
       (dl === 1 ? "A troca é amanhã" : "A troca é já a " + Sap.shortDate(o.d)) + ": uma encomenda pode não chegar a tempo. ");
     var u = el("a", "", "Vê ideias para comprar perto de ti."); u.href = "/ir/prendas/ultima-hora/";
     s.appendChild(u);
     wrap.appendChild(s);
-  }
-  if (ob) {
-    var p = el("p", "note prazo", "Para a prenda chegar a tempo, " +
-      (ob.today ? "encomenda hoje" : "encomenda até " + Sap.fmtDate(ob.iso)) + " (prazo aproximado: confirma a entrega na Amazon). ");
-    p.appendChild(amzLink("/ir/amazon/prazo/" + (c ? "ate-" + String(c) : "livre") + "/", "Ver prendas na Amazon", "Ver prendas na Amazon (abre noutra janela)"));
-    wrap.appendChild(p);
   }
   var row = el("div", "row");
   if (c) {
@@ -243,24 +223,6 @@ function amazonBlock(o){
   wrap.appendChild(el("p", "note aff", "Links de afiliado: se comprares, o Sapatinho pode receber uma pequena comissão, sem custo extra para ti. Como Associado da Amazon, o Sapatinho recebe por compras qualificadas. Preços aproximados: confirma antes de comprar."));
   return wrap;
 }
-/* «Depois de escolheres a prenda» (ideia de 29 nov): 2 páginas do site por endereços de contagem fixos, sem nada do link. */
-function afterBlock(){
-  var p = el("p", "note after", "Depois de escolheres a prenda: ");
-  var a = el("a", "", "etiqueta para imprimir"); a.href = "/ir/r/etiquetas/";
-  var b = el("a", "", "ideias de pistas para o bilhete"); b.href = "/ir/r/pistas/";
-  p.appendChild(a); p.appendChild(document.createTextNode(" · ")); p.appendChild(b);
-  return p;
-}
-
-/* «Apoia o Sapatinho» (30 nov): linha discreta no fim, sem botão. Endereço de contagem fixo, sem nada do link do convite;
-   abre noutra janela sem referrer. */
-function supportLine(){
-  var p = el("p", "note support", "O Sapatinho é grátis e vai continuar grátis. O envio dos emails é pago: se te deu jeito, podes ");
-  var a = el("a", "", "oferecer um café"); a.href = "/ir/apoio/r/"; a.target = "_blank"; a.rel = "noopener noreferrer";
-  p.appendChild(a); p.appendChild(document.createTextNode(" a quem o faz (opcional)."));
-  return p;
-}
-
 /* «Lembra-me de comprar a prenda»: evento de calendário gerado aqui no navegador.
    O texto do evento é fixo: nunca leva o nome de quem saiu, o teu nome, o grupo nem o link do convite
    (o link tem os nomes, só ofuscados). Só entram o limite (número) e a data da troca (já validados por Sap.safe). */
@@ -298,12 +260,8 @@ function icsFile(day, details){
 }
 /* Linhas do .ics com no máximo 75 bytes (RFC 5545): parte-se de 60 em 60 caracteres. */
 function icsFold(line){ var out = []; while (line.length > 60) { out.push(line.slice(0, 60)); line = line.slice(60); } out.push(line); return out.join("\r\n "); }
-/* Com a linha do prazo («encomenda até…», orderBy) à vista, o lembrete cai no mesmo dia (reparo do qa, 30 nov):
-   antes propunha 3 dias antes da troca (15 dez) quando a linha dizia 13 dez. Com «encomenda hoje», o lembrete é hoje.
-   Só quando a linha do prazo aparece de facto (bloco da Amazon, hasAmazon): grupos de 1 a 4 € ficam com 3 dias antes da troca. */
 function remindBlock(o){
-  var ob = hasAmazon(o) ? orderBy(o.d) : null, p = ob ? ob.iso.split("-") : null;
-  var box = el("div", "remind"), day = p ? new Date(Date.UTC(+p[0], +p[1]-1, +p[2])) : remindDay(o.d);
+  var box = el("div", "remind"), day = remindDay(o.d);
   if (!day) return box;
   var details = calDetails(o);
   box.appendChild(el("h2", "", "Lembra-me de comprar a prenda"));

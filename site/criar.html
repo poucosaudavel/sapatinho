@@ -70,9 +70,6 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
 .maxnote{background:var(--paper-2);border-left:3px solid var(--gold);border-radius:4px;padding:10px 12px;font-size:.9rem;color:var(--ink)}
 .maxnote:empty{padding:0;border:0;background:none;margin-top:-18px} /* vazia: anula o gap de 18px do .panel */
 .maxnote p{margin:0}
-/* «Apoia o Sapatinho» (30 nov): linha discreta no fim do ecrã final, sem botão. */
-.support{font-size:.82rem;color:var(--muted);margin:0;text-align:center}
-.support a{color:var(--ink)}
 .maxnote a{display:inline-flex;align-items:center;min-height:44px;color:var(--ember-d);font-weight:600}
 .pairs{display:flex;flex-direction:column;gap:10px}
 .pair{display:grid;grid-template-columns:1fr auto 1fr 38px;gap:8px;align-items:center}
@@ -233,7 +230,6 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
       </div>
       <p class="leavewarn" id="leaveWarn" role="alert" hidden>Ainda não guardaste o teu link de organizador. Sem ele não consegues reenviar um convite a quem o perder. Usa «Copiar link» ou «Guardar num ficheiro» acima, ou carrega outra vez no botão para criar outro sorteio sem o guardar (este link perde-se).</p>
       <div class="row-actions"><a class="ghostbtn" href="/criar" id="again" style="text-decoration:none">Criar outro sorteio</a></div>
-      <p class="support">O Sapatinho é grátis e vai continuar grátis. O envio dos emails é pago: se te deu jeito, podes <a href="/ir/apoio/criar/" target="_blank" rel="noopener noreferrer">oferecer um café</a> a quem o faz (opcional).</p>
     </section>
   </main>
 
@@ -353,7 +349,7 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
   function cleanName(s){ return cut30(s.replace(/mailto:/ig, " ").replace(/[,;\t|·]+/g, " ").replace(EDGE, "").replace(/\s+/g, " ").trim()).trim(); }
   function firstField(s){ return s.replace(EDGE, "").split(/[\t,;|·]/)[0]; }
   function parseList(text){
-    var found = [], bad = [];
+    var found = [], bad = [], unclear = [];
     text.split(/\r\n|\r|\n/).forEach(function(line){
       var raw = line.replace(/\s+$/, "");
       if (!raw.trim()) return;
@@ -370,12 +366,13 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
         return;
       }
       /* Vários emails numa linha (campo «Para»): o nome de cada um é o texto entre o email anterior e o seu.
-         Se o 1.º não tem nome e há texto depois do último email, os nomes vêm depois dos emails: não se adivinha. */
-      if (!cleanName(raw.slice(0, hits[0].start)) && cleanName(raw.slice(hits[hits.length - 1].end))){ bad.push(raw.trim()); return; }
+         Se o 1.º não tem nome e há texto depois do último email, os nomes vêm depois dos emails: não se adivinha
+         (aviso próprio, «Não percebi quem é quem», porque a linha tem emails; 4 dez). */
+      if (!cleanName(raw.slice(0, hits[0].start)) && cleanName(raw.slice(hits[hits.length - 1].end))){ unclear.push(raw.trim()); return; }
       var from = 0;
       hits.forEach(function(x){ found.push({ n: cleanName(raw.slice(from, x.start)), e: x.e.toLowerCase() }); from = x.end; });
     });
-    return { found: found, bad: bad };
+    return { found: found, bad: bad, unclear: unclear };
   }
   function listBlock(cls, title, items){
     var d = document.createElement("div"); if (cls) d.className = cls;
@@ -390,7 +387,7 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
   document.getElementById("pasteGo").addEventListener("click", function(){
     var box = document.getElementById("pasteBox"), r = parseList(box.value);
     pasteRes.textContent = "";
-    if (!r.found.length && !r.bad.length){ listBlock("", "A caixa está vazia. Cola lá a lista, uma pessoa por linha."); box.focus(); return; }
+    if (!r.found.length && !r.bad.length && !r.unclear.length){ listBlock("", "A caixa está vazia. Cola lá a lista, uma pessoa por linha."); box.focus(); return; }
     var have = Object.create(null);
     emailInputs().forEach(function(i){ var v = i.value.trim().toLowerCase(); if (v) have[v] = true; });
     var added = 0, noName = 0, dups = 0, over = [];
@@ -417,6 +414,7 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
     if (dups) listBlock("", dups === 1 ? "Ignorei 1 email repetido." : "Ignorei " + dups + " emails repetidos.");
     if (over.length) listBlock("bad", over.length === 1 ? "1 pessoa ficou de fora, porque o máximo é 30:" : over.length + " pessoas ficaram de fora, porque o máximo é 30:", over);
     if (r.bad.length) listBlock("bad", r.bad.length === 1 ? "Esta linha não tem um email: escreve-a à mão." : "Estas " + r.bad.length + " linhas não têm um email: escreve-as à mão.", r.bad);
+    if (r.unclear.length) listBlock("bad", r.unclear.length === 1 ? "Não percebi quem é quem nesta linha: escreve-a à mão." : "Não percebi quem é quem nestas " + r.unclear.length + " linhas: escreve-as à mão.", r.unclear);
     box.value = "";
     document.getElementById("paste").open = false;
     pasteRes.focus(); // o botão «Pôr na lista» fica escondido: o foco passa para o resultado
