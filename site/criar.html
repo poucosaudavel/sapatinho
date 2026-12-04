@@ -103,6 +103,17 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
 .askmsg summary{cursor:pointer;color:var(--ink);text-decoration:underline;text-underline-offset:3px;width:fit-content}
 .askmsg[open] summary{margin-bottom:10px}
 .askmsg .sbtn{align-self:flex-start}
+/* «Colar a lista do grupo» (CIO 3 dez, produto 4 dez): caixa de texto por cima da 1.ª linha. Nada é guardado nem enviado. */
+.paste textarea{font:500 1rem/1.45 var(--body);padding:12px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink);width:100%;min-height:9em;resize:vertical}
+.paste textarea:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.paste .groupmsg p{margin:0}
+.paste .sbtn{min-height:44px}
+.pasteres{display:flex;flex-direction:column;gap:6px;font-size:.9rem;color:var(--ink)}
+.pasteres:empty{display:none}
+.pasteres p{margin:0}
+.pasteres .bad{background:var(--paper-2);border-left:3px solid var(--ember);border-radius:4px;padding:10px 12px}
+.pasteres ul{margin:6px 0 0;padding-left:1.2em;color:var(--ink)}
+.pasteres li{overflow-wrap:anywhere}
 .ghostbtn{font:600 1rem var(--body);background:transparent;color:var(--ink);border:1px solid var(--ink);border-radius:4px;padding:13px 18px;cursor:pointer}
 @media (max-width:640px){
   .grid3{grid-template-columns:1fr 1fr}.grid3 label:first-child{grid-column:1/-1}
@@ -169,6 +180,15 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
               <button type="button" class="sbtn" id="copyAsk">Copiar mensagem</button>
             </div>
           </details>
+          <details class="askmsg paste" id="paste">
+            <summary>Tens os nomes e emails numa lista? Cola-a aqui</summary>
+            <div class="groupmsg">
+              <p class="hint">Uma pessoa por linha: o nome e o email, separados por vírgula, ponto e vírgula ou tabulação (2 colunas de uma folha de cálculo). Também serve «Nome &lt;email&gt;», copiado de um email.</p>
+              <textarea id="pasteBox" rows="6" aria-label="Lista de nomes e emails, uma pessoa por linha" placeholder="Ana Silva, ana@exemplo.pt&#10;Rui Costa; rui@exemplo.pt" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
+              <button type="button" class="sbtn" id="pasteGo">Pôr na lista</button>
+            </div>
+          </details>
+          <div class="pasteres" id="pasteRes" role="status" aria-live="polite"></div>
           <div class="people" id="people"></div>
           <button type="button" class="link-btn" id="addP">+ Adicionar pessoa</button>
           <div class="maxnote" id="maxNote" role="status" aria-live="polite"></div>
@@ -312,6 +332,79 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
     if (i >= 0 && i < all.length - 1) return all[i+1].focus();
     if (t.value.trim() && people.contains(t) && people.children.length < 30) return addPerson().focus();
     t.blur();
+  });
+
+  /* «Colar a lista do grupo» (CIO 3 dez, produto 4 dez). Uma pessoa por linha: «Nome, email», «Nome; email»,
+     «Nome<TAB>email», «Nome <email>», «"Nome" <email>» ou «Nome · email» (o formato de «Copiar a lista do grupo»).
+     Uma linha com vários emails (campo «Para» de um email) dá várias pessoas. Linhas sem email válido ficam à parte,
+     sem adivinhar. Mesmas regras de quem escreve à mão (emailRe, 30 caracteres no nome, 30 pessoas).
+     Tudo acontece neste navegador: nada é guardado nem enviado antes de «Fazer o sorteio e enviar convites». */
+  var pasteRes = document.getElementById("pasteRes");
+  var EMAIL_TOKEN = /[^\s<>()\[\]@,;:"·]+@[^\s<>()\[\]@,;:"'·]+/g;
+  var EDGE = /^[\s,;:·|<>"'“”«»()\[\]\-–—]+|[\s,;:·|<>"'“”«»()\[\]\-–—]+$/g;
+  var HEADER_RE = /^\W*(nomes?|names?|participantes?)\W+(e-?mails?|correio|endere[cç]os?)\W*$/i;
+  function cleanName(s){ return s.replace(/mailto:/ig, " ").replace(EDGE, "").replace(/\s+/g, " ").trim().slice(0, 30).trim(); }
+  function parseList(text){
+    var found = [], bad = [];
+    text.split(/\r\n|\r|\n/).forEach(function(line){
+      var raw = line.replace(/\s+$/, "");
+      if (!raw.trim()) return;
+      var m, hits = [];
+      EMAIL_TOKEN.lastIndex = 0;
+      while ((m = EMAIL_TOKEN.exec(raw))) hits.push({ e: m[0].replace(/^'+/, "").replace(/\.+$/, ""), start: m.index, end: m.index + m[0].length });
+      hits = hits.filter(function(x){ return emailRe.test(x.e) && x.e.length <= 120; });
+      if (!hits.length){ if (!HEADER_RE.test(raw.trim())) bad.push(raw.trim()); return; }
+      if (hits.length === 1){
+        found.push({ n: cleanName(raw.slice(0, hits[0].start) + " " + raw.slice(hits[0].end)), e: hits[0].e.toLowerCase() });
+        return;
+      }
+      var from = 0; // vários emails numa linha: o nome de cada um é o texto entre o email anterior e o seu
+      hits.forEach(function(x){ found.push({ n: cleanName(raw.slice(from, x.start)), e: x.e.toLowerCase() }); from = x.end; });
+    });
+    return { found: found, bad: bad };
+  }
+  function listBlock(cls, title, items){
+    var d = document.createElement("div"); if (cls) d.className = cls;
+    var p = document.createElement("p"); p.textContent = title; d.appendChild(p);
+    if (items && items.length){
+      var ul = document.createElement("ul");
+      items.forEach(function(t){ var li = document.createElement("li"); li.textContent = t; ul.appendChild(li); });
+      d.appendChild(ul);
+    }
+    pasteRes.appendChild(d);
+  }
+  document.getElementById("pasteGo").addEventListener("click", function(){
+    var box = document.getElementById("pasteBox"), r = parseList(box.value);
+    pasteRes.textContent = "";
+    if (!r.found.length && !r.bad.length){ listBlock("", "A caixa está vazia. Cola lá a lista, uma pessoa por linha."); box.focus(); return; }
+    var have = Object.create(null);
+    emailInputs().forEach(function(i){ var v = i.value.trim().toLowerCase(); if (v) have[v] = true; });
+    var added = 0, noName = 0, dups = 0, over = [];
+    r.found.forEach(function(p){
+      if (have[p.e]){ dups++; return; }
+      var row = null;
+      Array.prototype.some.call(people.children, function(x){
+        var i = x.querySelectorAll("input");
+        if (!i[0].value.trim() && !i[1].value.trim()){ row = x; return true; }
+        return false;
+      });
+      if (!row){
+        if (people.children.length >= 30){ over.push(p.n ? p.n + " · " + p.e : p.e); return; }
+        addPerson(); row = people.lastElementChild;
+      }
+      var ins = row.querySelectorAll("input");
+      ins[0].value = p.n; ins[1].value = p.e; ins[1].classList.remove("typo");
+      have[p.e] = true; added++; if (!p.n) noName++;
+    });
+    refreshPairs(); maxCheck();
+    listBlock("", added === 0 ? "Não pus ninguém novo na lista." : added === 1 ? "Pus 1 pessoa na lista. Confirma os nomes antes de fazer o sorteio." :
+      "Pus " + added + " pessoas na lista. Confirma os nomes antes de fazer o sorteio.");
+    if (noName) listBlock("bad", noName === 1 ? "1 pessoa ficou sem nome: escreve-o à mão." : noName + " pessoas ficaram sem nome: escreve-os à mão.");
+    if (dups) listBlock("", dups === 1 ? "Ignorei 1 email repetido." : "Ignorei " + dups + " emails repetidos.");
+    if (over.length) listBlock("bad", over.length === 1 ? "1 pessoa ficou de fora, porque o máximo é 30:" : over.length + " pessoas ficaram de fora, porque o máximo é 30:", over);
+    if (r.bad.length) listBlock("bad", r.bad.length === 1 ? "Esta linha não tem um email: escreve-a à mão." : "Estas " + r.bad.length + " linhas não têm um email: escreve-as à mão.", r.bad);
+    box.value = "";
+    document.getElementById("paste").open = false;
   });
 
   function fail(msg){ err.classList.remove("quota"); err.textContent = msg; err.hidden = false; err.scrollIntoView({behavior:"smooth", block:"center"}); }
