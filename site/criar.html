@@ -110,6 +110,8 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
 .paste .sbtn{min-height:44px}
 .pasteres{display:flex;flex-direction:column;gap:6px;font-size:.9rem;color:var(--ink)}
 .pasteres:empty{display:none}
+.pasteres:focus{outline:none}
+.nowrap{white-space:nowrap}
 .pasteres p{margin:0}
 .pasteres .bad{background:var(--paper-2);border-left:3px solid var(--ember);border-radius:4px;padding:10px 12px}
 .pasteres ul{margin:6px 0 0;padding-left:1.2em;color:var(--ink)}
@@ -181,14 +183,14 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
             </div>
           </details>
           <details class="askmsg paste" id="paste">
-            <summary>Tens os nomes e emails numa lista? Cola-a aqui</summary>
+            <summary>Tens os nomes e emails numa lista? <span class="nowrap">Cola-a aqui</span></summary>
             <div class="groupmsg">
               <p class="hint">Uma pessoa por linha: o nome e o email, separados por vírgula, ponto e vírgula ou tabulação (2 colunas de uma folha de cálculo). Também serve «Nome &lt;email&gt;», copiado de um email.</p>
               <textarea id="pasteBox" rows="6" aria-label="Lista de nomes e emails, uma pessoa por linha" placeholder="Ana Silva, ana@exemplo.pt&#10;Rui Costa; rui@exemplo.pt" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
               <button type="button" class="sbtn" id="pasteGo">Pôr na lista</button>
             </div>
           </details>
-          <div class="pasteres" id="pasteRes" role="status" aria-live="polite"></div>
+          <div class="pasteres" id="pasteRes" role="status" aria-live="polite" tabindex="-1"></div>
           <div class="people" id="people"></div>
           <button type="button" class="link-btn" id="addP">+ Adicionar pessoa</button>
           <div class="maxnote" id="maxNote" role="status" aria-live="polite"></div>
@@ -342,8 +344,14 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
   var pasteRes = document.getElementById("pasteRes");
   var EMAIL_TOKEN = /[^\s<>()\[\]@,;:"·]+@[^\s<>()\[\]@,;:"'·]+/g;
   var EDGE = /^[\s,;:·|<>"'“”«»()\[\]\-–—]+|[\s,;:·|<>"'“”«»()\[\]\-–—]+$/g;
-  var HEADER_RE = /^\W*(nomes?|names?|participantes?)\W+(e-?mails?|correio|endere[cç]os?)\W*$/i;
-  function cleanName(s){ return s.replace(/mailto:/ig, " ").replace(EDGE, "").replace(/\s+/g, " ").trim().slice(0, 30).trim(); }
+  /* Cabeçalho de folha de cálculo («Nome, Email», «Nome;E-mail;Telefone», «Name,Email address»): linha sem «@»
+     com uma palavra de nome e outra de email. É ignorada; qualquer outra linha sem email vai para «escreve-as à mão». */
+  function isHeader(s){ return s.indexOf("@") < 0 && /(^|[^\p{L}])(nomes?|names?|participantes?)([^\p{L}]|$)/iu.test(s) && /(^|[^\p{L}])(e-?mails?|correio|endere[cç]os?)([^\p{L}]|$)/iu.test(s); }
+  /* Vírgulas e ; dentro do nome (Outlook: «"Silva, Ana" <ana@…>») passam a espaço. Corte a 30 sem partir emojis:
+     caracteres inteiros, e no máximo 30 unidades de texto, como o maxlength do campo e o corte do worker. */
+  function cut30(s){ var o = ""; Array.from(s).some(function(c){ if ((o + c).length > 30) return true; o += c; return false; }); return o; }
+  function cleanName(s){ return cut30(s.replace(/mailto:/ig, " ").replace(/[,;\t|·]+/g, " ").replace(EDGE, "").replace(/\s+/g, " ").trim()).trim(); }
+  function firstField(s){ return s.replace(EDGE, "").split(/[\t,;|·]/)[0]; }
   function parseList(text){
     var found = [], bad = [];
     text.split(/\r\n|\r|\n/).forEach(function(line){
@@ -353,12 +361,18 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
       EMAIL_TOKEN.lastIndex = 0;
       while ((m = EMAIL_TOKEN.exec(raw))) hits.push({ e: m[0].replace(/^'+/, "").replace(/\.+$/, ""), start: m.index, end: m.index + m[0].length });
       hits = hits.filter(function(x){ return emailRe.test(x.e) && x.e.length <= 120; });
-      if (!hits.length){ if (!HEADER_RE.test(raw.trim())) bad.push(raw.trim()); return; }
+      if (!hits.length){ if (!isHeader(raw)) bad.push(raw.trim()); return; }
       if (hits.length === 1){
-        found.push({ n: cleanName(raw.slice(0, hits[0].start) + " " + raw.slice(hits[0].end)), e: hits[0].e.toLowerCase() });
+        /* Texto antes do email = nome (as colunas a seguir, como telefone ou departamento, não entram).
+           Sem texto antes, o nome é a 1.ª coluna depois do email («ana@x.pt, Ana» ou «ana@x.pt (Ana)»). */
+        var before = cleanName(raw.slice(0, hits[0].start));
+        found.push({ n: before || cleanName(firstField(raw.slice(hits[0].end))), e: hits[0].e.toLowerCase() });
         return;
       }
-      var from = 0; // vários emails numa linha: o nome de cada um é o texto entre o email anterior e o seu
+      /* Vários emails numa linha (campo «Para»): o nome de cada um é o texto entre o email anterior e o seu.
+         Se o 1.º não tem nome e há texto depois do último email, os nomes vêm depois dos emails: não se adivinha. */
+      if (!cleanName(raw.slice(0, hits[0].start)) && cleanName(raw.slice(hits[hits.length - 1].end))){ bad.push(raw.trim()); return; }
+      var from = 0;
       hits.forEach(function(x){ found.push({ n: cleanName(raw.slice(from, x.start)), e: x.e.toLowerCase() }); from = x.end; });
     });
     return { found: found, bad: bad };
@@ -405,6 +419,7 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
     if (r.bad.length) listBlock("bad", r.bad.length === 1 ? "Esta linha não tem um email: escreve-a à mão." : "Estas " + r.bad.length + " linhas não têm um email: escreve-as à mão.", r.bad);
     box.value = "";
     document.getElementById("paste").open = false;
+    pasteRes.focus(); // o botão «Pôr na lista» fica escondido: o foco passa para o resultado
   });
 
   function fail(msg){ err.classList.remove("quota"); err.textContent = msg; err.hidden = false; err.scrollIntoView({behavior:"smooth", block:"center"}); }
