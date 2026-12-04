@@ -2,10 +2,10 @@
   "agentes": {
     "gestor": {
       "estado": "trabalhar",
-      "feitos": 1,
-      "tarefa": "Alarme do Brevo ao Diogo; turnos da tarde e noite",
-      "ultimo": "Deploy 6983d048 confirmado no site real",
-      "atualizado": "2026-12-04T12:30:00+00:00"
+      "feitos": 2,
+      "tarefa": "Relatório de sábado com a decisão do Brevo em destaque",
+      "ultimo": "Retrospetiva da semana: 88 sorteios até sexta",
+      "atualizado": "2026-12-04T20:05:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -44,17 +44,17 @@
     },
     "produto": {
       "estado": "trabalhar",
-      "feitos": 1,
-      "tarefa": "Tirar etiquetas, pistas e prazo do /r (5 dez)",
-      "ultimo": "«Colar a lista do grupo» publicado no /criar",
-      "atualizado": "2026-12-04T12:30:00+00:00"
+      "feitos": 2,
+      "tarefa": "Saída no /org com link inválido e espaço vazio no /criar",
+      "ultimo": "Teste no telemóvel: nada impede criar um sorteio",
+      "atualizado": "2026-12-04T20:05:00+00:00"
     },
     "suporte": {
-      "estado": "trabalhar",
+      "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Vigiar os créditos do Brevo",
-      "ultimo": "Pedido de ajuda respondido; Brevo 488 emails a 3 dez",
-      "atualizado": "2026-12-04T12:30:00+00:00"
+      "tarefa": "Caixa e site em cada turno; créditos do Brevo",
+      "ultimo": "Site e API a funcionar às 19:50",
+      "atualizado": "2026-12-04T20:05:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Tirar do /r o que não resultou (etiquetas, pistas, prazo)",
+      "Decisão do Diogo sobre os emails do Brevo",
       "«Procura na Amazon» se o afiliados confirmar as regras",
-      "Decisão do Diogo sobre os emails do Brevo"
+      "Saída no /org inválido e espaço vazio no /criar"
     ],
     "preciso": "Brevo: ao ritmo atual o modo 1 email liga-se ~14 dez e o teto chega ~19 dez. Escolher: créditos extra, aceitar o modo 1 email, ou o «sim» ao 2.º email a pedido (worker).",
     "diario": [
-      {
-        "quando": "27 nov, 11:44",
-        "texto": "Almoço: caixa sem pedidos de ajuda (Awin recusou a Sephora); site e API certos; stories de hoje sem erros."
-      },
       {
         "quando": "27 nov, 19:44",
         "texto": "Noite: caixa sem novidades; site e API certos; Meta de hoje sem erros; nada por publicar; prioridades de amanhã definidas."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-04T12:30:00+00:00",
         "texto": "Manhã (às 11:20): 27 sorteios a 3 dez, recorde; «Colar a lista» publicado; fechos das experiências; alarme do Brevo."
+      },
+      {
+        "quando": "2026-12-04T20:05:00+00:00",
+        "texto": "Noite: 15 sorteios hoje, 88 na semana até sexta; teste no telemóvel sem problemas graves; retrospetiva feita. Nada por publicar."
       }
     ],
     "recados": [
@@ -240,12 +240,12 @@
       }
     ],
     "resultados": {
-      "sorteios_semana": 76,
+      "sorteios_semana": 88,
       "receita_semana": 0.28,
       "cliques_google_semana": 18,
       "backlinks_publicados": 1,
       "taxa_sorteio": 81
     },
-    "atualizado": "2026-12-04T12:30:00+00:00"
+    "atualizado": "2026-12-04T20:05:00+00:00"
   }
 }
