@@ -314,7 +314,7 @@ PRIVACY_BODY = """
 <h2>Os teus direitos</h2>
 <p>Podes pedir informação sobre os teus dados, a sua correção ou eliminação, escrevendo para <strong>ajuda@sapatinho-natal.pt</strong>. Se considerares que os teus direitos não foram respeitados, podes apresentar queixa à Comissão Nacional de Proteção de Dados (CNPD).</p>
 
-<p class="note">Última atualização: 30 de novembro de 2026.</p>
+<p class="note">Última atualização: 4 de dezembro de 2026.</p>
 """
 
 def build_privacy():
