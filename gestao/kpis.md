@@ -348,3 +348,47 @@ Lido pelo `analista` entre as 7:47 e as 8:00 (Lisboa). Testes descontados: 25 no
 | Painel (noite) | **2 dez: 19 sorteios / 227 convites / 180 sortearam** (máximo de convites num dia); total 181 / 1 593 / 1 228 (77 %); semana 30 nov–6 dez 44 até agora | 2 dez, ~19:50 | `/painel` (gestor) |
 
 - 3 dez, ~7:50–8:20 (analista, KPIs completos): ver secção «3 dez 2026 (quinta, KPIs completos)». Sorteios 30 nov–6 dez 46 até agora (+21 % nos mesmos dias); Amazon 26 nov–2 dez 0,28 € / 41 cliques, 2 dez 23 cliques («Other»); Google 25 nov–1 dez 18 cliques / 45 impressões (+157 %); sortearam 81 % na semana. /ir/r/etiquetas/ e /ir/r/pistas/ 0; prazo 2. Alarme: 201 segundos emails a 2 dez (84 % do modo 1 email).
+
+## Leitura de 4 dez (analista) · fechos das experiências de 30 nov e 2 dez
+
+Lido pelo `analista` a 4 dez, ~11:30–11:50 (Lisboa). Painel lido pelo gestor às 11:25. Cloudflare Web Analytics (RUM, sem bots, páginas vistas, dias UTC) via GraphQL da sessão do painel; confirmado com os pedidos HTTP da zona (httpRequestsAdaptiveGroups, eyeball). O `/r` deixou de ter contagem na Web Analytics desde ~17 nov: só se lê pelos pedidos HTTP. Amazon atualizado a 4 dez 02:34 CET. Search Console com dados até 2 dez.
+
+### Números
+
+| Indicador | 1 dez | 2 dez | 3 dez | 4 dez (até ~11:30) | Fonte |
+| --- | --- | --- | --- | --- | --- |
+| Painel: sorteios / convites / sortearam | 11 / 90 / 84 | 21 / 243 / 201 | 27 / 247 / 242 (3 «sem 2.º email») | 3 / 27 / 33 | `/painel` (gestor 11:25); total 213 / 1 883 / 1 524 (81 %) |
+| Visitas ao site (páginas vistas / visitas) | 178 / 138 | 338 / 242 | **405 / 313** | 87 / 69 | Cloudflare RUM |
+| / (pv) | 32 | 103 | 116 | 34 | Cloudflare RUM |
+| /criar (pv) | 61 | 62 | 84 | 15 | Cloudflare RUM |
+| /org (pv) | 5 | 16 | 44 | 1 | Cloudflare RUM |
+| /r (pedidos HTTP 200 + 304, não são visitas) | 156 | 370 | 443 | — | Cloudflare HTTP |
+| /ir/amazon/prazo/* (pv) | 0 | 2 (ate-15, ate-5) | 1 (livre) | 0 | RUM (HTTP: 0 / 2 / 1) |
+| /ir/amazon/livre/* + ate-30 + ate-50 (pv) | 2 (livre/ate-50) | 0 | 2 (livre/ate-15, livre/ate-50) | 0 | RUM (HTTP: 1 / 0 / 2); ate-30 e ate-50: 0 |
+| /ir/amazon/* todas (pv) | 2 | 4 | 5 | 0 | RUM (+ ate-10/velas 2 dez 2, 3 dez 1; ate-10/porta-chaves 3 dez 1) |
+| /ir/grupo/ (pv) | 3 | 7 | 14 | 0 | RUM (HTTP: 8 / 9 / 22) |
+| /ir/nao-recebi/ (pv) | 0 | 0 | 1 | 0 | RUM (HTTP: 2 / 7 / 3 pedidos, incluem redirecionamentos e possíveis robôs) |
+| /ir/r/etiquetas/ + /ir/r/pistas/ | **0** | **0** | **0** | 0 | RUM e HTTP (0 pedidos de 1 a 3 dez) |
+| /ir/org-lembrete/ (pv) | 0 | 1 | 2 | 5 | RUM (publicado 2 dez ~9:10) |
+| /ir/org-perdido/ (pv) | 0 | 0 | 4 | 2 | RUM (publicado 3 dez) |
+| /ir/prendas/ultima-hora/ (pv) | 4 | 2 | 8 | 1 | RUM |
+| Amazon: cliques / pedidos | 2 / 0 | 23 / 0 | **13 / 1 (11,56 €)** | — | Amazon Afiliados; 26–30 nov: 3 · 7 · 3 · 0 · 3 (média 3,2/dia) |
+| Amazon dezembro (1–3 dez) | 38 cliques, 1 pedido (3 dez, 11,56 €, ainda não enviado), 1 enviado (o de 30 nov, 6,99 €) → **ganhos 0,28 €** | | | | Amazon Afiliados |
+| Amazon 30 dias (4 nov–3 dez) | 111 cliques, 2 pedidos, conversão 1,80 %, 18,55 € pedidos, 0,28 € ganhos. Por código: «Other» 65 cliques / 2 pedidos; sapatinhonata-21 46 / 0 | | | | Amazon Afiliados |
+| Google (Search Console) | 0 cliques / 1 impressão | 6 / 15 | sem dados (ainda não há) | — | 7 dias 26 nov–2 dez: **19 cliques / 52 impressões / CTR 36,5 % / posição 22,9** (26 nov 1/3 · 27 1/4 · 28 3/11 · 29 6/11 · 30 2/7) |
+| /criar ÷ sorteios (base «Colar a lista») | 5,5 (61 ÷ 11) | 3,0 (62 ÷ 21) | 3,1 (84 ÷ 27) | — | Cloudflare + `/painel`; 1–3 dez: **3,5** (207 ÷ 59) |
+
+### Fechos
+
+| Experiência | Meta (ideias.md) | Resultado 1–3 dez | Veredicto |
+| --- | --- | --- | --- |
+| Prazo de encomenda no /r | ≥ 5 visitas a /ir/amazon/prazo/ e cliques Amazon/dia acima de 26–30 nov | 3 visitas com 527 a sortear; Amazon 12,7 cliques/dia (3,2 antes), mas só 11 vistas em todas as /ir/amazon/* contra 38 cliques | **não resultou** (3 < 5; não é 0, por isso a regra de saída não dispara; a subida da Amazon não vem das ligações /ir/) |
+| Amazon acima de 20 € e sem limite | ≥ 3 visitas somadas (ate-30, ate-50, livre) fica | 4 (todas «livre»; ate-30 e ate-50: 0); HTTP 3 | **resultou** (no limite) |
+| Mensagem do grupo → /#entrar + /ir/nao-recebi/ | /ir/grupo/ ≥ 6 e /ir/nao-recebi/ ≥ 1; sortearam ÷ convites não desce face a 25–27 nov | /ir/grupo/ 24; /ir/nao-recebi/ 1 (HTTP 12 pedidos); sortearam ÷ convites 91 % (527 ÷ 580) contra 86 % (329 ÷ 383) | **resultou** |
+| Etiquetas e pistas no /r | ≥ 5 somadas; 0 com ≥ 300 a sortear sai | 0 (também 0 pedidos HTTP) com 527 a sortear | **não resultou → sai** |
+| Número real na inicial (publicado 2 dez ~9:10) | /criar ÷ (/ − /ir/grupo/) ≥ 60 %; sorteios/dia não descem face a 27–29 nov (14, 8, 16) | 2 dez 65 % (62 ÷ 96) · 3 dez 82 % (84 ÷ 102) · 4 dez 44 % até ~11:30 (15 ÷ 34); 2–4 dez 69 %. Sorteios 21 e 27 | **resultou** (provisório: 4 dez ainda a meio) |
+| Lembrete da /org com /ir/org-lembrete/ (publicado 2 dez) | ≥ 2 visitas em 3 dias (com ≥ 50 vistas à /org) | 8 em 2–4 dez (1 · 2 · 5); /org 61 | **resultou** |
+
+Nota para «Colar a lista»: a base de 1–3 dez já é 3,5 páginas vistas do /criar por sorteio (só 1 dez está acima de 4,5); a meta «de ~5,2 para ≤ 4,5» já está cumprida antes de publicar → precisa de outra meta.
+
+Sem dados: /r em páginas vistas (Web Analytics não o conta desde ~17 nov; só pedidos HTTP); Search Console de 3 dez; origem dos cliques da Amazon por código (/r e redes juntos em «Other»).
