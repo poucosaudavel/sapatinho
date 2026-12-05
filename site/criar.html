@@ -118,7 +118,7 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
 @media (max-width:640px){
   .grid3{grid-template-columns:1fr 1fr}.grid3 label:first-child{grid-column:1/-1}
   .prow{grid-template-columns:1.6em minmax(0,1fr) 38px}.prow input[type=email]{grid-column:1/-1}.prow .x{grid-row:1;grid-column:3}
-  .pair{grid-template-columns:1fr 38px}.pair em{display:none}
+  .pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 38px}.pair em{display:none} /* duas escolhas legíveis e «×» na mesma linha (produto, 5 dez) */
   .res{grid-template-columns:1fr 1fr}.res>div{grid-column:1/-1}
   .panel{padding:26px 18px 22px}
 }
@@ -476,7 +476,7 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
   function quotaBox(){
     err.textContent = ""; err.classList.add("quota");
     var h = document.createElement("b"); h.textContent = "Hoje já não há emails suficientes para o teu grupo.";
-    var p1 = document.createElement("p"); p1.textContent = "O envio grátis tem um limite de emails por dia e, com os convites do teu grupo, hoje esse limite seria ultrapassado. O sorteio não foi feito e ninguém recebeu nada.";
+    var p1 = document.createElement("p"); p1.textContent = "O Sapatinho tem um limite de emails por dia e, com os convites do teu grupo, hoje esse limite seria ultrapassado. O sorteio não foi feito e ninguém recebeu nada.";
     var p2 = document.createElement("p"); p2.textContent = "Deixa esta página aberta e carrega outra vez em «Fazer o sorteio e enviar convites» depois da meia-noite (hora de Portugal), quando o limite recomeça. Se quiseres, copia a lista para a teres guardada.";
     var box = document.createElement("div"); box.className = "fix";
     var cp = document.createElement("button"); cp.type = "button"; cp.textContent = "Copiar a lista do grupo";
