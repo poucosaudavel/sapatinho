@@ -392,3 +392,12 @@ Lido pelo `analista` a 4 dez, ~11:30–11:50 (Lisboa). Painel lido pelo gestor �
 Nota para «Colar a lista»: a base de 1–3 dez já é 3,5 páginas vistas do /criar por sorteio (só 1 dez está acima de 4,5); a meta «de ~5,2 para ≤ 4,5» já está cumprida antes de publicar → precisa de outra meta.
 
 Sem dados: /r em páginas vistas (Web Analytics não o conta desde ~17 nov; só pedidos HTTP); Search Console de 3 dez; origem dos cliques da Amazon por código (/r e redes juntos em «Other»).
+
+## Leitura de 5 dez (analista, suporte) · 7:50–8:05
+
+- /painel: 4 dez 20 sorteios / 210 convites / 186 sortearam / 0 «sem 2.º email»; total 230 / 2 066 / 1 682 (81 %); semana 30 nov–6 dez 93 até agora (14 · 11 · 21 · 27 · 20); limites: até 10 € 80, sem limite 48; grupos 6–10 pessoas 101.
+- Amazon (relatório de 5 dez 02:35): 4 dez 10 cliques, 0 pedidos; enviado o pedido de 3 dez (11,56 € → 0,46 €). Dezembro 1–4: 48 cliques, 1 pedido, 0,74 € de ganhos. 30 dias: 121 cliques, 2 pedidos, 18,55 € de vendas.
+- Cloudflare 4 dez: 380 vistas / 298 visitas; / 142, /criar 70 (÷ 20 sorteios = 3,5; 3 dez 3,1), /org 26, /ir/grupo/ 19, /ir/org-lembrete/ 7, /ir/org-perdido/ 4, /ir/amazon/* 1.
+- Brevo: restam 7 183 créditos até 25 dez (gastos 2 817 no ciclo); 4 dez 405 enviados (210 + 195), 99,3 % entregues, 1 devolução definitiva, 0 spam. Ritmo 2–4 dez ~449/dia → modo 1 email ~15–16 dez; teto 9 600 ~20 dez.
+- Sem dados: Amazon por código; /r em páginas vistas; Search Console.
+

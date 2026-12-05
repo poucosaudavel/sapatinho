@@ -3,86 +3,82 @@
     "gestor": {
       "estado": "trabalhar",
       "feitos": 2,
-      "tarefa": "Relatório de sábado com a decisão do Brevo em destaque",
-      "ultimo": "Retrospetiva da semana: 88 sorteios até sexta",
-      "atualizado": "2026-12-04T20:05:00+00:00"
+      "tarefa": "Turno do almoço: caixa, Meta e preparar a «Procura na Amazon»",
+      "ultimo": "Correções do /org e /criar publicadas e relatório ao Diogo",
+      "atualizado": "2026-12-05T08:35:00+00:00"
     },
     "seo": {
       "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "Medir a página até 15 € de 3 a 16 dez",
+      "feitos": 0,
+      "tarefa": "Medir as páginas de prendas até 16 dez",
       "ultimo": "Página até 15 € diz onde comprar em loja física",
-      "atualizado": "2026-12-03T08:20:00Z"
+      "atualizado": "2026-12-05T08:35:00+00:00"
     },
     "outreach": {
       "estado": "descanso",
-      "feitos": 5,
-      "tarefa": "Lembretes de 4 dez (MoneyLab, Edukar, Guia das Profissões)",
-      "ultimo": "2 lembretes e 3 contactos novos com a página da origem",
-      "atualizado": "2026-12-03T08:20:00Z"
+      "feitos": 3,
+      "tarefa": "Lembretes de 9 e 10 dez",
+      "ultimo": "3 lembretes enviados (último contacto)",
+      "atualizado": "2026-12-05T08:35:00+00:00"
     },
     "social-media": {
       "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "Confirmar as stories e o post de 3 dez",
+      "feitos": 0,
+      "tarefa": "Tudo agendado até 20 dez",
       "ultimo": "3 a 20 dez todo agendado no FB e IG",
-      "atualizado": "2026-12-03T08:20:00Z"
+      "atualizado": "2026-12-05T08:35:00+00:00"
     },
     "analista": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "KPIs de segunda (7 dez)",
-      "ultimo": "Fechos das experiências de 1–3 dez",
-      "atualizado": "2026-12-04T12:30:00+00:00"
+      "tarefa": "Leitura rápida de domingo e fechos de 7 dez",
+      "ultimo": "4 dez: 20 sorteios; semana já com 93",
+      "atualizado": "2026-12-05T08:35:00+00:00"
     },
     "afiliados": {
       "estado": "descanso",
-      "feitos": 0,
-      "tarefa": "Sábado 5 dez: regras da Amazon para a pesquisa livre no /r",
-      "ultimo": "279 links certos; limites de 1–4 € sem Amazon",
-      "atualizado": "2026-12-03T08:20:00Z"
+      "feitos": 2,
+      "tarefa": "Próxima verificação na quarta 9 dez",
+      "ultimo": "Regras da Amazon confirmadas: a pesquisa livre pode avançar",
+      "atualizado": "2026-12-05T08:35:00+00:00"
     },
     "produto": {
       "estado": "trabalhar",
-      "feitos": 2,
-      "tarefa": "Saída no /org com link inválido e espaço vazio no /criar",
-      "ultimo": "Teste no telemóvel: nada impede criar um sorteio",
-      "atualizado": "2026-12-04T20:05:00+00:00"
+      "feitos": 3,
+      "tarefa": "«Procura na Amazon» e «Ainda não tens a prenda?» no /r a 6 dez",
+      "ultimo": "/org com saídas no link inválido; pares legíveis no telemóvel",
+      "atualizado": "2026-12-05T08:35:00+00:00"
     },
     "suporte": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Caixa e site em cada turno; créditos do Brevo",
-      "ultimo": "Site e API a funcionar às 19:50",
-      "atualizado": "2026-12-04T20:05:00+00:00"
+      "tarefa": "Ler o Brevo amanhã e responder a pedidos de ajuda",
+      "ultimo": "Brevo: restam 7 183 créditos; site e API certos",
+      "atualizado": "2026-12-05T08:35:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "Fechar as ideias de 4 dez",
-      "ultimo": "2 ideias novas (2.º email a pedido; regresso ao /r)",
-      "atualizado": "2026-12-04T12:30:00+00:00"
+      "feitos": 2,
+      "tarefa": "Ideias e fechos de amanhã",
+      "ultimo": "2 ideias para poupar emails do Brevo",
+      "atualizado": "2026-12-05T08:35:00+00:00"
     },
     "qa": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Rever os fechos do /r a 5 dez",
-      "ultimo": "Aprovou «Colar a lista» em 2 voltas",
-      "atualizado": "2026-12-04T12:30:00+00:00"
+      "tarefa": "Rever o trabalho do /r a 6 dez",
+      "ultimo": "Aprovou as correções de 5 dez (1 reparo feito)",
+      "atualizado": "2026-12-05T08:35:00+00:00"
     }
   },
   "estado": {
     "prioridades": [
-      "Decisão do Diogo sobre os emails do Brevo",
-      "«Procura na Amazon» se o afiliados confirmar as regras",
-      "Saída no /org inválido e espaço vazio no /criar"
+      "«Procura na Amazon» e «Ainda não tens a prenda?» no /r (6 dez)",
+      "Resposta do Diogo sobre o Brevo",
+      "Fecho do link de organizador (7 dez)"
     ],
-    "preciso": "Brevo: ao ritmo atual o modo 1 email liga-se ~14 dez e o teto chega ~19 dez. Escolher: créditos extra, aceitar o modo 1 email, ou o «sim» ao 2.º email a pedido (worker).",
+    "preciso": "Brevo (até 6 dez): ao ritmo de ~450 emails/dia o modo 1 email liga-se ~15–16 dez e o teto chega ~20 dez. Escolher: comprar créditos extra, aceitar o modo 1 email, ou dar o «sim» às ideias do worker (2.º email a pedido / marca de 21 dias / sorteio sem envio no teto).",
     "diario": [
-      {
-        "quando": "27 nov, 19:44",
-        "texto": "Noite: caixa sem novidades; site e API certos; Meta de hoje sem erros; nada por publicar; prioridades de amanhã definidas."
-      },
       {
         "quando": "28 nov, 7:44",
         "texto": "Manhã: 65 sorteios na semana; página inicial nova, «Mais de 30» e filtro do gorro revistos pelo qa e publicados."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-04T20:05:00+00:00",
         "texto": "Noite: 15 sorteios hoje, 88 na semana até sexta; teste no telemóvel sem problemas graves; retrospetiva feita. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-05T08:35:00+00:00",
+        "texto": "Manhã: 4 dez fechou com 20 sorteios; semana já com 93 (mais do que toda a anterior). Correções do /org e /criar publicadas; pesquisa da Amazon aprovada para 6 dez."
       }
     ],
     "recados": [
@@ -240,12 +240,12 @@
       }
     ],
     "resultados": {
-      "sorteios_semana": 88,
-      "receita_semana": 0.28,
+      "sorteios_semana": 93,
+      "receita_semana": 0.74,
       "cliques_google_semana": 18,
       "backlinks_publicados": 1,
       "taxa_sorteio": 81
     },
-    "atualizado": "2026-12-04T20:05:00+00:00"
+    "atualizado": "2026-12-05T08:35:00+00:00"
   }
 }
