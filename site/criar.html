@@ -72,6 +72,7 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
 .maxnote p{margin:0}
 .maxnote a{display:inline-flex;align-items:center;min-height:44px;color:var(--ember-d);font-weight:600}
 .pairs{display:flex;flex-direction:column;gap:10px}
+.pairs:empty{display:none} /* sem pares não ocupa espaço (produto, 5 dez): tirava o gap a mais na secção 3 */
 .pair{display:grid;grid-template-columns:1fr auto 1fr 38px;gap:8px;align-items:center}
 .pair em{font-style:normal;color:var(--muted);font-size:.85rem}
 .err{background:#fbe6e1;color:#8a2a17;border-radius:4px;padding:12px 14px;font-size:.92rem}
