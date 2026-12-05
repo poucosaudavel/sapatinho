@@ -1,11 +1,11 @@
 {
   "agentes": {
     "gestor": {
-      "estado": "trabalhar",
+      "estado": "descanso",
       "feitos": 2,
-      "tarefa": "Turno do almoço: caixa, Meta e preparar a «Procura na Amazon»",
-      "ultimo": "Correções do /org e /criar publicadas e relatório ao Diogo",
-      "atualizado": "2026-12-05T08:35:00+00:00"
+      "tarefa": "Turno da manhã de 6 dez: relatório e «Procura na Amazon» com o produto",
+      "ultimo": "Fecho de 5 dez: caixa, site e API verificados",
+      "atualizado": "2026-12-05T19:55:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -79,10 +79,6 @@
     ],
     "preciso": "Brevo (até 6 dez): ao ritmo de ~450 emails/dia o modo 1 email liga-se ~15–16 dez e o teto chega ~20 dez. Escolher: comprar créditos extra, aceitar o modo 1 email, ou dar o «sim» às ideias do worker (2.º email a pedido / marca de 21 dias / sorteio sem envio no teto).",
     "diario": [
-      {
-        "quando": "28 nov, 7:44",
-        "texto": "Manhã: 65 sorteios na semana; página inicial nova, «Mais de 30» e filtro do gorro revistos pelo qa e publicados."
-      },
       {
         "quando": "28 nov, 11:44",
         "texto": "Almoço: caixa sem novidades; 4 sorteios hoje até agora; stories das 9:00 publicadas sem erro; site e API certos."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-05T08:35:00+00:00",
         "texto": "Manhã: 4 dez fechou com 20 sorteios; semana já com 93 (mais do que toda a anterior). Correções do /org e /criar publicadas; pesquisa da Amazon aprovada para 6 dez."
+      },
+      {
+        "quando": "2026-12-05T19:55:00+00:00",
+        "texto": "Noite: caixa sem novidades, site e API a funcionar, nada por publicar. Amanhã: «Procura na Amazon» no /r."
       }
     ],
     "recados": [
@@ -246,6 +246,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 81
     },
-    "atualizado": "2026-12-05T08:35:00+00:00"
+    "atualizado": "2026-12-05T19:55:00+00:00"
   }
 }
