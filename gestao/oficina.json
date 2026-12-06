@@ -1,11 +1,11 @@
 {
   "agentes": {
     "gestor": {
-      "estado": "trabalhar",
+      "estado": "descanso",
       "feitos": 4,
-      "tarefa": "Noite: caixa, site e prioridades de amanhã",
-      "ultimo": "Publicou «mais de 2 000» na inicial",
-      "atualizado": "2026-12-06T15:57:00+00:00"
+      "tarefa": "Manhã de 7 dez: KPIs da semana e relatório ao Diogo",
+      "ultimo": "Fechou o domingo com o site a funcionar",
+      "atualizado": "2026-12-06T19:52:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Publicar «mais de 2 000» na inicial (tarde)",
-      "Medir a pesquisa da Amazon no /r de 7 a 9 dez",
-      "Decisão do Brevo com o Diogo até 12 dez"
+      "KPIs de segunda e comparação com a semana anterior (analista)",
+      "Teste de entrega e créditos do Brevo (suporte)",
+      "Medir a pesquisa da Amazon no /r (7–9 dez) e fechar «Colar a lista» a 8 dez"
     ],
     "preciso": "Decidir o Brevo até 12 dez (recomendo aceitar o modo 1 email no fim). Ver porque a extensão do Chrome bloqueia o site da Amazon Associados.",
     "diario": [
-      {
-        "quando": "2026-11-29T08:25:00+00:00",
-        "texto": "Manhã: /criar com título novo e página de etiquetas para imprimir publicados; 74 sorteios na semana (27 na anterior)."
-      },
       {
         "quando": "2026-11-29T12:05:00Z",
         "texto": "Almoço: caixa vazia, site certo, indexação pedida para /criar e /guias/, stories de hoje publicadas no FB e IG."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-06T15:57:00+00:00",
         "texto": "Tarde de 6 dez: «mais de 2 000 pessoas convidadas» na inicial, revisto pelo qa e publicado; site e API a funcionar."
+      },
+      {
+        "quando": "2026-12-06T19:52:00+00:00",
+        "texto": "Noite de 6 dez: caixa sem novidades; site e API a funcionar («mais de 2 000» no ar). Nada por publicar."
       }
     ],
     "recados": [
@@ -246,6 +246,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 82
     },
-    "atualizado": "2026-12-06T15:57:00+00:00"
+    "atualizado": "2026-12-06T19:52:00+00:00"
   }
 }
