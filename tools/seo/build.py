@@ -369,7 +369,8 @@ FAQ_IDS = {"Porque é que às vezes não dá para enviar os convites?": "limite-
 # Número real na página inicial (ideia do CIO de 30 nov, aprovada): texto fixo, sem contador nem pedidos à API.
 # Arredonda-se sempre para baixo, ao milhar abaixo dos convites reais do /painel (sem os de teste). Só muda quando o
 # gestor confirma no /painel que se passou o patamar seguinte (2 000, …). 2 dez: 1 366 convites → «mais de 1 000».
-HOME_PROOF = '<p class="proof">Este Natal, mais de 1&nbsp;000 pessoas já foram convidadas para um amigo secreto no Sapatinho.</p>'
+# 6 dez: 2 143 convites (testes < 20) → «mais de 2 000».
+HOME_PROOF = '<p class="proof">Este Natal, mais de 2&nbsp;000 pessoas já foram convidadas para um amigo secreto no Sapatinho.</p>'
 JOIN_HELP = '<p class="join-help">Não encontras o email? Procura «Sapatinho» no spam e em Promoções; se não estiver lá, pede a quem organizou para te reenviar o convite. <a href="/ir/nao-recebi/">Mais ajuda</a> · <a href="/ir/org-perdido/">Perdeste o link de organizador?</a></p>'
 
 def faq_id(q):
