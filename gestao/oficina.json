@@ -1,88 +1,84 @@
 {
   "agentes": {
     "gestor": {
-      "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "Turno da manhã de 6 dez: relatório e «Procura na Amazon» com o produto",
-      "ultimo": "Fecho de 5 dez: caixa, site e API verificados",
-      "atualizado": "2026-12-05T19:55:00+00:00"
+      "estado": "trabalhar",
+      "feitos": 3,
+      "tarefa": "Tarde: «mais de 2 000» na inicial e publicar",
+      "ultimo": "Publicou a pesquisa da Amazon no /r",
+      "atualizado": "2026-12-06T08:50:00+00:00"
     },
     "seo": {
       "estado": "descanso",
       "feitos": 0,
       "tarefa": "Medir as páginas de prendas até 16 dez",
       "ultimo": "Página até 15 € diz onde comprar em loja física",
-      "atualizado": "2026-12-05T08:35:00+00:00"
+      "atualizado": "2026-12-06T08:50:00+00:00"
     },
     "outreach": {
       "estado": "descanso",
-      "feitos": 3,
+      "feitos": 2,
       "tarefa": "Lembretes de 9 e 10 dez",
-      "ultimo": "3 lembretes enviados (último contacto)",
-      "atualizado": "2026-12-05T08:35:00+00:00"
+      "ultimo": "2 contactos novos programados para segunda",
+      "atualizado": "2026-12-06T08:50:00+00:00"
     },
     "social-media": {
       "estado": "descanso",
-      "feitos": 0,
-      "tarefa": "Tudo agendado até 20 dez",
-      "ultimo": "3 a 20 dez todo agendado no FB e IG",
-      "atualizado": "2026-12-05T08:35:00+00:00"
+      "feitos": 1,
+      "tarefa": "Agendar a story em falta de 15 e 19 dez",
+      "ultimo": "5 dez sem erros; 6–20 dez agendado",
+      "atualizado": "2026-12-06T08:50:00+00:00"
     },
     "analista": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Leitura rápida de domingo e fechos de 7 dez",
-      "ultimo": "4 dez: 20 sorteios; semana já com 93",
-      "atualizado": "2026-12-05T08:35:00+00:00"
+      "tarefa": "Fecho da «Colar a lista» a 8 dez",
+      "ultimo": "Semana 30 nov–6 dez: 103 sorteios (+39 %)",
+      "atualizado": "2026-12-06T08:50:00+00:00"
     },
     "afiliados": {
       "estado": "descanso",
-      "feitos": 2,
+      "feitos": 0,
       "tarefa": "Próxima verificação na quarta 9 dez",
       "ultimo": "Regras da Amazon confirmadas: a pesquisa livre pode avançar",
-      "atualizado": "2026-12-05T08:35:00+00:00"
+      "atualizado": "2026-12-06T08:50:00+00:00"
     },
     "produto": {
       "estado": "trabalhar",
-      "feitos": 3,
-      "tarefa": "«Procura na Amazon» e «Ainda não tens a prenda?» no /r a 6 dez",
-      "ultimo": "/org com saídas no link inválido; pares legíveis no telemóvel",
-      "atualizado": "2026-12-05T08:35:00+00:00"
+      "feitos": 2,
+      "tarefa": "Número real «mais de 2 000» na inicial",
+      "ultimo": "«Procura na Amazon» e «Ainda não tens a prenda?» no /r",
+      "atualizado": "2026-12-06T08:50:00+00:00"
     },
     "suporte": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Ler o Brevo amanhã e responder a pedidos de ajuda",
-      "ultimo": "Brevo: restam 7 183 créditos; site e API certos",
-      "atualizado": "2026-12-05T08:35:00+00:00"
+      "tarefa": "Brevo e pedidos de ajuda no próximo turno",
+      "ultimo": "Brevo: restam 7 022 créditos; site e API certos",
+      "atualizado": "2026-12-06T08:50:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
       "feitos": 2,
       "tarefa": "Ideias e fechos de amanhã",
-      "ultimo": "2 ideias para poupar emails do Brevo",
-      "atualizado": "2026-12-05T08:35:00+00:00"
+      "ultimo": "Ideia «Ainda vais a tempo da Consoada» aprovada",
+      "atualizado": "2026-12-06T08:50:00+00:00"
     },
     "qa": {
       "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "Rever o trabalho do /r a 6 dez",
-      "ultimo": "Aprovou as correções de 5 dez (1 reparo feito)",
-      "atualizado": "2026-12-05T08:35:00+00:00"
+      "feitos": 2,
+      "tarefa": "Rever o «mais de 2 000» à tarde",
+      "ultimo": "Aprovou a pesquisa da Amazon à 2.ª volta",
+      "atualizado": "2026-12-06T08:50:00+00:00"
     }
   },
   "estado": {
     "prioridades": [
-      "«Procura na Amazon» e «Ainda não tens a prenda?» no /r (6 dez)",
-      "Resposta do Diogo sobre o Brevo",
-      "Fecho do link de organizador (7 dez)"
+      "Publicar «mais de 2 000» na inicial (tarde)",
+      "Medir a pesquisa da Amazon no /r de 7 a 9 dez",
+      "Decisão do Brevo com o Diogo até 12 dez"
     ],
-    "preciso": "Brevo (até 6 dez): ao ritmo de ~450 emails/dia o modo 1 email liga-se ~15–16 dez e o teto chega ~20 dez. Escolher: comprar créditos extra, aceitar o modo 1 email, ou dar o «sim» às ideias do worker (2.º email a pedido / marca de 21 dias / sorteio sem envio no teto).",
+    "preciso": "Decidir o Brevo até 12 dez (recomendo aceitar o modo 1 email no fim). Ver porque a extensão do Chrome bloqueia o site da Amazon Associados.",
     "diario": [
-      {
-        "quando": "28 nov, 11:44",
-        "texto": "Almoço: caixa sem novidades; 4 sorteios hoje até agora; stories das 9:00 publicadas sem erro; site e API certos."
-      },
       {
         "quando": "2026-11-28T19:58:00+00:00",
         "texto": "Noite: 28 nov com 7 sorteios e 58 convites até agora; total 120 sorteios, 74 % sortearam. Sem alarmes."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-05T19:55:00+00:00",
         "texto": "Noite: caixa sem novidades, site e API a funcionar, nada por publicar. Amanhã: «Procura na Amazon» no /r."
+      },
+      {
+        "quando": "2026-12-06T08:50:00+00:00",
+        "texto": "Manhã de 6 dez: semana com 103 sorteios (+39 %); pesquisa da Amazon e «Ainda não tens a prenda?» publicadas no /r."
       }
     ],
     "recados": [
@@ -240,12 +240,12 @@
       }
     ],
     "resultados": {
-      "sorteios_semana": 93,
+      "sorteios_semana": 103,
       "receita_semana": 0.74,
       "cliques_google_semana": 18,
       "backlinks_publicados": 1,
-      "taxa_sorteio": 81
+      "taxa_sorteio": 82
     },
-    "atualizado": "2026-12-05T19:55:00+00:00"
+    "atualizado": "2026-12-06T08:50:00+00:00"
   }
 }

@@ -401,3 +401,11 @@ Sem dados: /r em páginas vistas (Web Analytics não o conta desde ~17 nov; só 
 - Brevo: restam 7 183 créditos até 25 dez (gastos 2 817 no ciclo); 4 dez 405 enviados (210 + 195), 99,3 % entregues, 1 devolução definitiva, 0 spam. Ritmo 2–4 dez ~449/dia → modo 1 email ~15–16 dez; teto 9 600 ~20 dez.
 - Sem dados: Amazon por código; /r em páginas vistas; Search Console.
 
+
+## Leitura de 6 dez (analista, suporte) · 7:50–8:15
+
+- /painel: 5 dez (sábado) 10 sorteios / 77 convites / 85 sortearam / 0 «sem 2.º email»; 6 dez até 7:55 0 / 0 / 5; total 240 / 2 143 / 1 767 (82 %), 8,9 pessoas por sorteio; **semana 30 nov–6 dez 103 sorteios** (14 · 11 · 21 · 27 · 20 · 10; 23–29 nov: 74 no painel, ~71 reais → +39 %). Limites: até 10 € 80, sem limite 53, até 20 € 29; grupos 6–10 pessoas 107; exclusões em 69 de 240.
+- Brevo: restam **7 022 créditos** até 25 dez (gastos 2 978 no ciclo); 5 dez 162 enviados (77 convites + 85 segundos emails), 98,8 % entregues, 0 spam; 29 nov–6 dez 2 234 enviados, 99,1 % entregues, 0 % queixas; pontuação de entrega 89 («Excellent»). Modo 1 email não ligou. Ritmo 3–5 dez ~352/dia → modo 1 email ~19 dez, teto 9 600 ~24–25 dez (estimativa; com ~450/dia seria ~16 e ~20 dez).
+- Cloudflare 5 dez: 198 vistas / 154 visitas; / 60, /criar 42 (÷ 10 sorteios = **4,2**; 4 dez 3,5), /org 11, /ir/grupo/ 6, /ir/email-prendas/ideias/ 6; /ir/org-perdido/ e /ir/amazon/* ≤ 3 cada (fora do top 15). Origens: direto 135, o próprio site 44, Facebook 6, chatgpt.com 5, Google 4.
+- Amazon: **sem dados** (a extensão do Chrome passou a recusar afiliado-programa.amazon.es: «not allowed due to safety restrictions»).
+- Sem dados: Search Console; /r em páginas vistas.
