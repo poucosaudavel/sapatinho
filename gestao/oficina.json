@@ -2,10 +2,10 @@
   "agentes": {
     "gestor": {
       "estado": "trabalhar",
-      "feitos": 3,
-      "tarefa": "Tarde: «mais de 2 000» na inicial e publicar",
-      "ultimo": "Publicou a pesquisa da Amazon no /r",
-      "atualizado": "2026-12-06T08:50:00+00:00"
+      "feitos": 4,
+      "tarefa": "Noite: caixa, site e prioridades de amanhã",
+      "ultimo": "Publicou «mais de 2 000» na inicial",
+      "atualizado": "2026-12-06T15:57:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -43,11 +43,11 @@
       "atualizado": "2026-12-06T08:50:00+00:00"
     },
     "produto": {
-      "estado": "trabalhar",
-      "feitos": 2,
-      "tarefa": "Número real «mais de 2 000» na inicial",
-      "ultimo": "«Procura na Amazon» e «Ainda não tens a prenda?» no /r",
-      "atualizado": "2026-12-06T08:50:00+00:00"
+      "estado": "descanso",
+      "feitos": 3,
+      "tarefa": "Verificação de palha amanhã",
+      "ultimo": "Número real «mais de 2 000» na inicial",
+      "atualizado": "2026-12-06T15:57:00+00:00"
     },
     "suporte": {
       "estado": "descanso",
@@ -65,10 +65,10 @@
     },
     "qa": {
       "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "Rever o «mais de 2 000» à tarde",
-      "ultimo": "Aprovou a pesquisa da Amazon à 2.ª volta",
-      "atualizado": "2026-12-06T08:50:00+00:00"
+      "feitos": 3,
+      "tarefa": "Rever o próximo PR",
+      "ultimo": "Aprovou «mais de 2 000» sem reparos",
+      "atualizado": "2026-12-06T15:57:00+00:00"
     }
   },
   "estado": {
@@ -79,10 +79,6 @@
     ],
     "preciso": "Decidir o Brevo até 12 dez (recomendo aceitar o modo 1 email no fim). Ver porque a extensão do Chrome bloqueia o site da Amazon Associados.",
     "diario": [
-      {
-        "quando": "2026-11-28T19:58:00+00:00",
-        "texto": "Noite: 28 nov com 7 sorteios e 58 convites até agora; total 120 sorteios, 74 % sortearam. Sem alarmes."
-      },
       {
         "quando": "2026-11-29T08:25:00+00:00",
         "texto": "Manhã: /criar com título novo e página de etiquetas para imprimir publicados; 74 sorteios na semana (27 na anterior)."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-06T08:50:00+00:00",
         "texto": "Manhã de 6 dez: semana com 103 sorteios (+39 %); pesquisa da Amazon e «Ainda não tens a prenda?» publicadas no /r."
+      },
+      {
+        "quando": "2026-12-06T15:57:00+00:00",
+        "texto": "Tarde de 6 dez: «mais de 2 000 pessoas convidadas» na inicial, revisto pelo qa e publicado; site e API a funcionar."
       }
     ],
     "recados": [
@@ -246,6 +246,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 82
     },
-    "atualizado": "2026-12-06T08:50:00+00:00"
+    "atualizado": "2026-12-06T15:57:00+00:00"
   }
 }
