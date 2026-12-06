@@ -59,8 +59,8 @@
 .amz-q{display:flex;flex-direction:column;gap:8px;background:var(--paper-2);border-radius:4px;padding:12px}
 .amz-q label{font-size:.88rem;font-weight:600;color:var(--ink);text-align:center}
 .amz-q .qrow{display:flex;gap:8px;flex-wrap:wrap}
-.amz-q input{flex:1 1 150px;min-width:0;font:500 1rem var(--body);padding:10px 12px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink)}
-.amz-q .btn{flex:1 1 auto;padding:10px 14px;font-size:.95rem;text-decoration:none}
+.amz-q input{flex:1 1 150px;min-width:0;min-height:44px;box-sizing:border-box;font:500 1rem var(--body);padding:10px 12px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink)}
+.amz-q .btn{flex:1 1 auto;min-height:44px;padding:10px 14px;font-size:.95rem}
 .back-amz{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-direction:column;gap:10px}
 .back-amz h2{font-size:1.35rem;line-height:1.2;text-align:center;margin:0}
 .back-amz .amz{margin-top:0}
@@ -123,7 +123,8 @@ function showResult(o, mailing, back){
   // Ideias de prenda e convite: construídos com createElement/textContent, nunca com HTML a partir do link.
   /* «Ainda não tens a prenda?» (ideia de 4 dez): quem volta ao seu link (2.ª visita ou mais no mesmo navegador,
      marca local já existente) vê primeiro a caixa da Amazon. Na 1.ª visita fica tudo como antes. */
-  var first = !!back && hasAmazon(o);
+  /* Só com a troca sem data ou a 4 dias ou mais (reparo do qa, 6 dez); com 0–3 dias ou já passada, ordem da 1.ª visita. */
+  var dl = daysLeft(o.d), first = !!back && hasAmazon(o) && (dl === null || dl >= 4);
   if (first) app.appendChild(backBlock(o));
   app.appendChild(giftBlock(o, first));
   app.appendChild(remindBlock(o));
@@ -133,7 +134,7 @@ function backBlock(o){
   box.appendChild(el("h2", "", "Ainda não tens a prenda?"));
   /* 0–3 dias: o aviso do prazo já aparece dentro da caixa da Amazon. */
   if (dl !== null && dl >= 4 && dl <= 20) box.appendChild(el("p", "note", "Faltam " + String(dl) + " dias para a troca."));
-  box.appendChild(amazonBlock(o));
+  box.appendChild(amazonBlock(o, true));
   return box;
 }
 function validLimit(l){ return (typeof l === "number" && isFinite(l) && Math.floor(l) === l && l > 0) ? l : 0; }
@@ -221,14 +222,16 @@ function amzLink(href, text, label){
    (limite inteiro x 100, como p_36 nas pesquisas fixas; sem limite, sem filtro) e o código sapatinhores-21.
    O texto é cortado a 80 caracteres e passa por encodeURIComponent. Nunca é guardado, nunca vai para o nosso
    servidor nem é contado, e o link nunca leva nomes do convite. referrerpolicy="origin": a Amazon só vê o domínio
-   (o endereço já é só /r, sem o código). O formulário não tem action: o envio é sempre travado e abre o link. */
+   (o endereço já é só /r, sem o código). O formulário não tem action: o envio é sempre travado. O link só é
+   criado no clique, com o texto já escrito (campo vazio: não abre nada), num <a> temporário com rel e
+   referrerpolicy certos. Troca hoje ou já passada: sem pesquisa (reparo do qa, 6 dez). */
 var AMZ_TAG = "sapatinhores-21";
 function amzSearchUrl(q, n){
   q = String(q || "").replace(/\s+/g, " ").trim().slice(0, 80).trim();
   if (!q) return "";
   return "https://www.amazon.es/s?k=" + encodeURIComponent(q) + (n ? "&rh=p_36%3A-" + String(n * 100) : "") + "&tag=" + AMZ_TAG;
 }
-function amzSearch(o){
+function amzSearch(o, primary){
   var n = validLimit(o.l), f = el("form", "amz-q"), id = "amzq";
   f.setAttribute("role", "search");
   f.setAttribute("autocomplete", "off");
@@ -237,23 +240,25 @@ function amzSearch(o){
   lab.htmlFor = id;
   var row = el("div", "qrow");
   var i = el("input");
-  i.type = "search"; i.id = id; i.maxLength = 80; i.placeholder = "Ex.: caneca, livro de receitas";
+  i.type = "search"; i.id = id; i.maxLength = 80; i.placeholder = "Ex.: caneca, livro";
   i.setAttribute("autocomplete", "off"); i.setAttribute("enterkeyhint", "search"); i.spellcheck = false;
-  var a = el("a", "btn", n ? "Procurar até " + String(n) + " €" : "Procurar na Amazon");
-  a.href = "https://www.amazon.es/";
-  a.rel = "sponsored nofollow noopener";
-  a.target = "_blank";
-  a.setAttribute("referrerpolicy", "origin");
-  a.setAttribute("aria-label", (n ? "Procurar até " + String(n) + " € na Amazon" : "Procurar na Amazon") + " (abre noutra janela)");
-  var sync = function(){ var u = amzSearchUrl(i.value, n); a.href = u || "https://www.amazon.es/"; return u; };
-  i.addEventListener("input", sync);
-  a.addEventListener("click", function(e){ if (!sync()) { e.preventDefault(); i.focus(); } });
-  f.addEventListener("submit", function(e){ e.preventDefault(); if (sync()) a.click(); else i.focus(); });
-  row.appendChild(i); row.appendChild(a);
+  var b = el("button", primary ? "btn" : "btn ghost", n ? "Procurar até " + String(n) + " €" : "Procurar na Amazon");
+  b.type = "submit";
+  b.setAttribute("aria-label", (n ? "Procurar até " + String(n) + " € na Amazon" : "Procurar na Amazon") + " (abre noutra janela)");
+  f.addEventListener("submit", function(e){
+    e.preventDefault();
+    var u = amzSearchUrl(i.value, n);
+    if (!u) { i.focus(); return; }
+    var a = document.createElement("a");
+    a.href = u; a.rel = "sponsored nofollow noopener"; a.target = "_blank";
+    a.setAttribute("referrerpolicy", "origin"); a.hidden = true;
+    document.body.appendChild(a); a.click(); a.remove();
+  });
+  row.appendChild(i); row.appendChild(b);
   f.appendChild(lab); f.appendChild(row);
   return f;
 }
-function amazonBlock(o){
+function amazonBlock(o, primary){
   var c = amazonTier(o.l), wrap = el("div", "amz");
   if (tradeSoon(o.d)) {
     /* Troca a 0–3 dias (2 dez): aviso honesto por cima das pesquisas, com ligação às prendas de última hora.
@@ -265,7 +270,8 @@ function amazonBlock(o){
     s.appendChild(u);
     wrap.appendChild(s);
   }
-  wrap.appendChild(amzSearch(o));
+  var dq = daysLeft(o.d);
+  if (dq === null || dq > 0) wrap.appendChild(amzSearch(o, !!primary));
   var row = el("div", "row");
   if (c) {
     wrap.appendChild(el("p", "note", "Ou vê já na Amazon, até " + String(c) + " €:"));
