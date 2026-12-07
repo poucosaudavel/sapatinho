@@ -409,3 +409,38 @@ Sem dados: /r em páginas vistas (Web Analytics não o conta desde ~17 nov; só 
 - Cloudflare 5 dez: 198 vistas / 154 visitas; / 60, /criar 42 (÷ 10 sorteios = **4,2**; 4 dez 3,5), /org 11, /ir/grupo/ 6, /ir/email-prendas/ideias/ 6; /ir/org-perdido/ e /ir/amazon/* ≤ 3 cada (fora do top 15). Origens: direto 135, o próprio site 44, Facebook 6, chatgpt.com 5, Google 4.
 - Amazon: **sem dados** (a extensão do Chrome passou a recusar afiliado-programa.amazon.es: «not allowed due to safety restrictions»).
 - Sem dados: Search Console; /r em páginas vistas.
+
+
+## 7 dez 2026 (segunda, KPIs completos)
+
+Lido pelo `analista` (7:50–8:10) e pelo `suporte` (7:50–8:00). Search Console com dados até 5 dez. Amazon atualizado a 7 dez 02:35 CET (o site voltou a abrir no Chrome). Cloudflare em dias UTC, sem robôs. Awin: sem dados (pede login). **No /painel descontar o teste de entrega de hoje: 1 sorteio, 3 convites, 1 segundo email.**
+
+### Os 5 números do gestor (semana a semana)
+
+| Número | Esta semana | Semana anterior | Variação | Fonte e hora |
+| --- | --- | --- | --- | --- |
+| Sorteios por semana | **30 nov–6 dez (fechada): 119** (14 · 11 · 21 · 27 · 20 · 10 · 16) | 23–29 nov: 89 (linhas por dia do painel; os «74» da leitura de 6 dez estavam errados) | **+34 %** | `/painel`, ~7:52 |
+| Receita de afiliados por semana | 30 nov–6 dez: **0,74 €** (2 pedidos, 18,55 € em vendas, 74 cliques) | 23–29 nov: 0,00 € (51 cliques) | +0,74 €; cliques +45 % | Amazon (7 dez 02:35); Awin sem dados |
+| Cliques do Google por semana | 29 nov–5 dez: **27 / 56 impressões / CTR 48,2 % / posição 12,2** | 22–28 nov: 17 / 40 / 42,5 % / 34,5 | **+59 %** | Search Console |
+| Backlinks publicados | 1 (TechBit; nenhum novo confirmado pelo `outreach`) | 1 | igual | `gestao/backlinks.md` |
+| Sortearam ÷ convites | semana **89 %** (1 035 de 1 163); total 83 % (1 889 de 2 286) | 23–29 nov: 81 % | +8 pontos | `/painel` |
+
+### Leituras
+
+- /painel: 6 dez (domingo) **16 sorteios / 139 convites / 124 sortearam / 0 «sem 2.º email»**; total 257 / 2 286 / 1 889; 8,9 pessoas por sorteio; exclusões em 74 de 257; até 10 € 81, sem limite 56; grupos 6–10 pessoas 117.
+- Google por dia: 29 nov 6/11 · 30 2/7 · 1 dez 0/1 · 2 dez 6/15 · 3 dez 7/13 · 4 dez 2/4 · 5 dez 4/5. Páginas: / 27 cliques (antes 16), 49 impressões; /regras-do-amigo-secreto/ 0/4 (antes 12). Pesquisas: «amigo secreto» 0/3 (antes 12); as dos 27 cliques estão ocultas.
+- Cloudflare 6 dez: 267 pv / 200 visitas; / 63, /criar 61 (÷ 16 = 3,8), /org 27; /ir/org-perdido/ 3, /ir/amazon/* 3, /ir/grupo/ 1, /ir/nao-recebi/ 1; ideias 33, roleta 9, até 5 € 8. Origens: direto 178, próprio site 67, Facebook 6, Gmail 6, Google 4, chatgpt 3.
+- **/criar ÷ sorteios 5–6 dez: 4,0** (103 ÷ 26; meta da «Colar a lista» ≤ 3,0; base 1–3 dez 3,5).
+- Amazon por dia: 2 dez 23 · 3 13 · 4 10 · 5 3 · **6 dez 20** (0 pedidos). 30 dias: 143 cliques, 2 pedidos, 18,55 € em vendas, 0,74 € de ganhos.
+- Brevo: **restam 6 757 créditos** até 25 dez (gastos 3 243); 6 dez 265 enviados (~126 segundos emails); 30 nov–7 dez 2 229 enviados, 98,97 % entregues, queixas 0,04 % (~1); pontuação 84 «Good» (antes 89). Ritmo 3 dias ~277/dia → modo 1 email ~21–23 dez (com ~450/dia ~16–17 dez); teto 9 600 não chega antes de 25 dez (estimativas).
+- Teste de entrega (7:53): 3 convites e o 2.º email na caixa principal do Gmail.
+
+### O que mudou
+
+- Subiu: sorteios +34 %, sortearam 89 %, Google +59 % (posição 34,5 → 12,2), Amazon 0,74 € e +45 % cliques.
+- Desceu: /criar ÷ sorteios (4,0 contra 3,5); «amigo secreto» no Google 3 impressões; pontuação de entrega do Brevo 89 → 84.
+
+### Alarmes
+
+- Nenhum grave. 1 queixa de spam na semana (vigiar). Modo 1 email longe (6 dez 126 contra 240).
+
