@@ -7,6 +7,8 @@
     var v = input ? input.value.replace(/\s+/g, ' ').trim().slice(0, 40) : '';
     var els = document.querySelectorAll('[data-para]');
     for (var i = 0; i < els.length; i++) els[i].textContent = v;
+    // nome comprido: no ecrã a letra encolhe para caber na pré-visualização (a impressão não muda)
+    document.body.classList.toggle('nome-longo', v.length > 6);
   }
   if (input) { input.addEventListener('input', fill); fill(); }
 

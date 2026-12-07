@@ -2271,8 +2271,8 @@ title="Etiquetas e cartões de amigo secreto para imprimir | Sapatinho",
 h1="Etiquetas e cartões de amigo secreto para imprimir",
 dek="Seis etiquetas para pôr na prenda e um cartão para dobrar ao meio. Escreves o nome de quem recebe, carregas em «Imprimir» e sai numa folha A4 normal. Grátis e sem registo.",
 description="Etiquetas e um cartão de amigo secreto para imprimir grátis: «Para: … De: o teu amigo secreto». Escreve o nome, imprime numa folha A4 e corta.",
-extra_head='<link rel="stylesheet" href="/imprimir.css?v=20261129a">\n',
-scripts='<script src="/imprimir.js?v=20261129a"></script>\n',
+extra_head='<link rel="stylesheet" href="/imprimir.css?v=20261207a">\n',
+scripts='<script src="/imprimir.js?v=20261207a"></script>\n',
 body="""
 <p class="lead-answer"><strong>Para imprimir etiquetas de amigo secreto</strong>, escreve em baixo o nome de quem recebe (ou deixa em branco para escreveres à mão), carrega em «Imprimir as etiquetas» e corta pela linha tracejada. Saem seis etiquetas numa folha A4, todas com «Para:» e um «De:» que não diz quem és. Mais abaixo há um cartão para dobrar ao meio, com o interior em branco para a tua mensagem.</p>
 
