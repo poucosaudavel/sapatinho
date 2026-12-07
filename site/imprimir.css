@@ -54,13 +54,15 @@
   .fold-small{font-size:.6rem}
 }
 
-/* nome comprido (classe posta pelo imprimir.js): só no ecrã, o nome passa para baixo de «Para:» e a letra
-   acompanha a largura da etiqueta, para não cortar na pré-visualização em telemóveis. A impressão não muda. */
-@media screen{
-  .nome-longo .tag,.nome-longo .fold-name{container-type:inline-size}
-  .nome-longo .tag-to{flex-wrap:wrap;row-gap:0;padding-right:0}
-  .nome-longo .tag-to .tag-name{flex-basis:100%;font-size:clamp(.5rem,7.5cqi,1.15rem);line-height:1.05}
-  .nome-longo .fold-name .tag-name{font-size:clamp(.55rem,11cqi,1.5rem);line-height:1.15}
+/* nomes médios e compridos (classes postas pelo imprimir.js): só no ecrã estreito, o nome passa para baixo de
+   «Para:» e a letra acompanha a largura da etiqueta, para não cortar na pré-visualização em telemóveis.
+   Médio (> 6 letras): letra um pouco menor. Comprido (> 16): letra pequena. A impressão não muda. */
+@media screen and (max-width:760px){
+  .nome-medio .tag,.nome-medio .fold-name{container-type:inline-size}
+  .nome-medio .tag-to{flex-wrap:wrap;row-gap:0;padding-right:0}
+  .nome-medio .tag-to .tag-name{flex-basis:100%;font-size:.75rem;font-size:clamp(.72rem,10cqi,.95rem);line-height:1.05}
+  .nome-longo .tag-to .tag-name{font-size:.55rem;font-size:clamp(.5rem,7.5cqi,.95rem)}
+  .nome-longo .fold-name .tag-name{font-size:.7rem;font-size:clamp(.55rem,11cqi,1.05rem);line-height:1.15}
 }
 
 @media print{
