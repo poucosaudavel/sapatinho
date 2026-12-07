@@ -4,8 +4,8 @@
       "estado": "trabalhar",
       "feitos": 3,
       "tarefa": "Fechar «Colar a lista» e publicar «Recebeste um convite?» a 8 dez",
-      "ultimo": "Semana com 119 sorteios (+34 %) e reparo das etiquetas publicado",
-      "atualizado": "2026-12-07T08:55:00+00:00"
+      "ultimo": "Turno do almoço: caixa, verificação do site e registo",
+      "atualizado": "2026-12-07T11:55:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -15,11 +15,11 @@
       "atualizado": "2026-12-07T08:55:00+00:00"
     },
     "outreach": {
-      "estado": "descanso",
+      "estado": "trabalhar",
       "feitos": 2,
-      "tarefa": "Lembretes de 9 e 10 dez",
+      "tarefa": "Procurar outro contacto do 24 Notícias e reenviar a sugestão (8 dez)",
       "ultimo": "2 contactos novos programados para 9:30",
-      "atualizado": "2026-12-07T08:55:00+00:00"
+      "atualizado": "2026-12-07T11:55:00+00:00"
     },
     "social-media": {
       "estado": "descanso",
@@ -79,10 +79,6 @@
     ],
     "preciso": "Brevo até 12 dez, mas sem pressa: ao ritmo atual o modo 1 email só liga ~21–23 dez (recomendo aceitá-lo no fim).",
     "diario": [
-      {
-        "quando": "2026-11-29T20:00:00+00:00",
-        "texto": "Noite: aviso do Cloudflare de 50 % do limite do KV; o Diogo passou para o plano pago. Nada por publicar."
-      },
       {
         "quando": "2026-11-30T08:20:00+00:00",
         "texto": "Manhã: 89 sorteios na semana (+230 %). Publicado o pacote do pico: prazo de encomenda e Amazon para todos os limites no /r, ajuda «não recebi», etiquetas e pistas, página solidária."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-07T08:55:00+00:00",
         "texto": "Manhã: semana fechou com 119 sorteios (+34 %); teste de entrega certo; reparo das etiquetas publicado; 2 contactos novos."
+      },
+      {
+        "quando": "2026-12-07T11:55:00+00:00",
+        "texto": "Almoço: os contactos das 9:30 saíram (1 devolvido, o outreach procura outro endereço amanhã); site e API certos."
       }
     ],
     "recados": [
@@ -246,6 +246,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 89
     },
-    "atualizado": "2026-12-07T08:55:00+00:00"
+    "atualizado": "2026-12-07T11:55:00+00:00"
   }
 }
