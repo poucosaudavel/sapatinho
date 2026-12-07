@@ -4,8 +4,8 @@
       "estado": "trabalhar",
       "feitos": 3,
       "tarefa": "Fechar «Colar a lista» e publicar «Recebeste um convite?» a 8 dez",
-      "ultimo": "Turno do almoço: caixa, verificação do site e registo",
-      "atualizado": "2026-12-07T11:55:00+00:00"
+      "ultimo": "Turno da noite: caixa, verificação do site e registo",
+      "atualizado": "2026-12-07T19:52:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Medir a «Procura na Amazon» no /r (7–9 dez)",
       "Fechar «Colar a lista» e publicar «Recebeste um convite?» (8 dez)",
-      "Vigiar queixas de spam e créditos do Brevo"
+      "Novo contacto do 24 Notícias (o email de hoje voltou para trás)",
+      "Medir a «Procura na Amazon» no /r (fecho 9 dez)"
     ],
     "preciso": "Brevo até 12 dez, mas sem pressa: ao ritmo atual o modo 1 email só liga ~21–23 dez (recomendo aceitá-lo no fim).",
     "diario": [
-      {
-        "quando": "2026-11-30T08:20:00+00:00",
-        "texto": "Manhã: 89 sorteios na semana (+230 %). Publicado o pacote do pico: prazo de encomenda e Amazon para todos os limites no /r, ajuda «não recebi», etiquetas e pistas, página solidária."
-      },
       {
         "quando": "2026-11-30T12:02:00+00:00",
         "texto": "Almoço: caixa e site sem novidades; indexação pedida para a página solidária e para as regras."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-07T11:55:00+00:00",
         "texto": "Almoço: os contactos das 9:30 saíram (1 devolvido, o outreach procura outro endereço amanhã); site e API certos."
+      },
+      {
+        "quando": "2026-12-07T19:52:00+00:00",
+        "texto": "Noite: caixa sem pedidos novos desde a tarde; site e API a funcionar; nada por publicar. Amanhã: fecho de «Colar a lista» e «Recebeste um convite?»."
       }
     ],
     "recados": [
@@ -246,6 +246,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 89
     },
-    "atualizado": "2026-12-07T11:55:00+00:00"
+    "atualizado": "2026-12-07T19:52:00+00:00"
   }
 }
