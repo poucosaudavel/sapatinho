@@ -522,6 +522,8 @@ IR = {
     # «Copiar lembrete para o grupo» na /org (2 dez): link igual para todos, sem nomes nem nada do link de organizador.
     "org-lembrete": ("/#entrar", "o teu convite"),
     "nao-recebi": ("/#nao-recebi", "a resposta nas perguntas frequentes"),
+    # «Recebeste um convite?» no topo do /criar (ideia do CIO aprovada a 7 dez): convidados que caem no /criar à procura do resultado.
+    "criar-convite": ("/#entrar", "o teu convite"),
     # «Perdeste o link de organizador?» na mesma linha (ideia do CIO de 2 dez): a resposta «Perdi o link de organizador. E agora?».
     # Passa por /ir/ (e não só pela âncora) porque a página inicial só abre a pergunta ao carregar.
     "org-perdido": ("/#perdi-link-organizador", "a resposta nas perguntas frequentes"),
