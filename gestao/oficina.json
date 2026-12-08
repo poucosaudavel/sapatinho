@@ -3,9 +3,9 @@
     "gestor": {
       "estado": "trabalhar",
       "feitos": 2,
-      "tarefa": "Vigiar o modo 1 email e os rejeitados no Brevo",
+      "tarefa": "Amanhã: modo 1 email, medir «Recebeste um convite?» e outreach",
       "ultimo": "Publicado «Recebeste um convite?» no /criar",
-      "atualizado": "2026-12-08T08:25:00+00:00"
+      "atualizado": "2026-12-08T19:55:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Vigiar o modo 1 email e os rejeitados no Brevo",
-      "Medir «Recebeste um convite?» e a «Procura na Amazon» (fecho 10 dez)",
-      "Outreach: lembretes e contactos novos (9 dez)"
+      "Suporte: modo 1 email e rejeitados no Brevo; resposta do Diogo aos 290",
+      "Medir «Recebeste um convite?» e fechar a «Procura na Amazon» (10 dez)",
+      "Outreach: lembretes e contactos novos; afiliados (quarta)"
     ],
     "preciso": "Decidir até 9 dez se o modo 1 email do dia passa de 240 para 290 segundos emails (mexe na API; recomendo sim). Ver porque a Amazon dá erro no Chrome.",
     "diario": [
-      {
-        "quando": "2026-11-30T15:55:00+00:00",
-        "texto": "Tarde: site e API a funcionar; Chrome por escolher (2 ligados), caixa e Meta ficam para depois."
-      },
       {
         "quando": "2026-11-30T20:00:00+00:00",
         "texto": "Noite: Chrome voltou; 1 pedido de ajuda respondido; site e API ok; Buy Me a Coffee ainda sem pagamentos."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-08T08:25:00+00:00",
         "texto": "Manhã: 7 dez foi o melhor dia (25 sorteios), mas 14 pessoas ficaram sem o 2.º email. Publicado «Recebeste um convite?» no /criar; «Colar a lista» não resultou e fica."
+      },
+      {
+        "quando": "2026-12-08T19:55:00+00:00",
+        "texto": "Noite: caixa e Meta sem novidades; site e API certos; nada por publicar."
       }
     ],
     "recados": [
@@ -246,6 +246,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 83
     },
-    "atualizado": "2026-12-08T08:25:00+00:00"
+    "atualizado": "2026-12-08T19:55:00+00:00"
   }
 }
