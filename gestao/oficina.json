@@ -2,87 +2,83 @@
   "agentes": {
     "gestor": {
       "estado": "trabalhar",
-      "feitos": 3,
-      "tarefa": "Fechar «Colar a lista» e publicar «Recebeste um convite?» a 8 dez",
-      "ultimo": "Turno da noite: caixa, verificação do site e registo",
-      "atualizado": "2026-12-07T19:52:00+00:00"
+      "feitos": 2,
+      "tarefa": "Vigiar o modo 1 email e os rejeitados no Brevo",
+      "ultimo": "Publicado «Recebeste um convite?» no /criar",
+      "atualizado": "2026-12-08T08:25:00+00:00"
     },
     "seo": {
       "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "Medir as páginas de prendas até 16 dez",
-      "ultimo": "Etiquetas: nomes compridos já não cortam no telemóvel",
-      "atualizado": "2026-12-07T08:55:00+00:00"
+      "feitos": 0,
+      "tarefa": "Até 10 dez só correções no /criar e /r",
+      "ultimo": "Etiquetas legíveis a 360 px",
+      "atualizado": "2026-12-08T08:25:00+00:00"
     },
     "outreach": {
       "estado": "trabalhar",
-      "feitos": 2,
-      "tarefa": "Procurar outro contacto do 24 Notícias e reenviar a sugestão (8 dez)",
-      "ultimo": "2 contactos novos programados para 9:30",
-      "atualizado": "2026-12-07T11:55:00+00:00"
+      "feitos": 1,
+      "tarefa": "Lembretes de 9 dez e 2–3 contactos novos",
+      "ultimo": "24 Notícias sem outro contacto: fechado",
+      "atualizado": "2026-12-08T08:25:00+00:00"
     },
     "social-media": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Ver erros das stories em cada turno",
-      "ultimo": "7–20 dez agendado, sem erros a 6 dez",
-      "atualizado": "2026-12-07T08:55:00+00:00"
+      "tarefa": "Ver erros das stories de hoje",
+      "ultimo": "8–20 dez todo agendado, sem erros",
+      "atualizado": "2026-12-08T08:25:00+00:00"
     },
     "analista": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Fecho de «Colar a lista» com 5–7 dez (8 dez)",
-      "ultimo": "KPIs de segunda: 119 sorteios, Google +59 %",
-      "atualizado": "2026-12-07T08:55:00+00:00"
+      "tarefa": "Leitura rápida de 9 dez",
+      "ultimo": "7 dez: 25 sorteios, o melhor dia de sempre",
+      "atualizado": "2026-12-08T08:25:00+00:00"
     },
     "afiliados": {
-      "estado": "descanso",
-      "feitos": 0,
-      "tarefa": "Quarta: links partidos e preços",
-      "ultimo": "«Procura na Amazon» permitida pelas regras",
-      "atualizado": "2026-12-07T08:55:00+00:00"
-    },
-    "produto": {
       "estado": "trabalhar",
       "feitos": 0,
-      "tarefa": "«Recebeste um convite?» no /criar a 8 dez",
-      "ultimo": "Número real «mais de 2 000» na inicial",
-      "atualizado": "2026-12-07T08:55:00+00:00"
+      "tarefa": "Quarta: links, preços e relatórios da Amazon",
+      "ultimo": "Procura na Amazon permitida (5 dez)",
+      "atualizado": "2026-12-08T08:25:00+00:00"
     },
-    "suporte": {
+    "produto": {
       "estado": "descanso",
       "feitos": 2,
-      "tarefa": "Créditos do Brevo e caixa em cada turno",
-      "ultimo": "Teste de entrega na caixa principal; restam 6 757 créditos",
-      "atualizado": "2026-12-07T08:55:00+00:00"
+      "tarefa": "Consoada na inicial (10 dez à noite)",
+      "ultimo": "«Recebeste um convite?» no /criar e teste no telemóvel sem problemas",
+      "atualizado": "2026-12-08T08:25:00+00:00"
+    },
+    "suporte": {
+      "estado": "trabalhar",
+      "feitos": 1,
+      "tarefa": "Ver o motivo dos 19 emails rejeitados a 7 dez",
+      "ultimo": "Site e API a funcionar; sem pedidos de ajuda",
+      "atualizado": "2026-12-08T08:25:00+00:00"
     },
     "inovacao": {
-      "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "Fecho oficial de «Colar a lista» a 8 dez",
-      "ultimo": "Ideia «Recebeste um convite?» aprovada",
-      "atualizado": "2026-12-07T08:55:00+00:00"
+      "estado": "espera",
+      "feitos": 2,
+      "tarefa": "Ideia dos 290 segundos emails à espera do Diogo",
+      "ultimo": "Fecho de «Colar a lista» (não resultou, fica)",
+      "atualizado": "2026-12-08T08:25:00+00:00"
     },
     "qa": {
       "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "Rever «Recebeste um convite?» a 8 dez",
-      "ultimo": "Aprovou o reparo das etiquetas à 2.ª volta",
-      "atualizado": "2026-12-07T08:55:00+00:00"
+      "feitos": 1,
+      "tarefa": "Rever a Consoada na inicial",
+      "ultimo": "Aprovou «Recebeste um convite?» sem reparos",
+      "atualizado": "2026-12-08T08:25:00+00:00"
     }
   },
   "estado": {
     "prioridades": [
-      "Fechar «Colar a lista» e publicar «Recebeste um convite?» (8 dez)",
-      "Novo contacto do 24 Notícias (o email de hoje voltou para trás)",
-      "Medir a «Procura na Amazon» no /r (fecho 9 dez)"
+      "Vigiar o modo 1 email e os rejeitados no Brevo",
+      "Medir «Recebeste um convite?» e a «Procura na Amazon» (fecho 10 dez)",
+      "Outreach: lembretes e contactos novos (9 dez)"
     ],
-    "preciso": "Brevo até 12 dez, mas sem pressa: ao ritmo atual o modo 1 email só liga ~21–23 dez (recomendo aceitá-lo no fim).",
+    "preciso": "Decidir até 9 dez se o modo 1 email do dia passa de 240 para 290 segundos emails (mexe na API; recomendo sim). Ver porque a Amazon dá erro no Chrome.",
     "diario": [
-      {
-        "quando": "2026-11-30T12:02:00+00:00",
-        "texto": "Almoço: caixa e site sem novidades; indexação pedida para a página solidária e para as regras."
-      },
       {
         "quando": "2026-11-30T15:55:00+00:00",
         "texto": "Tarde: site e API a funcionar; Chrome por escolher (2 ligados), caixa e Meta ficam para depois."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-07T19:52:00+00:00",
         "texto": "Noite: caixa sem pedidos novos desde a tarde; site e API a funcionar; nada por publicar. Amanhã: fecho de «Colar a lista» e «Recebeste um convite?»."
+      },
+      {
+        "quando": "2026-12-08T08:25:00+00:00",
+        "texto": "Manhã: 7 dez foi o melhor dia (25 sorteios), mas 14 pessoas ficaram sem o 2.º email. Publicado «Recebeste um convite?» no /criar; «Colar a lista» não resultou e fica."
       }
     ],
     "recados": [
@@ -240,12 +240,12 @@
       }
     ],
     "resultados": {
-      "sorteios_semana": 119,
-      "receita_semana": 0.74,
-      "cliques_google_semana": 27,
+      "sorteios_semana": 28,
+      "receita_semana": null,
+      "cliques_google_semana": 25,
       "backlinks_publicados": 1,
-      "taxa_sorteio": 89
+      "taxa_sorteio": 83
     },
-    "atualizado": "2026-12-07T19:52:00+00:00"
+    "atualizado": "2026-12-08T08:25:00+00:00"
   }
 }

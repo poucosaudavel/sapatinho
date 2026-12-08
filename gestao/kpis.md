@@ -444,3 +444,31 @@ Lido pelo `analista` (7:50–8:10) e pelo `suporte` (7:50–8:00). Search Consol
 
 - Nenhum grave. 1 queixa de spam na semana (vigiar). Modo 1 email longe (6 dez 126 contra 240).
 
+
+## 8 dez 2026 (terça, leitura rápida)
+
+Lido pelo `analista`, ~7:50–8:10 (Lisboa). Cloudflare Web Analytics (RUM, sem robôs, páginas vistas, dias UTC) via GraphQL da sessão do painel; a verificação pelos pedidos HTTP não correu neste turno. **No /painel descontar o teste de entrega de 7 dez: 1 sorteio, 3 convites, 1 segundo email.**
+
+| Indicador | Valor | Fonte e hora |
+| --- | --- | --- |
+| Painel 7 dez (segunda) | **26 sorteios / 264 convites / 254 sortearam / 14 «sem 2.º email»** → reais **25 / 261 / 253** | `/painel`, ~7:52 |
+| Painel 8 dez (até ~7:52) | 3 / 29 / 9 / 0 | `/painel` |
+| Semana 7–13 dez até agora | 29 no painel (**28 reais**) | `/painel` |
+| Totais | 285 sorteios / 2 575 convites / 2 149 sortearam (83 %), 9,0 pessoas por sorteio; exclusões em 84 de 285; até 10 € 87, sem limite 66; grupos 6–10 pessoas 127 | `/painel` |
+| Cloudflare 7 dez | **419 páginas vistas / 316 visitas** (máximo até agora; 3 dez 405 / 313); / 144, /criar 63, /org 30 | Cloudflare RUM |
+| /criar ÷ sorteios 7 dez | **2,5** (63 ÷ 25) | Cloudflare + `/painel` |
+| /ir/* 7 dez | grupo/ 15, prendas/ate-5/ 11, prendas/engracadas/ 10, **nao-recebi/ 9**, prendas/ideias/ 9, email-prendas/ate-5/ 5, prendas/ultima-hora/ 5, email-prendas/ideias/ 4, guia/ 4, **org-perdido/ 4**, email/ 3, email-prendas/ate-15/ 2, prendas/ate-10/ 2, prendas/ate-15/ 1, email-prendas/ate-10/ 1 | Cloudflare RUM |
+| /ir/amazon/* | **7 dez: 0** (nenhuma /ir/amazon/regresso-*); 6 dez 3 (livre/ate-15 2, ate-50/cafeteiras 1); 5 dez 2 | Cloudflare RUM |
+| Cloudflare 5 e 6 dez (confirmação) | 198 / 154 e 267 / 200; /criar 42 e 61 | Cloudflare RUM |
+| Google (Search Console, 30 nov–6 dez) | **25 cliques / 50 impressões / CTR 50 % / posição 8,6** (29 nov–5 dez: 27 / 56 / 48,2 % / 12,2); consultas visíveis: «prendas de natal até 5 €», «sorteio amigo secreto», «amigo secreto» (0 cliques / 1 impressão cada) | Search Console, ~8:05 |
+| Amazon Associados | **sem dados** (a página dos relatórios não carregou no Chrome: página de erro, como a 6 dez) | — |
+
+### Fecho de «Colar a lista»
+
+- /criar ÷ sorteios **5–7 dez: 166 ÷ 51 = 3,3** (42 + 61 + 63 páginas vistas do /criar; 10 + 16 + 25 sorteios reais). Sem descontar o teste: 166 ÷ 52 = 3,2.
+- Meta ≤ 3,0 → **não resultou** (melhor que a base de 1–3 dez, 3,5, mas acima da meta; 7 dez sozinho deu 2,5).
+
+### Alarmes
+
+- **Modo 1 email ligou a 7 dez:** 14 sorteados ficaram sem o 2.º email (254 sortearam, acima dos 240 segundos emails por dia). Volta sozinho hoje; é o primeiro dia acima do limite diário.
+- Amazon sem dados pelo 2.º turno em 3 (6 e 8 dez): o fecho da «Procura na Amazon» (7–9 dez) fica sem a fonte principal se continuar assim. No site, /ir/amazon/* teve 0 vistas a 7 dez.
