@@ -80,10 +80,6 @@
     "preciso": "Hoje é o prazo da ideia dos 290 segundos emails (API): sim ou não. Ainda por decidir até 12 dez: o plano para o fim dos créditos do Brevo.",
     "diario": [
       {
-        "quando": "2026-12-02T09:20:00Z",
-        "texto": "Manhã: publicado o site (número real na inicial, lembrete da /org, página da origem); 1.º pedido da Amazon; 3 contactos e 2 stories."
-      },
-      {
         "quando": "2026-12-02T12:15:00Z",
         "texto": "Almoço: indexação da página da origem pedida; story da origem agendada para sábado; caixa sem novidades."
       },
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-09T12:00:00+00:00",
         "texto": "Almoço: Chrome do PC sem ligação; caixa, Meta e site ficam para a tarde. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-09T15:55:00+00:00",
+        "texto": "Tarde: Chrome voltou; caixa e Meta sem novidades; site e API certos. Nada por publicar."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 85
     },
-    "atualizado": "2026-12-09T12:00:00+00:00"
+    "atualizado": "2026-12-09T15:55:00+00:00"
   }
 }
