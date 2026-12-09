@@ -472,3 +472,31 @@ Lido pelo `analista`, ~7:50–8:10 (Lisboa). Cloudflare Web Analytics (RUM, sem 
 
 - **Modo 1 email ligou a 7 dez:** 14 sorteados ficaram sem o 2.º email (254 sortearam, acima dos 240 segundos emails por dia). Volta sozinho hoje; é o primeiro dia acima do limite diário.
 - Amazon sem dados pelo 2.º turno em 3 (6 e 8 dez): o fecho da «Procura na Amazon» (7–9 dez) fica sem a fonte principal se continuar assim. No site, /ir/amazon/* teve 0 vistas a 7 dez.
+
+
+## 9 dez 2026 (quarta, leitura rápida)
+
+Lido pelo `analista`, ~10:25–10:45 (Lisboa). Cloudflare Web Analytics pelo painel (sem robôs, dias UTC = Lisboa no inverno); a consulta GraphQL foi recusada (403) e leu-se pelo ecrã com filtros. 8 dez foi feriado (Imaculada Conceição). Sem informação de teste de entrega a descontar em 8 dez.
+
+| Indicador | Valor | Fonte e hora |
+| --- | --- | --- |
+| Painel 8 dez (terça, feriado) | **12 sorteios / 101 convites / 91 sortearam / 0 «sem 2.º email»** (7 dez: 26 / 264 / 254 / 14) | `/painel`, ~10:25 |
+| Painel 9 dez (até ~10:25) | 3 / 40 / 55 / 0 | `/painel` |
+| Semana 7–13 dez até agora | 41 no painel (40 reais, descontado o teste de 7 dez) | `/painel` |
+| Totais | 297 sorteios / 2 687 convites / 2 286 sortearam (85 %), 9,0 pessoas por sorteio; exclusões em 91 de 297; até 10 € 89, sem limite 68; grupos 6–10 pessoas 135 | `/painel` |
+| Cloudflare 8 dez | **202 páginas vistas / 152 visitas** (7 dez 419 / 316); / 79, /criar 31, /org 18; ideias 16, até 10 € 11. Origens (visitas): direto 136, m.facebook 6, google 3, facebook 2, chatgpt 2 | Cloudflare RUM |
+| /criar ÷ sorteios 8 dez | **2,6** (31 ÷ 12) | Cloudflare + `/painel` |
+| /ir/* 8 dez | **21 no total**: email-prendas/ideias/ 3, prendas/ideias/ 3, **org-perdido/ 3**, prendas/engracadas/ 3, org-lembrete/ 2, email-prendas/ate-5/ 1, **amazon/livre/ate-15/ 1**, prendas/ate-5/ 1, email-prendas/ate-15/ 1, prendas/ate-10/ 1, email-prendas/ate-10/ 1, **prendas/ultima-hora/ 1**; **grupo/ 0, nao-recebi/ 0** | Cloudflare RUM |
+| /ir/criar-convite/ («Recebeste um convite?») | **0** a 8 dez e 0 nas últimas 24 h (até ~10:35 de 9 dez) | Cloudflare RUM |
+| /ir/amazon/* | 7 dez 0 · **8 dez 1** · 9 dez 0 até ~10:35 (nenhuma /ir/amazon/pesquisa/ nem /regresso-*) | Cloudflare RUM |
+| Amazon Associados (ID de seguimento: Todos) | **7 dez 6 cliques · 8 dez 5 cliques, 0 pedidos**; 6 dez 20. Últimos 30 dias (9 nov–8 dez): 152 cliques, 2 pedidos, 18,55 € em vendas, 0,74 € de ganhos. Atualizado 9 dez 02:37 CET. Divisão por tag não lida | Amazon, ~10:40 |
+| Google (Search Console, 1–7 dez) | **25 cliques / 47 impressões / CTR 53,2 % / posição 5,4** (30 nov–6 dez: 25 / 50 / 50 % / 8,6); consulta visível: «prendas de natal até 5 €» 0/1 | Search Console, ~10:42 |
+
+### «Procura na Amazon» (mede 7–9 dez; fecho amanhã)
+
+- /ir/amazon/* 7–9 dez até agora: **1 vista** (meta ≥ 10). Cliques Amazon 7–8 dez 11 (contra 33 em 5–6 dez, 23 em 2 dez) → até agora **não resultou** (falta o resto de 9 dez e a divisão por tag).
+
+### Alarmes
+
+- Nenhum grave. Brevo: 8 dez ~91 segundos emails (modo 1 email desligado). Google estável (25 contra 25).
+- «Recebeste um convite?»: 0 cliques em /ir/criar-convite/ — confirmar se a frase está mesmo publicada no /criar real (está em `site/criar.html` desde 8 dez 8:01).

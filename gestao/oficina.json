@@ -2,87 +2,83 @@
   "agentes": {
     "gestor": {
       "estado": "trabalhar",
-      "feitos": 2,
-      "tarefa": "Amanhã: modo 1 email, medir «Recebeste um convite?» e outreach",
-      "ultimo": "Publicado «Recebeste um convite?» no /criar",
-      "atualizado": "2026-12-08T19:55:00+00:00"
+      "feitos": 3,
+      "tarefa": "Ideia do aviso dos emails de empresa (12 dez); fecho da Amazon amanhã",
+      "ultimo": "Turno da manhã: 7 agentes, decisões e relatório",
+      "atualizado": "2026-12-09T11:00:00+00:00"
     },
     "seo": {
       "estado": "descanso",
       "feitos": 0,
       "tarefa": "Até 10 dez só correções no /criar e /r",
       "ultimo": "Etiquetas legíveis a 360 px",
-      "atualizado": "2026-12-08T08:25:00+00:00"
+      "atualizado": "2026-12-09T11:00:00+00:00"
     },
     "outreach": {
-      "estado": "trabalhar",
-      "feitos": 1,
-      "tarefa": "Lembretes de 9 dez e 2–3 contactos novos",
-      "ultimo": "24 Notícias sem outro contacto: fechado",
-      "atualizado": "2026-12-08T08:25:00+00:00"
+      "estado": "descanso",
+      "feitos": 5,
+      "tarefa": "Lembretes a Jornal Referência, À Moda do Flávio e Mensageiro de Bragança (10 dez)",
+      "ultimo": "3 lembretes e 2 contactos novos (Randstad, PhotoLand)",
+      "atualizado": "2026-12-09T11:00:00+00:00"
     },
     "social-media": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Ver erros das stories de hoje",
-      "ultimo": "8–20 dez todo agendado, sem erros",
-      "atualizado": "2026-12-08T08:25:00+00:00"
+      "tarefa": "Ver erros das stories de amanhã",
+      "ultimo": "9 dez sem erros; 10–20 dez todo agendado",
+      "atualizado": "2026-12-09T11:00:00+00:00"
     },
     "analista": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Leitura rápida de 9 dez",
-      "ultimo": "7 dez: 25 sorteios, o melhor dia de sempre",
-      "atualizado": "2026-12-08T08:25:00+00:00"
+      "tarefa": "Fecho da «Procura na Amazon» (10 dez)",
+      "ultimo": "8 dez: 12 sorteios; Amazon voltou a abrir",
+      "atualizado": "2026-12-09T11:00:00+00:00"
     },
     "afiliados": {
-      "estado": "trabalhar",
-      "feitos": 0,
-      "tarefa": "Quarta: links, preços e relatórios da Amazon",
-      "ultimo": "Procura na Amazon permitida (5 dez)",
-      "atualizado": "2026-12-08T08:25:00+00:00"
+      "estado": "descanso",
+      "feitos": 1,
+      "tarefa": "Sábado: amostra das pesquisas da Amazon",
+      "ultimo": "308 links da Amazon com a tag certa, nada partido",
+      "atualizado": "2026-12-09T11:00:00+00:00"
     },
     "produto": {
-      "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "Consoada na inicial (10 dez à noite)",
-      "ultimo": "«Recebeste um convite?» no /criar e teste no telemóvel sem problemas",
-      "atualizado": "2026-12-08T08:25:00+00:00"
+      "estado": "trabalhar",
+      "feitos": 0,
+      "tarefa": "Consoada na inicial (10 dez à noite); aviso dos emails de empresa (12 dez)",
+      "ultimo": "«Recebeste um convite?» no /criar",
+      "atualizado": "2026-12-09T11:00:00+00:00"
     },
     "suporte": {
-      "estado": "trabalhar",
+      "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Ver o motivo dos 19 emails rejeitados a 7 dez",
-      "ultimo": "Site e API a funcionar; sem pedidos de ajuda",
-      "atualizado": "2026-12-08T08:25:00+00:00"
+      "tarefa": "Ler o Brevo e a caixa",
+      "ultimo": "19 rejeitados de 7 dez explicados: 14 de um servidor de empresa",
+      "atualizado": "2026-12-09T11:00:00+00:00"
     },
     "inovacao": {
-      "estado": "espera",
+      "estado": "descanso",
       "feitos": 2,
-      "tarefa": "Ideia dos 290 segundos emails à espera do Diogo",
-      "ultimo": "Fecho de «Colar a lista» (não resultou, fica)",
-      "atualizado": "2026-12-08T08:25:00+00:00"
+      "tarefa": "Fecho da «Procura na Amazon» (10 dez)",
+      "ultimo": "Ideia nova: aviso dos emails de empresa no /criar",
+      "atualizado": "2026-12-09T11:00:00+00:00"
     },
     "qa": {
       "estado": "descanso",
-      "feitos": 1,
+      "feitos": 0,
       "tarefa": "Rever a Consoada na inicial",
       "ultimo": "Aprovou «Recebeste um convite?» sem reparos",
-      "atualizado": "2026-12-08T08:25:00+00:00"
+      "atualizado": "2026-12-09T11:00:00+00:00"
     }
   },
   "estado": {
     "prioridades": [
-      "Suporte: modo 1 email e rejeitados no Brevo; resposta do Diogo aos 290",
-      "Medir «Recebeste um convite?» e fechar a «Procura na Amazon» (10 dez)",
-      "Outreach: lembretes e contactos novos; afiliados (quarta)"
+      "Fecho da «Procura na Amazon» e da «última hora» (10 dez)",
+      "Consoada na inicial (10 dez à noite), revista pelo qa",
+      "Outreach: lembretes de 10 dez; medir «Recebeste um convite?»"
     ],
-    "preciso": "Decidir até 9 dez se o modo 1 email do dia passa de 240 para 290 segundos emails (mexe na API; recomendo sim). Ver porque a Amazon dá erro no Chrome.",
+    "preciso": "Hoje é o prazo da ideia dos 290 segundos emails (API): sim ou não. Ainda por decidir até 12 dez: o plano para o fim dos créditos do Brevo.",
     "diario": [
-      {
-        "quando": "2026-11-30T20:00:00+00:00",
-        "texto": "Noite: Chrome voltou; 1 pedido de ajuda respondido; site e API ok; Buy Me a Coffee ainda sem pagamentos."
-      },
       {
         "quando": "2026-12-01T23:12:00Z",
         "texto": "Noite de 1 dez (tardia): 10 sorteios hoje, 24 na semana; pedido de ajuda do Marco respondido. Os turnos da manhã à tarde não correram."
@@ -158,9 +154,20 @@
       {
         "quando": "2026-12-08T19:55:00+00:00",
         "texto": "Noite: caixa e Meta sem novidades; site e API certos; nada por publicar."
+      },
+      {
+        "quando": "2026-12-09T11:00:00+00:00",
+        "texto": "Manhã (às 10:15): 8 dez com 12 sorteios (feriado); rejeitados de 7 dez explicados (servidor de uma empresa); 5 emails de outreach; nada por publicar."
       }
     ],
     "recados": [
+      {
+        "quando": "2026-12-09",
+        "de": "analista",
+        "para": "produto",
+        "texto": "/ir/criar-convite/ a 0; confirmar a frase no /criar publicado.",
+        "estado": "entregue"
+      },
       {
         "quando": "2026-12-03",
         "de": "analista",
@@ -240,12 +247,12 @@
       }
     ],
     "resultados": {
-      "sorteios_semana": 28,
+      "sorteios_semana": 41,
       "receita_semana": null,
       "cliques_google_semana": 25,
       "backlinks_publicados": 1,
-      "taxa_sorteio": 83
+      "taxa_sorteio": 85
     },
-    "atualizado": "2026-12-08T19:55:00+00:00"
+    "atualizado": "2026-12-09T11:00:00+00:00"
   }
 }

@@ -86,3 +86,13 @@ Feito a partir do shell do PC, sem Chrome (ocupado pelo gestor) e sem git. A Awi
 **Preços** (14 ideias das «Escolhas rápidas» dos guias de 5, 10 e 15 €, com o filtro da página): todas cabem. Mais justa: «mapa mundi rascar» (29 resultados, mediana 14,13 €). Nada a corrigir.
 
 **Awin** (Gmail do sapatinhonatal): nenhum email novo desde a recusa da Sephora (27 nov). Pendentes: Colvin, PcComponentes, Startselect, Wanapix, Decathlon, Druni. Decisão de 22 nov mantém-se: só Amazon até ao Natal.
+
+## Rotina de 9 dez 2026 (quarta, afiliados)
+
+**Links** (`site/` atual, último commit 0e92284 de 8 dez; e o site real no Chrome): 308 links da Amazon no `site/`, 0 sem a tag certa ou sem `rel` com `sponsored nofollow`. Site real (7 páginas pedidas): até 5/10/15/20 € com 11/20/27/25 links, ideias 25, engraçadas 22, última hora 9; todas 200, nenhum link errado. /r igual a /sorteio, só liga a /ir/amazon/*; as 29 páginas /ir/amazon/* têm `sapatinhores-21` e `p_36` igual ao escalão (bf e prazo/livre sem filtro, como previsto). Nenhum link de outras redes.
+
+**Amazon a responder:** não verificado hoje. O Chrome recusa amazon.es («site not allowed due to safety restrictions») e o WebFetch ficou sem autorização; o PC e o contentor não têm rede para a Amazon. Prazos de entrega antes do Natal por ver.
+
+**Amazon Associados** (relatório funcionou, últimos 30 dias 9 nov–8 dez, atualizado a 9 dez 02:37): 152 cliques, 2 produtos pedidos (30 nov 6,99 €; 3 dez 11,56 €), 2 enviados, 0 devolvidos, receitas 18,55 €, **ganhos 0,74 €**. Dezembro (1–8): 82 cliques, 1 pedido, 0,74 € em envios (0,28 € + 0,46 €). Picos de cliques: 25 nov (27), 2 dez (23), 6 dez (20).
+
+**Awin:** painel pede login (não feito). Gmail do sapatinhonatal: nenhum email novo desde a recusa da Sephora (27 nov). Pendentes: Colvin, PcComponentes, Startselect, Wanapix, Decathlon, Druni. Decisão de 22 nov mantém-se: só Amazon até ao Natal.
