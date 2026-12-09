@@ -1,11 +1,11 @@
 {
   "agentes": {
     "gestor": {
-      "estado": "trabalhar",
-      "feitos": 3,
-      "tarefa": "Ideia do aviso dos emails de empresa (12 dez); fecho da Amazon amanhã",
-      "ultimo": "Turno da manhã: 7 agentes, decisões e relatório",
-      "atualizado": "2026-12-09T12:00:00+00:00"
+      "estado": "descanso",
+      "feitos": 4,
+      "tarefa": "Turno da manhã de 10 dez: fechos da Amazon e da última hora",
+      "ultimo": "Turno da noite: pedido de ajuda no spam tratado; site certo",
+      "atualizado": "2026-12-09T20:00:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -51,10 +51,10 @@
     },
     "suporte": {
       "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "Ler o Brevo e a caixa",
-      "ultimo": "19 rejeitados de 7 dez explicados: 14 de um servidor de empresa",
-      "atualizado": "2026-12-09T11:00:00+00:00"
+      "feitos": 2,
+      "tarefa": "Teste de entrega e Brevo (quinta)",
+      "ultimo": "Respondeu a uma organizadora que precisava de reenviar um link",
+      "atualizado": "2026-12-09T20:00:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Fecho da «Procura na Amazon» e da «última hora» (10 dez)",
-      "Consoada na inicial (10 dez à noite), revista pelo qa",
+      "Fechos da «Procura na Amazon» e da «última hora» (10 dez)",
+      "KPIs de quinta e teste de entrega do Brevo",
       "Outreach: lembretes de 10 dez; medir «Recebeste um convite?»"
     ],
     "preciso": "Hoje é o prazo da ideia dos 290 segundos emails (API): sim ou não. Ainda por decidir até 12 dez: o plano para o fim dos créditos do Brevo.",
     "diario": [
-      {
-        "quando": "2026-12-02T12:15:00Z",
-        "texto": "Almoço: indexação da página da origem pedida; story da origem agendada para sábado; caixa sem novidades."
-      },
       {
         "quando": "2026-12-02T15:55:00Z",
         "texto": "Tarde: caixa sem novidades; site e API certos; nada para publicar (o trabalho de hoje saiu de manhã)."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-09T15:55:00+00:00",
         "texto": "Tarde: Chrome voltou; caixa e Meta sem novidades; site e API certos. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-09T20:00:00+00:00",
+        "texto": "Noite: 1 pedido de ajuda (estava no spam) respondido; site e API certos. Nada por publicar."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 85
     },
-    "atualizado": "2026-12-09T15:55:00+00:00"
+    "atualizado": "2026-12-09T20:00:00+00:00"
   }
 }
