@@ -5,7 +5,7 @@
       "feitos": 3,
       "tarefa": "Ideia do aviso dos emails de empresa (12 dez); fecho da Amazon amanhã",
       "ultimo": "Turno da manhã: 7 agentes, decisões e relatório",
-      "atualizado": "2026-12-09T11:00:00+00:00"
+      "atualizado": "2026-12-09T12:00:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -79,10 +79,6 @@
     ],
     "preciso": "Hoje é o prazo da ideia dos 290 segundos emails (API): sim ou não. Ainda por decidir até 12 dez: o plano para o fim dos créditos do Brevo.",
     "diario": [
-      {
-        "quando": "2026-12-01T23:12:00Z",
-        "texto": "Noite de 1 dez (tardia): 10 sorteios hoje, 24 na semana; pedido de ajuda do Marco respondido. Os turnos da manhã à tarde não correram."
-      },
       {
         "quando": "2026-12-02T09:20:00Z",
         "texto": "Manhã: publicado o site (número real na inicial, lembrete da /org, página da origem); 1.º pedido da Amazon; 3 contactos e 2 stories."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-09T11:00:00+00:00",
         "texto": "Manhã (às 10:15): 8 dez com 12 sorteios (feriado); rejeitados de 7 dez explicados (servidor de uma empresa); 5 emails de outreach; nada por publicar."
+      },
+      {
+        "quando": "2026-12-09T12:00:00+00:00",
+        "texto": "Almoço: Chrome do PC sem ligação; caixa, Meta e site ficam para a tarde. Nada por publicar."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 85
     },
-    "atualizado": "2026-12-09T11:00:00+00:00"
+    "atualizado": "2026-12-09T12:00:00+00:00"
   }
 }
