@@ -1,11 +1,11 @@
 {
   "agentes": {
     "gestor": {
-      "estado": "descanso",
-      "feitos": 4,
-      "tarefa": "Turno da manhã de 10 dez: fechos da Amazon e da última hora",
-      "ultimo": "Turno da noite: pedido de ajuda no spam tratado; site certo",
-      "atualizado": "2026-12-09T20:00:00+00:00"
+      "estado": "trabalhar",
+      "feitos": 3,
+      "tarefa": "Vigiar o Brevo e repetir o teste quando voltar",
+      "ultimo": "Publicada a Consoada e a caixa de falha de envio (deploy 03a5bba0)",
+      "atualizado": "2026-12-10T08:20:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -16,24 +16,24 @@
     },
     "outreach": {
       "estado": "descanso",
-      "feitos": 5,
-      "tarefa": "Lembretes a Jornal Referência, À Moda do Flávio e Mensageiro de Bragança (10 dez)",
-      "ultimo": "3 lembretes e 2 contactos novos (Randstad, PhotoLand)",
-      "atualizado": "2026-12-09T11:00:00+00:00"
+      "feitos": 6,
+      "tarefa": "Lembretes a 14, 16 e 17 dez",
+      "ultimo": "3 lembretes e 3 contactos novos",
+      "atualizado": "2026-12-10T08:20:00+00:00"
     },
     "social-media": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Ver erros das stories de amanhã",
-      "ultimo": "9 dez sem erros; 10–20 dez todo agendado",
-      "atualizado": "2026-12-09T11:00:00+00:00"
+      "tarefa": "Ver stories de hoje com erro nos próximos turnos",
+      "ultimo": "9 dez saiu tudo; 10–20 dez agendado",
+      "atualizado": "2026-12-10T08:20:00+00:00"
     },
     "analista": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Fecho da «Procura na Amazon» (10 dez)",
-      "ultimo": "8 dez: 12 sorteios; Amazon voltou a abrir",
-      "atualizado": "2026-12-09T11:00:00+00:00"
+      "tarefa": "Amanhã: tráfego estranho de 9 dez e fecho da «última hora»",
+      "ultimo": "KPIs de quinta: 9 dez com 11 sorteios; semana +4 %",
+      "atualizado": "2026-12-10T08:20:00+00:00"
     },
     "afiliados": {
       "estado": "descanso",
@@ -43,46 +43,42 @@
       "atualizado": "2026-12-09T11:00:00+00:00"
     },
     "produto": {
-      "estado": "trabalhar",
-      "feitos": 0,
-      "tarefa": "Consoada na inicial (10 dez à noite); aviso dos emails de empresa (12 dez)",
-      "ultimo": "«Recebeste um convite?» no /criar",
-      "atualizado": "2026-12-09T11:00:00+00:00"
-    },
-    "suporte": {
       "estado": "descanso",
       "feitos": 2,
-      "tarefa": "Teste de entrega e Brevo (quinta)",
-      "ultimo": "Respondeu a uma organizadora que precisava de reenviar um link",
-      "atualizado": "2026-12-09T20:00:00+00:00"
+      "tarefa": "12 dez: aviso dos emails de empresa no /criar",
+      "ultimo": "Consoada na inicial e caixa «O envio dos emails falhou»",
+      "atualizado": "2026-12-10T08:20:00+00:00"
+    },
+    "suporte": {
+      "estado": "trabalhar",
+      "feitos": 2,
+      "tarefa": "Repetir o teste de entrega quando o Brevo voltar",
+      "ultimo": "Detetou a falha do Brevo; respondeu a um pedido de ajuda",
+      "atualizado": "2026-12-10T08:20:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "Fecho da «Procura na Amazon» (10 dez)",
-      "ultimo": "Ideia nova: aviso dos emails de empresa no /criar",
-      "atualizado": "2026-12-09T11:00:00+00:00"
+      "feitos": 3,
+      "tarefa": "Fecho da «última hora» a 11 dez",
+      "ultimo": "Fecho da Amazon e 2 ideias para falhas de envio",
+      "atualizado": "2026-12-10T08:20:00+00:00"
     },
     "qa": {
       "estado": "descanso",
-      "feitos": 0,
-      "tarefa": "Rever a Consoada na inicial",
-      "ultimo": "Aprovou «Recebeste um convite?» sem reparos",
-      "atualizado": "2026-12-09T11:00:00+00:00"
+      "feitos": 2,
+      "tarefa": "Rever o PR de 12 dez",
+      "ultimo": "Aprovou a Consoada e a caixa de falha de envio",
+      "atualizado": "2026-12-10T08:20:00+00:00"
     }
   },
   "estado": {
     "prioridades": [
-      "Fechos da «Procura na Amazon» e da «última hora» (10 dez)",
-      "KPIs de quinta e teste de entrega do Brevo",
-      "Outreach: lembretes de 10 dez; medir «Recebeste um convite?»"
+      "Brevo: vigiar e repetir o teste de entrega quando voltar",
+      "Resposta do Diogo: 290 + devolver a quota (uma publicação da API)",
+      "Fecho da «última hora» e tráfego estranho de 9 dez (analista)"
     ],
-    "preciso": "Hoje é o prazo da ideia dos 290 segundos emails (API): sim ou não. Ainda por decidir até 12 dez: o plano para o fim dos créditos do Brevo.",
+    "preciso": "Um «sim» ou «não» a uma publicação da API com 2 mudanças: modo 1 email aos 290 e devolver a quota quando o envio falha. Até 12 dez: plano para o fim dos créditos do Brevo.",
     "diario": [
-      {
-        "quando": "2026-12-02T15:55:00Z",
-        "texto": "Tarde: caixa sem novidades; site e API certos; nada para publicar (o trabalho de hoje saiu de manhã)."
-      },
       {
         "quando": "2026-12-02T20:05:00Z",
         "texto": "Noite: 2 dez com 19 sorteios e 227 convites (melhor dia em convites); caixa sem pedidos novos; site e API certos; nada por publicar."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-09T20:00:00+00:00",
         "texto": "Noite: 1 pedido de ajuda (estava no spam) respondido; site e API certos. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-10T08:20:00+00:00",
+        "texto": "Manhã: Brevo em baixo desde ~7:36 (sorteios falham); publicadas a Consoada (de 11 a 24 dez) e a caixa de falha de envio no /criar."
       }
     ],
     "recados": [
@@ -247,12 +247,12 @@
       }
     ],
     "resultados": {
-      "sorteios_semana": 41,
-      "receita_semana": null,
+      "sorteios_semana": 48,
+      "receita_semana": 0,
       "cliques_google_semana": 25,
       "backlinks_publicados": 1,
       "taxa_sorteio": 85
     },
-    "atualizado": "2026-12-09T20:00:00+00:00"
+    "atualizado": "2026-12-10T08:20:00+00:00"
   }
 }

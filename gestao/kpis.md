@@ -500,3 +500,48 @@ Lido pelo `analista`, ~10:25–10:45 (Lisboa). Cloudflare Web Analytics pelo pai
 
 - Nenhum grave. Brevo: 8 dez ~91 segundos emails (modo 1 email desligado). Google estável (25 contra 25).
 - «Recebeste um convite?»: 0 cliques em /ir/criar-convite/ — confirmar se a frase está mesmo publicada no /criar real (está em `site/criar.html` desde 8 dez 8:01).
+
+
+## 10 dez 2026 (quinta, KPIs completos)
+
+Lido pelo `analista`, ~7:50–8:20 (Lisboa = UTC). `/painel` às ~7:55. Cloudflare Web Analytics pelo painel (sem robôs, dias UTC, lista de caminhos alargada a 15 itens). Amazon atualizado a 10 dez 02:37 CET. Search Console ainda só tem dados até 7 dez (igual à leitura de ontem). Awin: sem dados (pede login). Sem teste de entrega a descontar em 8–10 dez; na semana desconta-se só o teste de 7 dez (1 sorteio, 3 convites, 1 segundo email).
+
+### Os 5 números do gestor (semana a semana)
+
+| Número | Esta semana | Semana anterior | Variação | Fonte e hora |
+| --- | --- | --- | --- | --- |
+| Sorteios por semana | **7–13 dez até agora: 49 no painel (48 reais)** (26 · 12 · 11 · 0) | 30 nov–6 dez: 119; mesmos dias (seg–qua 30 nov–2 dez): 46 | seg–qua **+4 %** (48 contra 46) | `/painel`, ~7:55 |
+| Receita de afiliados por semana | 7–9 dez: **0,00 €** (21 cliques, 0 pedidos) | 30 nov–6 dez: 0,74 € (74 cliques) | ritmo de cliques −15 % (7/dia contra 10,6/dia) | Amazon (10 dez 02:37); Awin sem dados |
+| Cliques do Google por semana | 1–7 dez: **25 / 47 impressões / CTR 53,2 % / posição 5,4** | 24–30 nov: 23 / 53 / 43,4 % / 28,7 | **+9 %** | Search Console, ~8:15 (sem dados novos depois de 7 dez) |
+| Backlinks publicados | 1 (TechBit; nenhum novo registado) | 1 | igual | `gestao/kpis.md` (último registo) |
+| Sortearam ÷ convites | semana 7–9 dez **97 %** (488 de 503; inclui convites de dias anteriores); total **85 %** (2 375 de 2 785) | 30 nov–6 dez: 89 % | +8 pontos | `/painel` |
+
+### Leituras
+
+| Indicador | Valor | Fonte e hora |
+| --- | --- | --- |
+| Painel 9 dez (quarta, fechado) | **11 sorteios / 138 convites / 143 sortearam / 0 «sem 2.º email»** | `/painel`, ~7:55 |
+| Painel 10 dez (até ~7:55) | 0 / 0 / 1 / 0 | `/painel` |
+| Totais | 305 sorteios / 2 785 convites / 2 375 sortearam (85 %), 9,1 pessoas por sorteio; exclusões em 93 de 305; até 10 € 90, sem limite 73; grupos 6–10 pessoas 137 | `/painel` |
+| Cloudflare 9 dez | **309 páginas vistas / 244 visitas** (8 dez 202 / 152); / 125, /criar 63, /org 12; engraçadas 18, até 10 € 11. Origens (páginas vistas): direto 222, próprio site 65, m.facebook 8, bing 6, chatgpt 3. Países: Portugal 187, Irlanda 66, Países Baixos 44, EUA 10 (pico de ~56 vistas perto das 16:00; Irlanda/Países Baixos podem ser robôs não filtrados) | Cloudflare RUM |
+| /criar ÷ sorteios 9 dez | **5,7** (63 ÷ 11); 7–9 dez 3,3 (157 ÷ 48 reais) | Cloudflare + `/painel` |
+| /ir/* 9 dez | **41 no total**: prendas/engracadas/ 10, prendas/ate-5/ 7, email/ 5, prendas/ideias/ 4, org-lembrete/ 3, email-prendas/ideias/ 2, grupo/ 2, email-prendas/ate-15/ 2, email-prendas/ate-5/ 1, guia/ 1, **amazon/livre/ate-50/ 1**, prendas/ate-10/ 1, email-prendas/ate-10/ 1, **prendas/ultima-hora/ 1**; org-perdido/ 0, nao-recebi/ 0 | Cloudflare RUM (lista completa: soma 41) |
+| /ir/* 10 dez (0:00–7:45) | 0 | Cloudflare RUM |
+| /ir/criar-convite/ («Recebeste um convite?») | **0 em 8, 9 e 10 dez (até 7:45)** | Cloudflare RUM |
+| /ir/amazon/* | 7 dez 0 · 8 dez 1 · **9 dez 1** = **2 em 7–9 dez**; 0 /pesquisa/ e 0 /regresso-* | Cloudflare RUM |
+| Amazon Associados (Todos) | **9 dez 10 cliques, 0 pedidos** (8 dez 5, 7 dez 6, 6 dez 20, 5 dez 3, 4 dez 10, 3 dez 13). Últimos 7 dias (3–9 dez): 67 cliques, 1 pedido (3 dez, 11,56 €), 0,46 € de ganhos (4 dez). Últimos 30 dias (10 nov–9 dez): **158 cliques, 2 pedidos, 18,55 € em vendas, 0,74 € de ganhos**, conversão 1,27 % | Amazon, ~8:10 |
+| Amazon por ID de seguimento (30 dias) | sapatinhonata-21 **86 cliques**; sapatinhores-21 (/r e /sorteio) **14 cliques**; sapatinhoredes-21 **0**. Pedidos e dias por tag ocultos («volumes baixos»). Os 3 somam 100 de 158: 58 cliques sem tag atribuída no relatório (não se sabe a origem) | Amazon, ~8:12 |
+| Search Console | dados só até 7 dez (sem novidade desde ontem); consulta visível: «prendas de natal até 5 €» 0/1; «amigo secreto» 0 (antes 12 impressões) | Search Console, ~8:15 |
+| Awin | sem dados: pede login | — |
+
+### Fechos de hoje
+
+- **«Procura na Amazon» + «Ainda não tens a prenda?»** (medem 7–9 dez; meta ≥ 10 vistas em /ir/amazon/*): **2 vistas** (8 dez /ir/amazon/livre/ate-15/, 9 dez /ir/amazon/livre/ate-50/, ambas da caixa da 1.ª visita) e **0 em /ir/amazon/pesquisa/ e 0 em /ir/amazon/regresso-*** → **não resultou** (abaixo de 3 = regra de saída). Amazon (todas as tags) 7–9 dez 21 cliques, 0 pedidos (contra 46 em 2–4 dez e 33 em 5–6 dez); sapatinhores-21 só 14 cliques em 30 dias.
+- **«Última hora» no /r** (mede 8–10 dez; meta ≥ 3 vistas de /ir/prendas/ultima-hora/ por 100 que sortearam; base 1,8): 8 dez 1 ÷ 91 = 1,1; **9 dez 1 ÷ 143 = 0,7**; 10 dez 0 até 7:45 → 8–9 dez **2 ÷ 234 = 0,9 por 100** → a caminho de **não resultou** (fecho oficial 11 dez com 10 dez inteiro). Cliques da Amazon não caíram para 0 (9 dez 10), por isso a linha não tem de sair por essa regra.
+- «Recebeste um convite?» (/ir/criar-convite/): 0 em 3 dias.
+
+### Alarmes
+
+- Nenhum grave. Modo 1 email desligado (9 dez 143 segundos emails, abaixo de 240). Google sem queda (+9 %).
+- **/criar ÷ sorteios 9 dez 5,7** (máximo recente; 7 dez 2,5, 8 dez 2,6): muita gente abre o /criar e não sorteia. Pode ser em parte tráfego estranho (Irlanda 66 e Países Baixos 44 vistas, pico às ~16:00); confirmar amanhã.
+- Amazon: 58 dos 158 cliques de 30 dias não aparecem em nenhuma das 3 tags do relatório; o `afiliados` deve ver se há links sem tag ou com tag antiga.
