@@ -3,9 +3,9 @@
     "gestor": {
       "estado": "descanso",
       "feitos": 3,
-      "tarefa": "Turno da noite às 19:44",
-      "ultimo": "Tarde: sem novidades (caixa calma, sem deploy)",
-      "atualizado": "2026-12-10T15:50:00+00:00"
+      "tarefa": "Turno da manhã às 7:44 (relatório)",
+      "ultimo": "Noite: site e API certos; Chrome desligado",
+      "atualizado": "2026-12-10T19:55:00+00:00"
     },
     "seo": {
       "estado": "descanso",
