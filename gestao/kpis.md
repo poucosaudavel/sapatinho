@@ -545,3 +545,5 @@ Lido pelo `analista`, ~7:50–8:20 (Lisboa = UTC). `/painel` às ~7:55. Cloudfla
 - Nenhum grave. Modo 1 email desligado (9 dez 143 segundos emails, abaixo de 240). Google sem queda (+9 %).
 - **/criar ÷ sorteios 9 dez 5,7** (máximo recente; 7 dez 2,5, 8 dez 2,6): muita gente abre o /criar e não sorteia. Pode ser em parte tráfego estranho (Irlanda 66 e Países Baixos 44 vistas, pico às ~16:00); confirmar amanhã.
 - Amazon: 58 dos 158 cliques de 30 dias não aparecem em nenhuma das 3 tags do relatório; o `afiliados` deve ver se há links sem tag ou com tag antiga.
+
+- 10 dez, almoço (11:50): Brevo restam 5 741 créditos (gastos 4 259 no ciclo); faltam 3 421 para o modo 1 email do ciclo (7 680) e 3 341 para o teto (9 600). 9 dez: 0 devoluções definitivas, 0 spam, 1 bloqueado. Caixa sem novidades desde o teste das 9:16.

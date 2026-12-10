@@ -1,11 +1,11 @@
 {
   "agentes": {
     "gestor": {
-      "estado": "trabalhar",
+      "estado": "descanso",
       "feitos": 3,
-      "tarefa": "Vigiar o Brevo e repetir o teste quando voltar",
-      "ultimo": "Publicada a Consoada e a caixa de falha de envio (deploy 03a5bba0)",
-      "atualizado": "2026-12-10T08:20:00+00:00"
+      "tarefa": "Turno da tarde às 15:44",
+      "ultimo": "Almoço: Brevo de volta, 5 741 créditos, caixa sem novidades",
+      "atualizado": "2026-12-10T11:52:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -53,8 +53,8 @@
       "estado": "trabalhar",
       "feitos": 2,
       "tarefa": "Repetir o teste de entrega quando o Brevo voltar",
-      "ultimo": "Detetou a falha do Brevo; respondeu a um pedido de ajuda",
-      "atualizado": "2026-12-10T08:20:00+00:00"
+      "ultimo": "9 dez: 0 devoluções, 0 spam, 1 bloqueado",
+      "atualizado": "2026-12-10T11:52:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
