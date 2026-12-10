@@ -507,7 +507,7 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
     var h = document.createElement("b"); h.textContent = "O envio dos emails falhou";
     var p1 = document.createElement("p"); p1.textContent = "O serviço que envia os emails do Sapatinho está com problemas e os convites não foram todos enviados.";
     var p2 = document.createElement("p"); p2.textContent = "Não feches esta página: o que escreveste continua cá. Tenta outra vez daqui a uns 30 minutos, com o botão «Fazer o sorteio e enviar convites».";
-    var p3 = document.createElement("p"); p3.textContent = "Se alguém do grupo já recebeu um convite desta tentativa, avisa que, quando repetires o sorteio, só conta o email mais recente.";
+    var p3 = document.createElement("p"); p3.textContent = "Se alguém do grupo já recebeu um convite desta tentativa, avisa que, quando repetires o sorteio, só conta o convite mais recente.";
     var p4 = document.createElement("p"); p4.textContent = "Cada tentativa conta para o limite diário de sorteios, por isso evita carregar muitas vezes seguidas.";
     var box = document.createElement("div"); box.className = "fix";
     box.appendChild(copyListButton());
