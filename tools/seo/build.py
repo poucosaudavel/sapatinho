@@ -398,6 +398,12 @@ def build_hub():
     os.makedirs(f"{SITE}/guias", exist_ok=True)
     open(f"{SITE}/guias/index.html", "w").write(page_shell(h, main))
 
+CONSOADA_TEXT = "Ainda vais a tempo da Consoada: o sorteio faz-se agora e os convites saem logo por email"
+# Datas pela hora local do aparelho: de 11 dez 2026 00:00 a 24 dez 2026 23:59 (meses do JavaScript começam em 0).
+CONSOADA_JS = ('<script>/*consoada*/(function(){try{var n=new Date(),a=new Date(2026,11,11),b=new Date(2026,11,25);'
+               'if(n>=a&&n<b){document.getElementById("eyebrow").textContent="' + CONSOADA_TEXT + '";}}catch(e){}})();</script>')
+
+
 def patch_home():
     f = f"{SITE}/index.html"
     h = open(f).read()
@@ -418,9 +424,15 @@ def patch_home():
     h = re.sub(r'<header class="top">.*?</header>', HEADER, h, count=1, flags=re.S)
     h = re.sub(r'<footer class="foot.*?</footer>', FOOTER, h, count=1, flags=re.S)
     # hero: H1 with the main search («amigo secreto online»); honest privacy line (CLAUDE.md rule 3)
-    h = re.sub(r'<div class="eyebrow">[^<]*</div>\n(\s*)<h1>.*?</h1>',
-               lambda m: '<div class="eyebrow">O amigo secreto da família, sem papelinhos</div>\n' + m.group(1) + '<h1>Amigo secreto online, <em>grátis e por email.</em></h1>',
+    # «Ainda vais a tempo da Consoada» (ideia do CIO de 6 dez, aprovada): de 11 a 24 dez 2026, pela data do aparelho,
+    # a linha pequena por cima do título muda de texto; fora dessas datas fica a de sempre (sem JavaScript também).
+    h = re.sub(r'<div class="eyebrow"[^>]*>[^<]*</div>\n(\s*)(?:<script>/\*consoada\*/.*?</script>\n\s*)?<h1>.*?</h1>',
+               lambda m: '<div class="eyebrow" id="eyebrow">O amigo secreto da família, sem papelinhos</div>\n'
+                         + m.group(1) + CONSOADA_JS + '\n'
+                         + m.group(1) + '<h1>Amigo secreto online, <em>grátis e por email.</em></h1>',
                h, count=1, flags=re.S)
+    if CONSOADA_JS not in h:
+        raise SystemExit("index.html: não encontrei a linha pequena por cima do título para a frase da Consoada")
     h = re.sub(r'<p class="sub">.*?</p>',
                '<p class="sub">Faz o sorteio do amigo secreto online. Cada pessoa recebe por email o seu link pessoal e descobre quem lhe saiu. A página de quem organiza não mostra quem tirou quem.</p>',
                h, count=1, flags=re.S)
