@@ -2,17 +2,17 @@
   "agentes": {
     "gestor": {
       "estado": "trabalhar",
-      "feitos": 2,
-      "tarefa": "Tarde: seo afina os guias de 15 € e última hora",
-      "ultimo": "Publicado o deploy de 11 dez (contraste e alvos de toque)",
-      "atualizado": "2026-12-11T10:50:00+00:00"
+      "feitos": 3,
+      "tarefa": "Sábado de manhã: medir, publicar «A troca é hoje ou amanhã?» e o aviso dos emails de empresa",
+      "ultimo": "Guias de 15 € e de última hora publicados (tarde)",
+      "atualizado": "2026-12-11T19:55:00+00:00"
     },
     "seo": {
-      "estado": "trabalhar",
-      "feitos": 0,
-      "tarefa": "Guia até 15 €: prazo de entrega; guia de última hora: data",
-      "ultimo": "Etiquetas legíveis a 360 px",
-      "atualizado": "2026-12-11T10:50:00+00:00"
+      "estado": "descanso",
+      "feitos": 1,
+      "tarefa": "Melhorar uma página com dados do Search Console",
+      "ultimo": "Guias de 15 € e de última hora afinados e publicados",
+      "atualizado": "2026-12-11T19:55:00+00:00"
     },
     "outreach": {
       "estado": "descanso",
@@ -51,10 +51,10 @@
     },
     "suporte": {
       "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "Caixa e Brevo nos próximos turnos",
-      "ultimo": "Brevo: restam 5 509 créditos; site e API certos",
-      "atualizado": "2026-12-11T10:50:00+00:00"
+      "feitos": 2,
+      "tarefa": "Caixa e Spam no turno da manhã",
+      "ultimo": "Pedido de ajuda (email errado) tirado do Spam e respondido",
+      "atualizado": "2026-12-11T19:55:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -65,10 +65,10 @@
     },
     "qa": {
       "estado": "descanso",
-      "feitos": 1,
+      "feitos": 2,
       "tarefa": "Rever o PR de 12 dez",
-      "ultimo": "Aprovou produto/11dez sem bloqueantes",
-      "atualizado": "2026-12-11T10:50:00+00:00"
+      "ultimo": "Aprovou os guias de 15 € e de última hora",
+      "atualizado": "2026-12-11T19:55:00+00:00"
     }
   },
   "estado": {
@@ -79,14 +79,6 @@
     ],
     "preciso": "Decidir as ideias da API (290 segundos emails + devolver a quota quando o envio falha), uma só publicação.",
     "diario": [
-      {
-        "quando": "2026-12-03T08:20:00Z",
-        "texto": "Manhã: 2 dez fechou com 21 sorteios (melhor dia); publicado o botão do organizador, a FAQ «Perdi o link», a última hora no /r e a página até 15 €; teste de entrega OK."
-      },
-      {
-        "quando": "2026-12-03T12:00:00+00:00",
-        "texto": "Almoço: 1 pedido de ajuda respondido (link de organizador perdido); indexação pedida da página até 15 € e da inicial; site e API a funcionar."
-      },
       {
         "quando": "2026-12-04T12:30:00+00:00",
         "texto": "Manhã (às 11:20): 27 sorteios a 3 dez, recorde; «Colar a lista» publicado; fechos das experiências; alarme do Brevo."
@@ -158,6 +150,14 @@
       {
         "quando": "2026-12-11T10:50:00+00:00",
         "texto": "Manhã: 10 dez fechou com 18 sorteios reais (falha do Brevo de manhã); publicadas correções de contraste e toque no /criar e nos guias; sem pedidos de ajuda."
+      },
+      {
+        "quando": "2026-12-11T16:05:00+00:00",
+        "texto": "Tarde: publicados os guias de 15 € e de última hora; um pedido de ajuda respondido."
+      },
+      {
+        "quando": "2026-12-11T19:55:00+00:00",
+        "texto": "Noite: Chrome do PC desligado; caixa e site ficam para a manhã. Registo feito."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 86
     },
-    "atualizado": "2026-12-11T10:50:00+00:00"
+    "atualizado": "2026-12-11T19:55:00+00:00"
   }
 }
