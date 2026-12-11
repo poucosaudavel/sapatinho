@@ -547,3 +547,40 @@ Lido pelo `analista`, ~7:50–8:20 (Lisboa = UTC). `/painel` às ~7:55. Cloudfla
 - Amazon: 58 dos 158 cliques de 30 dias não aparecem em nenhuma das 3 tags do relatório; o `afiliados` deve ver se há links sem tag ou com tag antiga.
 
 - 10 dez, almoço (11:50): Brevo restam 5 741 créditos (gastos 4 259 no ciclo); faltam 3 421 para o modo 1 email do ciclo (7 680) e 3 341 para o teto (9 600). 9 dez: 0 devoluções definitivas, 0 spam, 1 bloqueado. Caixa sem novidades desde o teste das 9:16.
+
+
+## 11 dez 2026 (sexta, leitura rápida, manhã)
+
+Lido pelo `analista`, ~9:50–10:15 (Lisboa = UTC). `/painel` às ~9:52. Cloudflare Web Analytics pelo painel (sem robôs, dias UTC; filtros por país e caminho). Amazon atualizado a 11 dez 02:35 CET. **Testes a descontar:** 7 dez 1 sorteio / 3 convites; **10 dez 1 / 3** (teste das 9:16 do gestor; o das 7:49 falhou e não conta: o worker só conta depois de enviar). O sorteio de hoje (1 / 6) pode ser o teste do `suporte` (não confirmado).
+
+| Indicador | Valor | Fonte e hora |
+| --- | --- | --- |
+| Painel 10 dez (quinta, falha do Brevo ~7:36–9:16) | **19 sorteios / 134 convites / 126 sortearam / 0 «sem 2.º email»** → reais **18 / 131** | `/painel`, ~9:52 |
+| Painel 11 dez (até ~9:52) | 1 / 6 / 5 / 0 | `/painel` |
+| Semana 7–13 dez até agora | 69 no painel (**67 reais**); seg–qui 68 painel / 66 reais contra 73 em 30 nov–3 dez (**−10 %**) | `/painel` |
+| Totais | 325 sorteios / 2 925 convites / 2 505 sortearam (**86 %**), 9,0 pessoas por sorteio; exclusões em 95 de 325; até 10 € 94, sem limite 78; grupos 6–10 pessoas 148 | `/painel` |
+| Cloudflare 10 dez | **342 páginas vistas / 249 visitas** (9 dez 309 / 244); / 161, /criar 68, /org 36; ideias 8, até 10 € 8. Origens: direto 236, próprio site 93, bing 6, google 3. Países: Portugal 221, **Irlanda 43, Países Baixos 37, Brasil 33**, EUA 4 | Cloudflare RUM |
+| Tráfego fora de Portugal 10 dez | 121 vistas: / 72, /criar 28; **Windows 99 de 121, desktop 102**, Chrome com versões antigas e espalhadas (152–155; a atual é 158); picos às ~14:00 (Brasil 12) e **~16:00 (Países Baixos 25 + Irlanda 15)**, a mesma hora de 9 dez | Cloudflare RUM (filtro país ≠ PT) |
+| /criar ÷ sorteios 10 dez | **3,8** (68 ÷ 18); sem o /criar de fora de Portugal **2,2** (40 ÷ 18) | Cloudflare + `/painel` |
+| Cloudflare 11 dez (0:00–9:50) | 70 vistas: **46 de «Edge 122» em Windows sem versão** (Canadá 18, França 15, Alemanha 13, Polónia 4) a abrir /ir/email/ 15, /ir/email-prendas/ate-10/ 9, /criar e a página até 10 €; Portugal só 19 | Cloudflare RUM |
+| /ir/* 10 dez | **42**: org-perdido/ 7, prendas/ideias/ 6, grupo/ 5, **prendas/ultima-hora/ 5**, guia/ 4 (resto não lido); Portugal 36, Brasil 6 | Cloudflare RUM |
+| /ir/criar-convite/ («Recebeste um convite?») | **1 vista em 8 dez–11 dez 9:50** (0 em 8 e 9 dez; iPhone, vinda do próprio site) | Cloudflare RUM |
+| /ir/amazon/* | **10 dez 4** (ate-15/puzzles, ate-15/canecas-termicas, ate-15/mantas, ate-5/meias; 3 do mesmo tipo de telemóvel Samsung) · 11 dez 4 até 9:50 | Cloudflare RUM |
+| Amazon Associados (Todos) | **10 dez 5 cliques, 4 produtos pedidos, 7,97 € pedidos** (ganhos só quando enviados); 9 dez 10 / 0. Últimos 30 dias (11 nov–10 dez): **163 cliques, 6 pedidos, 26,52 € pedidos, 2 enviados, 18,55 € vendas, 0,74 € ganhos**. Divisão por tag não lida | Amazon, ~10:05 |
+| Google (Search Console, 3–9 dez) | **23 cliques / 38 impressões / CTR 60,5 % / posição 5,8** (1–7 dez: 25 / 47 / 53,2 % / 5,4); consulta visível: «mensagem amigo secreto» 0/1 | Search Console, ~10:10 |
+
+### Fecho da «última hora» no /r (mede 8–10 dez; meta ≥ 3 vistas de /ir/prendas/ultima-hora/ por 100 que sortearam; base 1,8)
+
+- 8 dez 1 ÷ 91 · 9 dez 1 ÷ 143 · **10 dez 5 ÷ 126** → **8–10 dez 7 ÷ 360 = 1,9 por 100** (1 das 7 vem do Brasil) → **não resultou** (igual à base, abaixo da meta).
+- Amazon não caiu: 10 dez 4 vistas em /ir/amazon/* e **4 produtos pedidos** na Amazon (primeiros pedidos desde 3 dez). Não se sabe por que tag vieram. A linha pode ficar (não estraga); não é ela que traz cliques.
+
+### Tráfego estranho (9 e 10 dez)
+
+- **Continuou a 10 dez** com o mesmo pico às ~16:00 (Países Baixos + Irlanda). Perfil de robô: quase só Windows de secretária, versões do Chrome antigas e variadas, sem origem (direto), só / e /criar. Conclusão: **muito provavelmente robôs que a Cloudflare não filtra**; inflacionam o /criar (sem eles, /criar ÷ sorteios 10 dez = 2,2, normal).
+- **Hoje há outro padrão:** 46 vistas de «Edge 122» de Canadá/França/Alemanha/Polónia a abrir as ligações dos emails (/ir/email/, /ir/email-prendas/ate-10/). Parece um verificador automático de ligações de email (antivírus de empresa), não pessoas. Conta como cliques nos emails sem o ser.
+
+### Alarmes
+
+- Nenhum grave. Modo 1 email desligado (126 segundos emails a 10 dez). Sorteios seg–qui −10 % contra a semana passada (a falha do Brevo tirou ~1h40 da manhã de 10 dez).
+- Google −8 % em cliques (23 contra 25), abaixo do alarme de −30 %.
+- As vistas /ir/email* e /ir/* vindas de verificadores automáticos (hoje 24 das 31 /ir/*) estragam as medições das experiências por email: medir só Portugal ou excluir «Edge 122».

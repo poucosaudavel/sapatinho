@@ -1,39 +1,39 @@
 {
   "agentes": {
     "gestor": {
-      "estado": "descanso",
-      "feitos": 3,
-      "tarefa": "Turno da manhã às 7:44 (relatório)",
-      "ultimo": "Noite: site e API certos; Chrome desligado",
-      "atualizado": "2026-12-10T19:55:00+00:00"
+      "estado": "trabalhar",
+      "feitos": 2,
+      "tarefa": "Tarde: seo afina os guias de 15 € e última hora",
+      "ultimo": "Publicado o deploy de 11 dez (contraste e alvos de toque)",
+      "atualizado": "2026-12-11T10:50:00+00:00"
     },
     "seo": {
-      "estado": "descanso",
+      "estado": "trabalhar",
       "feitos": 0,
-      "tarefa": "Até 10 dez só correções no /criar e /r",
+      "tarefa": "Guia até 15 €: prazo de entrega; guia de última hora: data",
       "ultimo": "Etiquetas legíveis a 360 px",
-      "atualizado": "2026-12-09T11:00:00+00:00"
+      "atualizado": "2026-12-11T10:50:00+00:00"
     },
     "outreach": {
       "estado": "descanso",
-      "feitos": 6,
-      "tarefa": "Lembretes a 14, 16 e 17 dez",
-      "ultimo": "3 lembretes e 3 contactos novos",
-      "atualizado": "2026-12-10T08:20:00+00:00"
+      "feitos": 0,
+      "tarefa": "14 dez: lembretes (Postal do Algarve, Record Indica)",
+      "ultimo": "Sem contactos novos: o pico passou",
+      "atualizado": "2026-12-11T10:50:00+00:00"
     },
     "social-media": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Ver stories de hoje com erro nos próximos turnos",
-      "ultimo": "9 dez saiu tudo; 10–20 dez agendado",
-      "atualizado": "2026-12-10T08:20:00+00:00"
+      "tarefa": "Meta: ver erros do dia em cada turno",
+      "ultimo": "10 dez saiu tudo; 11–20 dez agendado",
+      "atualizado": "2026-12-11T10:50:00+00:00"
     },
     "analista": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Amanhã: tráfego estranho de 9 dez e fecho da «última hora»",
-      "ultimo": "KPIs de quinta: 9 dez com 11 sorteios; semana +4 %",
-      "atualizado": "2026-12-10T08:20:00+00:00"
+      "tarefa": "12 dez: fecho de «Recebeste um convite?» (só Portugal)",
+      "ultimo": "Leitura de 11 dez: 10 dez 18 sorteios reais; robôs confirmados",
+      "atualizado": "2026-12-11T10:50:00+00:00"
     },
     "afiliados": {
       "estado": "descanso",
@@ -43,46 +43,42 @@
       "atualizado": "2026-12-09T11:00:00+00:00"
     },
     "produto": {
-      "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "12 dez: aviso dos emails de empresa no /criar",
-      "ultimo": "Consoada na inicial e caixa «O envio dos emails falhou»",
-      "atualizado": "2026-12-10T08:20:00+00:00"
-    },
-    "suporte": {
       "estado": "trabalhar",
       "feitos": 2,
-      "tarefa": "Repetir o teste de entrega quando o Brevo voltar",
-      "ultimo": "9 dez: 0 devoluções, 0 spam, 1 bloqueado",
-      "atualizado": "2026-12-10T11:52:00+00:00"
+      "tarefa": "12 dez: aviso dos emails de empresa + «A troca é hoje ou amanhã?»",
+      "ultimo": "Teste no telemóvel de sexta e correções de contraste e toque",
+      "atualizado": "2026-12-11T10:50:00+00:00"
+    },
+    "suporte": {
+      "estado": "descanso",
+      "feitos": 1,
+      "tarefa": "Caixa e Brevo nos próximos turnos",
+      "ultimo": "Brevo: restam 5 509 créditos; site e API certos",
+      "atualizado": "2026-12-11T10:50:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
-      "feitos": 3,
-      "tarefa": "Fecho da «última hora» a 11 dez",
-      "ultimo": "Fecho da Amazon e 2 ideias para falhas de envio",
-      "atualizado": "2026-12-10T08:20:00+00:00"
+      "feitos": 1,
+      "tarefa": "Medir a Consoada (fecho 14 dez)",
+      "ultimo": "Ideia «A troca é hoje ou amanhã?» aprovada",
+      "atualizado": "2026-12-11T10:50:00+00:00"
     },
     "qa": {
       "estado": "descanso",
-      "feitos": 2,
+      "feitos": 1,
       "tarefa": "Rever o PR de 12 dez",
-      "ultimo": "Aprovou a Consoada e a caixa de falha de envio",
-      "atualizado": "2026-12-10T08:20:00+00:00"
+      "ultimo": "Aprovou produto/11dez sem bloqueantes",
+      "atualizado": "2026-12-11T10:50:00+00:00"
     }
   },
   "estado": {
     "prioridades": [
-      "Brevo: vigiar e repetir o teste de entrega quando voltar",
-      "Resposta do Diogo: 290 + devolver a quota (uma publicação da API)",
-      "Fecho da «última hora» e tráfego estranho de 9 dez (analista)"
+      "Sábado: «A troca é hoje ou amanhã?» + aviso dos emails de empresa no /criar (produto + qa)",
+      "Fecho de «Recebeste um convite?» (sai no mesmo deploy)",
+      "afiliados: links da Amazon sem etiqueta; resposta do Diogo às ideias da API"
     ],
-    "preciso": "Um «sim» ou «não» a uma publicação da API com 2 mudanças: modo 1 email aos 290 e devolver a quota quando o envio falha. Até 12 dez: plano para o fim dos créditos do Brevo.",
+    "preciso": "Decidir as ideias da API (290 segundos emails + devolver a quota quando o envio falha), uma só publicação.",
     "diario": [
-      {
-        "quando": "2026-12-02T20:05:00Z",
-        "texto": "Noite: 2 dez com 19 sorteios e 227 convites (melhor dia em convites); caixa sem pedidos novos; site e API certos; nada por publicar."
-      },
       {
         "quando": "2026-12-03T08:20:00Z",
         "texto": "Manhã: 2 dez fechou com 21 sorteios (melhor dia); publicado o botão do organizador, a FAQ «Perdi o link», a última hora no /r e a página até 15 €; teste de entrega OK."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-10T08:20:00+00:00",
         "texto": "Manhã: Brevo em baixo desde ~7:36 (sorteios falham); publicadas a Consoada (de 11 a 24 dez) e a caixa de falha de envio no /criar."
+      },
+      {
+        "quando": "2026-12-11T10:50:00+00:00",
+        "texto": "Manhã: 10 dez fechou com 18 sorteios reais (falha do Brevo de manhã); publicadas correções de contraste e toque no /criar e nos guias; sem pedidos de ajuda."
       }
     ],
     "recados": [
@@ -247,12 +247,12 @@
       }
     ],
     "resultados": {
-      "sorteios_semana": 48,
+      "sorteios_semana": 67,
       "receita_semana": 0,
-      "cliques_google_semana": 25,
+      "cliques_google_semana": 23,
       "backlinks_publicados": 1,
-      "taxa_sorteio": 85
+      "taxa_sorteio": 86
     },
-    "atualizado": "2026-12-10T08:20:00+00:00"
+    "atualizado": "2026-12-11T10:50:00+00:00"
   }
 }
