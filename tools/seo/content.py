@@ -1250,7 +1250,7 @@ related=["ideias-de-prendas-amigo-secreto", "prendas-amigo-secreto-ate-10-euros"
 PAGES.append(dict(
 slug="prendas-amigo-secreto-ate-15-euros",
 date="2026-10-31",
-modified="2026-12-03",
+modified="2026-12-11",
 nav="Prendas até 15 €",
 short="Prendas até 15 €",
 card="36 ideias para o meio-termo entre 10 e 20 €, por tipo de pessoa.",
@@ -1273,7 +1273,7 @@ body="""
 </ol></nav>
 
 <p>Os preços entre parênteses são aproximados e mudam de loja para loja e com as promoções. Confirma o valor antes de comprar.</p>
-<p><strong>Já sabes quem te saiu e a troca é daqui a poucos dias?</strong> Quase tudo nesta página também se compra numa loja física: em cada secção dizemos onde costuma haver. As encomendas online demoram mais perto do Natal; se o prazo estiver apertado, vê também as <a href="/prendas-ultima-hora-amigo-secreto/">prendas de última hora</a>.</p>
+<p><strong>Já sabes quem te saiu e a troca é daqui a poucos dias?</strong> Quase tudo nesta página também se compra numa loja física: em cada secção dizemos onde costuma haver. Se faltar menos de uma semana para a troca, é mais seguro comprar na loja do que esperar por uma encomenda. Se comprares online, vê a data de entrega prevista antes de pagar. E se a troca é já amanhã, vê as <a href="/prendas-ultima-hora-amigo-secreto/">prendas de última hora</a>.</p>
 
 <h2 id="cozinha">Para quem gosta de cozinhar</h2>
 <ul>
@@ -1473,6 +1473,7 @@ related=["prendas-amigo-secreto-ate-10-euros", "ideias-de-prendas-amigo-secreto"
 PAGES.append(dict(
 slug="prendas-ultima-hora-amigo-secreto",
 date="2026-10-31",
+modified="2026-11-25",
 nav="Prendas de última hora",
 short="Prendas de última hora",
 card="29 prendas para comprar hoje: vales, supermercado, papelaria e digitais.",
