@@ -158,6 +158,10 @@
       {
         "quando": "2026-12-12T08:40:00+00:00",
         "texto": "Manhã: /criar publicado com o aviso dos emails de empresa e a caixa «A troca é hoje»; sai «Recebeste um convite?». Chrome desligado: sem caixa nem números."
+      },
+      {
+        "quando": "2026-12-12T15:55:00+00:00",
+        "texto": "Tarde: Chrome do PC ainda desligado; site e API a responder; restam 5 138 créditos do Brevo. Sem novidades."
       }
     ],
     "recados": [
