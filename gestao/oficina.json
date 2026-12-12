@@ -5,7 +5,7 @@
       "feitos": 1,
       "tarefa": "Caixa, Meta e /painel quando o Chrome do PC voltar",
       "ultimo": "Publicado o /criar com o aviso dos emails de empresa e a caixa «A troca é hoje»",
-      "atualizado": "2026-12-12T08:40:00+00:00"
+      "atualizado": "2026-12-12T19:55:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -53,8 +53,8 @@
       "estado": "descanso",
       "feitos": 0,
       "tarefa": "À espera do Chrome do PC para ler os painéis",
-      "ultimo": "Brevo: restam 5 183 créditos, sem rejeições de empresa a 11 dez",
-      "atualizado": "2026-12-12T08:40:00+00:00"
+      "ultimo": "Site e API a funcionar; Brevo: restam 5 078 créditos",
+      "atualizado": "2026-12-12T19:55:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -79,14 +79,6 @@
     ],
     "preciso": "Ligar o Chrome do PC (com a extensão do Claude) e decidir as ideias da API (290 segundos emails + devolver a quota), uma só publicação.",
     "diario": [
-      {
-        "quando": "2026-12-04T20:05:00+00:00",
-        "texto": "Noite: 15 sorteios hoje, 88 na semana até sexta; teste no telemóvel sem problemas graves; retrospetiva feita. Nada por publicar."
-      },
-      {
-        "quando": "2026-12-05T08:35:00+00:00",
-        "texto": "Manhã: 4 dez fechou com 20 sorteios; semana já com 93 (mais do que toda a anterior). Correções do /org e /criar publicadas; pesquisa da Amazon aprovada para 6 dez."
-      },
       {
         "quando": "2026-12-05T19:55:00+00:00",
         "texto": "Noite: caixa sem novidades, site e API a funcionar, nada por publicar. Amanhã: «Procura na Amazon» no /r."
@@ -162,6 +154,10 @@
       {
         "quando": "2026-12-12T15:55:00+00:00",
         "texto": "Tarde: Chrome do PC ainda desligado; site e API a responder; restam 5 138 créditos do Brevo. Sem novidades."
+      },
+      {
+        "quando": "2026-12-12T19:55:00+00:00",
+        "texto": "Noite: site e API a funcionar; ~105 emails enviados no sábado. Chrome do PC desligado todo o dia: caixa, Meta e painel ficam para amanhã."
       }
     ],
     "recados": [
@@ -257,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 86
     },
-    "atualizado": "2026-12-12T08:40:00+00:00"
+    "atualizado": "2026-12-12T19:55:00+00:00"
   }
 }
