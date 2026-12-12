@@ -2,87 +2,83 @@
   "agentes": {
     "gestor": {
       "estado": "trabalhar",
-      "feitos": 3,
-      "tarefa": "Sábado de manhã: medir, publicar «A troca é hoje ou amanhã?» e o aviso dos emails de empresa",
-      "ultimo": "Guias de 15 € e de última hora publicados (tarde)",
-      "atualizado": "2026-12-11T19:55:00+00:00"
+      "feitos": 1,
+      "tarefa": "Caixa, Meta e /painel quando o Chrome do PC voltar",
+      "ultimo": "Publicado o /criar com o aviso dos emails de empresa e a caixa «A troca é hoje»",
+      "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "seo": {
       "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "Melhorar uma página com dados do Search Console",
+      "feitos": 0,
+      "tarefa": "À espera do Chrome do PC para ler os painéis",
       "ultimo": "Guias de 15 € e de última hora afinados e publicados",
-      "atualizado": "2026-12-11T19:55:00+00:00"
+      "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "outreach": {
       "estado": "descanso",
       "feitos": 0,
-      "tarefa": "14 dez: lembretes (Postal do Algarve, Record Indica)",
+      "tarefa": "À espera do Chrome do PC para ler os painéis",
       "ultimo": "Sem contactos novos: o pico passou",
-      "atualizado": "2026-12-11T10:50:00+00:00"
+      "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "social-media": {
       "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "Meta: ver erros do dia em cada turno",
+      "feitos": 0,
+      "tarefa": "À espera do Chrome do PC para ler os painéis",
       "ultimo": "10 dez saiu tudo; 11–20 dez agendado",
-      "atualizado": "2026-12-11T10:50:00+00:00"
+      "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "analista": {
       "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "12 dez: fecho de «Recebeste um convite?» (só Portugal)",
+      "feitos": 0,
+      "tarefa": "À espera do Chrome do PC para ler os painéis",
       "ultimo": "Leitura de 11 dez: 10 dez 18 sorteios reais; robôs confirmados",
-      "atualizado": "2026-12-11T10:50:00+00:00"
+      "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "afiliados": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Sábado: amostra das pesquisas da Amazon",
-      "ultimo": "308 links da Amazon com a tag certa, nada partido",
-      "atualizado": "2026-12-09T11:00:00+00:00"
+      "tarefa": "Próxima ronda na quarta 16 dez",
+      "ultimo": "0 links da Amazon sem etiqueta; os 58 cliques «fora» são antigos",
+      "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "produto": {
-      "estado": "trabalhar",
+      "estado": "descanso",
       "feitos": 2,
-      "tarefa": "12 dez: aviso dos emails de empresa + «A troca é hoje ou amanhã?»",
-      "ultimo": "Teste no telemóvel de sexta e correções de contraste e toque",
-      "atualizado": "2026-12-11T10:50:00+00:00"
+      "tarefa": "Verificação de palha no próximo turno",
+      "ultimo": "Aviso dos emails de empresa e «A troca é hoje ou amanhã?» publicados",
+      "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "suporte": {
       "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "Caixa e Spam no turno da manhã",
-      "ultimo": "Pedido de ajuda (email errado) tirado do Spam e respondido",
-      "atualizado": "2026-12-11T19:55:00+00:00"
+      "feitos": 0,
+      "tarefa": "À espera do Chrome do PC para ler os painéis",
+      "ultimo": "Brevo: restam 5 183 créditos, sem rejeições de empresa a 11 dez",
+      "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "Medir a Consoada (fecho 14 dez)",
+      "feitos": 0,
+      "tarefa": "À espera do Chrome do PC para ler os painéis",
       "ultimo": "Ideia «A troca é hoje ou amanhã?» aprovada",
-      "atualizado": "2026-12-11T10:50:00+00:00"
+      "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "qa": {
       "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "Rever o PR de 12 dez",
-      "ultimo": "Aprovou os guias de 15 € e de última hora",
-      "atualizado": "2026-12-11T19:55:00+00:00"
+      "feitos": 1,
+      "tarefa": "Rever o próximo PR",
+      "ultimo": "Revisão do /criar a 360/390 px: 1 bloqueio corrigido (link noutro separador)",
+      "atualizado": "2026-12-12T08:40:00+00:00"
     }
   },
   "estado": {
     "prioridades": [
-      "Sábado: «A troca é hoje ou amanhã?» + aviso dos emails de empresa no /criar (produto + qa)",
-      "Fecho de «Recebeste um convite?» (sai no mesmo deploy)",
-      "afiliados: links da Amazon sem etiqueta; resposta do Diogo às ideias da API"
+      "Caixa do sapatinhonatal, Meta e /painel assim que o Chrome do PC voltar",
+      "Medir o aviso dos emails de empresa e «A troca é hoje» (13–15 dez)",
+      "Resposta do Diogo às ideias da API (290 + devolver a quota)"
     ],
-    "preciso": "Decidir as ideias da API (290 segundos emails + devolver a quota quando o envio falha), uma só publicação.",
+    "preciso": "Ligar o Chrome do PC (com a extensão do Claude) e decidir as ideias da API (290 segundos emails + devolver a quota), uma só publicação.",
     "diario": [
-      {
-        "quando": "2026-12-04T12:30:00+00:00",
-        "texto": "Manhã (às 11:20): 27 sorteios a 3 dez, recorde; «Colar a lista» publicado; fechos das experiências; alarme do Brevo."
-      },
       {
         "quando": "2026-12-04T20:05:00+00:00",
         "texto": "Noite: 15 sorteios hoje, 88 na semana até sexta; teste no telemóvel sem problemas graves; retrospetiva feita. Nada por publicar."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-11T19:55:00+00:00",
         "texto": "Noite: Chrome do PC desligado; caixa e site ficam para a manhã. Registo feito."
+      },
+      {
+        "quando": "2026-12-12T08:40:00+00:00",
+        "texto": "Manhã: /criar publicado com o aviso dos emails de empresa e a caixa «A troca é hoje»; sai «Recebeste um convite?». Chrome desligado: sem caixa nem números."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 86
     },
-    "atualizado": "2026-12-11T19:55:00+00:00"
+    "atualizado": "2026-12-12T08:40:00+00:00"
   }
 }
