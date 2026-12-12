@@ -32,8 +32,6 @@
 .page{max-width:720px;margin:0 auto;padding-block:16px 0;display:flex;flex-direction:column;gap:28px}
 .intro h1{font-size:clamp(2.2rem,5vw,3.2rem);line-height:1.05;margin-top:10px}
 .intro p{color:var(--soft);margin-top:12px;max-width:52ch}
-.intro .invited{font-size:.85rem;margin-top:10px}
-.intro .invited a{color:var(--paper);display:inline-block;min-height:24px;line-height:24px}
 .panel{padding:30px 28px 28px;display:flex;flex-direction:column;gap:18px}
 [hidden]{display:none!important}
 .panel h2{font-size:1.5rem;color:var(--ink)}
@@ -62,6 +60,9 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
 .orgsave .row-actions .btn{flex:1 1 auto;min-height:48px}
 .orgsave .row-actions a.btn{text-align:center} /* «Abrir a minha página de organizador» parte em 2 linhas a 360 px */
 .orgsave .note{font-size:.88rem;color:var(--ink);margin:0}
+/* «A troca é hoje ou amanhã?» (ideia do CIO de 11 dez): caixa curta no ecrã final, por cima do link de organizador. */
+.soon{background:var(--paper-2);border-left:3px solid var(--gold);border-radius:4px;padding:10px 12px;color:var(--ink);margin:0}
+.soon a{color:var(--ember-d);display:inline-block;min-height:24px;line-height:24px;margin-top:4px}
 .leavewarn{background:var(--paper-2);border-left:3px solid var(--ember);border-radius:4px;padding:10px 12px;font-size:.9rem;color:var(--ink);margin:0}
 .x{flex:none;width:38px;height:44px;border:1px solid var(--line);background:transparent;border-radius:4px;color:var(--muted);font-size:1.1rem;cursor:pointer}
 .x:hover{color:var(--ember);border-color:var(--ember)}
@@ -159,7 +160,6 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
       <div class="eyebrow">Criar sorteio de amigo secreto</div>
       <h1>O amigo secreto do teu grupo, em dois minutos</h1>
       <p>Escreve os nomes e os emails, carrega em «Fazer o sorteio e enviar convites» e cada pessoa recebe o convite no email. A tua página de organizador não mostra quem tirou quem.</p>
-      <p class="invited">Recebeste um convite? Não precisas de criar nada: abre o link do email do Sapatinho ou <a href="/ir/criar-convite/">vê aqui como entrar</a>.</p>
     </div>
 
     <form id="f" novalidate>
@@ -195,6 +195,8 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
           <div class="people" id="people"></div>
           <button type="button" class="link-btn" id="addP">+ Adicionar pessoa</button>
           <div class="maxnote" id="maxNote" role="status" aria-live="polite"></div>
+          <!-- Aviso dos emails de empresa (ideia do CIO de 9 dez): 14 dos 19 rejeitados de 7 dez eram de um só grupo de empresa (550 5.7.1). -->
+          <p class="hint">Alguns emails de empresa recusam mensagens de fora. Se puderes, usa o email pessoal de cada pessoa.</p>
         </section>
 
         <section class="card panel">
@@ -212,6 +214,9 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
     <section class="card panel" id="out" hidden>
       <div class="step-h"><span class="n">4</span><h2>Convites enviados</h2></div>
       <p class="hint">Cada pessoa recebeu um email com o seu link pessoal. Depois de sortear, recebe outro com o nome que lhe saiu. Se alguém não encontrar o email, deve procurar no spam.</p>
+      <!-- «A troca é hoje ou amanhã?» (ideia do CIO de 11 dez): só aparece quando a data da troca é hoje ou amanhã
+           (data local do telemóvel). Texto fixo; só a palavra «hoje»/«amanhã» é posta por textContent. -->
+      <div class="hint soon" id="soon" hidden>A troca é <span id="soonDay">hoje</span>: não esperes que todos encontrem o email. Se alguém não o vir em 10 minutos, abre a tua página de organizador (botão abaixo) e copia o link dessa pessoa para lho mandares.<br><a href="/ir/criar-ja/">Como ajudar quem não recebeu</a></div>
       <div class="orgsave" id="orgSave">
         <h3>Guarda já o teu link de organizador</h3>
         <input id="orgLink" type="text" readonly aria-label="Link de organizador">
@@ -473,6 +478,16 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
     return t + " https://sapatinho-natal.pt/ir/grupo/";
   }
 
+  /* «A troca é hoje ou amanhã?» (11 dez): devolve "hoje", "amanhã" ou "" a partir de b.d (AAAA-MM-DD),
+     comparando com a data local do telemóvel (dias de calendário, sem horas; Math.round por causa da mudança de hora). */
+  function soonWord(d, now){
+    if (typeof d !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(d)) return "";
+    var p = d.split("-"), n = now || new Date();
+    var x = new Date(+p[0], +p[1] - 1, +p[2]), t = new Date(n.getFullYear(), n.getMonth(), n.getDate());
+    var diff = Math.round((x - t) / 86400000);
+    return diff === 0 ? "hoje" : diff === 1 ? "amanhã" : "";
+  }
+
   /* Plano B da quota (ideia do CIO de 24 nov): quando os emails grátis do dia acabam, o sorteio não é feito.
      Em vez da frase solta, explica e deixa copiar a lista (só para a área de transferência: nada guardado nem enviado).
      O «Porquê?» abre noutro separador para esta página, com o grupo escrito, ficar aberta. */
@@ -642,6 +657,9 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
         orgReady(org, body.g);
         var msg = groupMessage(body);
         document.getElementById("groupMsg").value = msg;
+        var sw = soonWord(body.d);
+        document.getElementById("soonDay").textContent = sw || "hoje";
+        document.getElementById("soon").hidden = !sw;
         document.getElementById("copyMsg").onclick = function(){ Sap.copy(msg, this, "Copiado!"); };
         form.hidden = true; out.hidden = false;
         window.scrollTo({ top: out.getBoundingClientRect().top + scrollY - 20, behavior:"smooth" });
