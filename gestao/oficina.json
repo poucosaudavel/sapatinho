@@ -4,8 +4,8 @@
       "estado": "trabalhar",
       "feitos": 1,
       "tarefa": "Caixa, Meta e /painel quando o Chrome do PC voltar",
-      "ultimo": "Publicado o /criar com o aviso dos emails de empresa e a caixa «A troca é hoje»",
-      "atualizado": "2026-12-12T19:55:00+00:00"
+      "ultimo": "Fechada a tarefa do email mal escrito: o aviso já existe no /criar",
+      "atualizado": "2026-12-13T08:00:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -74,15 +74,11 @@
   "estado": {
     "prioridades": [
       "Caixa do sapatinhonatal, Meta e /painel assim que o Chrome do PC voltar",
-      "Medir o aviso dos emails de empresa e «A troca é hoje» (13–15 dez)",
+      "Fecho da «Ainda vais a tempo da Consoada» a 14 dez (precisa do /painel)",
       "Resposta do Diogo às ideias da API (290 + devolver a quota)"
     ],
     "preciso": "Ligar o Chrome do PC (com a extensão do Claude) e decidir as ideias da API (290 segundos emails + devolver a quota), uma só publicação.",
     "diario": [
-      {
-        "quando": "2026-12-05T19:55:00+00:00",
-        "texto": "Noite: caixa sem novidades, site e API a funcionar, nada por publicar. Amanhã: «Procura na Amazon» no /r."
-      },
       {
         "quando": "2026-12-06T08:50:00+00:00",
         "texto": "Manhã de 6 dez: semana com 103 sorteios (+39 %); pesquisa da Amazon e «Ainda não tens a prenda?» publicadas no /r."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-12T19:55:00+00:00",
         "texto": "Noite: site e API a funcionar; ~105 emails enviados no sábado. Chrome do PC desligado todo o dia: caixa, Meta e painel ficam para amanhã."
+      },
+      {
+        "quando": "2026-12-13T08:00:00+00:00",
+        "texto": "Manhã: site e API a funcionar; restam 5 023 créditos do Brevo (chegam até 25 dez). Chrome do PC desligado: sem caixa nem números."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 86
     },
-    "atualizado": "2026-12-12T19:55:00+00:00"
+    "atualizado": "2026-12-13T08:00:00+00:00"
   }
 }
