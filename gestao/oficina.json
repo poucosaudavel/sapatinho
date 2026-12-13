@@ -3,9 +3,9 @@
     "gestor": {
       "estado": "trabalhar",
       "feitos": 1,
-      "tarefa": "Caixa, Meta e /painel quando o Chrome do PC voltar",
-      "ultimo": "Almoço de domingo: site, API e Brevo certos; Chrome do PC desligado",
-      "atualizado": "2026-12-13T11:55:00+00:00"
+      "tarefa": "Caixa, Meta e /painel quando o Chrome do PC voltar; fecho da «Consoada» a 14 dez",
+      "ultimo": "Noite de domingo: site, API e Brevo certos; Chrome do PC desligado",
+      "atualizado": "2026-12-13T19:52:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Caixa do sapatinhonatal, Meta e /painel assim que o Chrome do PC voltar",
-      "Fecho da «Ainda vais a tempo da Consoada» a 14 dez (precisa do /painel)",
+      "Caixa do sapatinhonatal, Meta e /painel assim que o Chrome do PC voltar (fim de semana por ler)",
+      "Fecho da «Ainda vais a tempo da Consoada» a 14 dez e KPIs de segunda",
       "Resposta do Diogo às ideias da API (290 + devolver a quota)"
     ],
     "preciso": "Ligar o Chrome do PC (com a extensão do Claude) e decidir as ideias da API (290 segundos emails + devolver a quota), uma só publicação.",
     "diario": [
-      {
-        "quando": "2026-12-06T08:50:00+00:00",
-        "texto": "Manhã de 6 dez: semana com 103 sorteios (+39 %); pesquisa da Amazon e «Ainda não tens a prenda?» publicadas no /r."
-      },
       {
         "quando": "2026-12-06T15:57:00+00:00",
         "texto": "Tarde de 6 dez: «mais de 2 000 pessoas convidadas» na inicial, revisto pelo qa e publicado; site e API a funcionar."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-13T08:00:00+00:00",
         "texto": "Manhã: site e API a funcionar; restam 5 023 créditos do Brevo (chegam até 25 dez). Chrome do PC desligado: sem caixa nem números."
+      },
+      {
+        "quando": "2026-12-13T19:52:00+00:00",
+        "texto": "Noite de domingo: Chrome do PC desligado (9.º turno); site e API a funcionar; Brevo com 4 911 créditos. Nada por publicar."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 86
     },
-    "atualizado": "2026-12-13T08:00:00+00:00"
+    "atualizado": "2026-12-13T19:52:00+00:00"
   }
 }
