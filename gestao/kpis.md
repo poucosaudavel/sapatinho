@@ -584,3 +584,9 @@ Lido pelo `analista`, ~9:50–10:15 (Lisboa = UTC). `/painel` às ~9:52. Cloudfl
 - Nenhum grave. Modo 1 email desligado (126 segundos emails a 10 dez). Sorteios seg–qui −10 % contra a semana passada (a falha do Brevo tirou ~1h40 da manhã de 10 dez).
 - Google −8 % em cliques (23 contra 25), abaixo do alarme de −30 %.
 - As vistas /ir/email* e /ir/* vindas de verificadores automáticos (hoje 24 das 31 /ir/*) estragam as medições das experiências por email: medir só Portugal ou excluir «Edge 122».
+
+### 13 dez (noite, /painel)
+
+- 12 dez: 7 sorteios, 84 convites, 85 sortearam. 13 dez (até ~21:50): 9 sorteios, 81 convites, 99 sortearam. 0 sem 2.º email.
+- Semana 7–13 dez: 100 sorteios no painel (30 nov–6 dez: 119 → −16 %). Totais: 356 sorteios, 3 262 convites, 2 826 sortearam (87 %).
+- Brevo: restam 4 911 créditos (13 dez 19:50).

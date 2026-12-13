@@ -3,9 +3,9 @@
     "gestor": {
       "estado": "trabalhar",
       "feitos": 1,
-      "tarefa": "Caixa, Meta e /painel quando o Chrome do PC voltar; fecho da «Consoada» a 14 dez",
-      "ultimo": "Noite de domingo: site, API e Brevo certos; Chrome do PC desligado",
-      "atualizado": "2026-12-13T19:52:00+00:00"
+      "tarefa": "KPIs de segunda e fecho da «Consoada»",
+      "ultimo": "Noite: caixa, Meta e /painel lidos; semana com 100 sorteios",
+      "atualizado": "2026-12-13T21:55:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -73,11 +73,11 @@
   },
   "estado": {
     "prioridades": [
-      "Caixa do sapatinhonatal, Meta e /painel assim que o Chrome do PC voltar (fim de semana por ler)",
-      "Fecho da «Ainda vais a tempo da Consoada» a 14 dez e KPIs de segunda",
+      "KPIs de segunda (analista) e fecho da «Ainda vais a tempo da Consoada»",
+      "Medir o aviso dos emails de empresa e «A troca é hoje» (fecho 16 dez)",
       "Resposta do Diogo às ideias da API (290 + devolver a quota)"
     ],
-    "preciso": "Ligar o Chrome do PC (com a extensão do Claude) e decidir as ideias da API (290 segundos emails + devolver a quota), uma só publicação.",
+    "preciso": "Decidir as ideias da API (290 segundos emails + devolver a quota), uma só publicação.",
     "diario": [
       {
         "quando": "2026-12-06T15:57:00+00:00",
@@ -157,7 +157,7 @@
       },
       {
         "quando": "2026-12-13T19:52:00+00:00",
-        "texto": "Noite de domingo: Chrome do PC desligado (9.º turno); site e API a funcionar; Brevo com 4 911 créditos. Nada por publicar."
+        "texto": "Noite de domingo: Chrome voltou ~21:50; caixa e Meta sem pedidos; semana 7–13 dez com 100 sorteios (−16 %). Nada por publicar."
       }
     ],
     "recados": [
@@ -247,11 +247,11 @@
       }
     ],
     "resultados": {
-      "sorteios_semana": 67,
+      "sorteios_semana": 100,
       "receita_semana": 0,
       "cliques_google_semana": 23,
       "backlinks_publicados": 1,
-      "taxa_sorteio": 86
+      "taxa_sorteio": 87
     },
     "atualizado": "2026-12-13T19:52:00+00:00"
   }
