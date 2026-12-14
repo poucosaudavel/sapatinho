@@ -2,10 +2,10 @@
   "agentes": {
     "gestor": {
       "estado": "trabalhar",
-      "feitos": 1,
-      "tarefa": "Aviso de acentos no /criar: rever e publicar à tarde",
-      "ultimo": "Almoço: caixa e Meta sem novidades; aviso de acentos feito",
-      "atualizado": "2026-12-14T12:00:00+00:00"
+      "feitos": 2,
+      "tarefa": "Fecho do dia às 19:44",
+      "ultimo": "Tarde: aviso de acentos no /criar publicado",
+      "atualizado": "2026-12-14T16:05:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -45,9 +45,9 @@
     "produto": {
       "estado": "descanso",
       "feitos": 2,
-      "tarefa": "À espera da revisão do qa",
-      "ultimo": "Aviso de acentos no /criar feito (ramo, por rever)",
-      "atualizado": "2026-12-14T12:00:00+00:00"
+      "tarefa": "Verificação de palha amanhã",
+      "ultimo": "Aviso de acentos no /criar publicado",
+      "atualizado": "2026-12-14T16:05:00+00:00"
     },
     "suporte": {
       "estado": "descanso",
@@ -64,11 +64,11 @@
       "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "qa": {
-      "estado": "trabalhar",
-      "feitos": 0,
-      "tarefa": "Rever o aviso de acentos no /criar",
-      "ultimo": "Revisão do /criar a 360/390 px: 1 bloqueio corrigido (link noutro separador)",
-      "atualizado": "2026-12-14T08:00:00+00:00"
+      "estado": "descanso",
+      "feitos": 1,
+      "tarefa": "Rever o próximo PR",
+      "ultimo": "Aviso de acentos aprovado (testado a 390 px)",
+      "atualizado": "2026-12-14T16:05:00+00:00"
     }
   },
   "estado": {
@@ -79,10 +79,6 @@
     ],
     "preciso": "Decidir as ideias da API (290 segundos emails + devolver a quota), uma só publicação.",
     "diario": [
-      {
-        "quando": "2026-12-06T19:52:00+00:00",
-        "texto": "Noite de 6 dez: caixa sem novidades; site e API a funcionar («mais de 2 000» no ar). Nada por publicar."
-      },
       {
         "quando": "2026-12-07T08:55:00+00:00",
         "texto": "Manhã: semana fechou com 119 sorteios (+34 %); teste de entrega certo; reparo das etiquetas publicado; 2 contactos novos."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-14T08:00:00+00:00",
         "texto": "Manhã de segunda: semana com 104 sorteios (−13 %), Amazon 1,58 €, Consoada resultou, teste de entrega na Principal, Meta em dia."
+      },
+      {
+        "quando": "2026-12-14T16:05:00+00:00",
+        "texto": "Tarde: qa aprovou o aviso de emails com acentos no /criar; publicado e confirmado no site real."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 94
     },
-    "atualizado": "2026-12-14T08:00:00+00:00"
+    "atualizado": "2026-12-14T16:05:00+00:00"
   }
 }
