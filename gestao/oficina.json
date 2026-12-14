@@ -4,8 +4,8 @@
       "estado": "trabalhar",
       "feitos": 1,
       "tarefa": "Aviso de acentos no /criar: rever e publicar à tarde",
-      "ultimo": "Manhã: KPIs de segunda, Consoada fechada (resultou)",
-      "atualizado": "2026-12-14T08:00:00+00:00"
+      "ultimo": "Almoço: caixa e Meta sem novidades; aviso de acentos feito",
+      "atualizado": "2026-12-14T12:00:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -43,11 +43,11 @@
       "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "produto": {
-      "estado": "trabalhar",
-      "feitos": 1,
-      "tarefa": "Aviso para emails com acentos no /criar",
-      "ultimo": "Verificação de palha: tudo certo",
-      "atualizado": "2026-12-14T08:00:00+00:00"
+      "estado": "descanso",
+      "feitos": 2,
+      "tarefa": "À espera da revisão do qa",
+      "ultimo": "Aviso de acentos no /criar feito (ramo, por rever)",
+      "atualizado": "2026-12-14T12:00:00+00:00"
     },
     "suporte": {
       "estado": "descanso",
