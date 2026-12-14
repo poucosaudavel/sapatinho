@@ -452,18 +452,43 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
   function emailInputs(){
     return Array.prototype.map.call(people.children, function(r){ return r.querySelectorAll("input")[1]; });
   }
-  function askTypo(p, better){
+  /* Caixa de aviso sobre o email de uma pessoa, com dois botões (corrigir / está certo). Só texto: nunca innerHTML. */
+  function askEmail(p, text, yesLabel, noLabel, onYes, onNo){
     var inp = emailInputs().filter(function(x){ return x.value.trim().toLowerCase() === p.e; })[0];
     err.textContent = ""; err.classList.remove("quota");
-    err.appendChild(document.createTextNode("O email de " + p.n + " parece ter um erro: «" + p.e + "». Querias dizer «" + better + "»?"));
+    err.appendChild(document.createTextNode(text));
     var box = document.createElement("div"); box.className = "fix";
-    var yes = document.createElement("button"); yes.type = "button"; yes.textContent = "Corrigir para " + better.slice(better.lastIndexOf("@"));
-    var no = document.createElement("button"); no.type = "button"; no.className = "alt"; no.textContent = "Está certo";
-    yes.addEventListener("click", function(){ if (inp){ inp.value = better; inp.classList.remove("typo"); } err.hidden = true; go.focus(); });
-    no.addEventListener("click", function(){ okDomains[p.e.slice(p.e.lastIndexOf("@")+1)] = true; if (inp) inp.classList.remove("typo"); err.hidden = true; go.focus(); });
+    var yes = document.createElement("button"); yes.type = "button"; yes.textContent = yesLabel;
+    var no = document.createElement("button"); no.type = "button"; no.className = "alt"; no.textContent = noLabel;
+    yes.addEventListener("click", function(){ err.hidden = true; onYes(inp); });
+    no.addEventListener("click", function(){ if (inp) inp.classList.remove("typo"); err.hidden = true; onNo(); });
     box.appendChild(yes); box.appendChild(no); err.appendChild(box);
     if (inp) inp.classList.add("typo");
     err.hidden = false; err.scrollIntoView({behavior:"smooth", block:"center"});
+  }
+  function askTypo(p, better){
+    askEmail(p, "O email de " + p.n + " parece ter um erro: «" + p.e + "». Querias dizer «" + better + "»?",
+      "Corrigir para " + better.slice(better.lastIndexOf("@")), "Está certo",
+      function(inp){ if (inp){ inp.value = better; inp.classList.remove("typo"); } go.focus(); },
+      function(){ okDomains[p.e.slice(p.e.lastIndexOf("@")+1)] = true; go.focus(); });
+  }
+
+  /* Acentos ou «ç» antes do @ (inês.silva@…, joão@…): o Gmail e outros recusam estes endereços (erro 555 5.5.2, 13 dez).
+     Só avisa: quem organiza corrige ou confirma e continua. Não muda o que vai para a API. */
+  var okAccents = Object.create(null);
+  function hasAccent(email){
+    var at = email.lastIndexOf("@");
+    return at > 0 && /[^\x00-\x7F]/.test(email.slice(0, at));
+  }
+  function askAccent(p){
+    askEmail(p, "O email de " + p.n + " tem acentos ou «ç» antes do @ («" + p.e + "»). O Gmail e outros recusam estes endereços: confirma-o.",
+      "Corrigir o email", "Está certo, continuar",
+      function(inp){
+        if (!inp) return;
+        inp.addEventListener("input", function(){ inp.classList.remove("typo"); }, { once: true });
+        inp.focus();
+      },
+      function(){ okAccents[p.e] = true; go.click(); });
   }
 
   /* Mensagem para o grupo: só o nome do grupo, o limite e a data (nunca quem tirou quem).
@@ -623,6 +648,9 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-o
     for (var j=0;j<ps.length;j++){
       var better = suggest(ps[j].e);
       if (better) return askTypo(ps[j], better);
+    }
+    for (var k=0;k<ps.length;k++){
+      if (!okAccents[ps[k].e] && hasAccent(ps[k].e)) return askAccent(ps[k]);
     }
     if (ps.length < 3) return fail("Precisas de pelo menos 3 participantes.");
     if (ps.length > 30) return fail("O máximo é 30 participantes.");
