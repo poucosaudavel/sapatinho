@@ -3,9 +3,9 @@
     "gestor": {
       "estado": "trabalhar",
       "feitos": 1,
-      "tarefa": "KPIs de segunda e fecho da «Consoada»",
-      "ultimo": "Noite: caixa, Meta e /painel lidos; semana com 100 sorteios",
-      "atualizado": "2026-12-13T21:55:00+00:00"
+      "tarefa": "Aviso de acentos no /criar: rever e publicar à tarde",
+      "ultimo": "Manhã: KPIs de segunda, Consoada fechada (resultou)",
+      "atualizado": "2026-12-14T08:00:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -16,24 +16,24 @@
     },
     "outreach": {
       "estado": "descanso",
-      "feitos": 0,
-      "tarefa": "À espera do Chrome do PC para ler os painéis",
-      "ultimo": "Sem contactos novos: o pico passou",
-      "atualizado": "2026-12-12T08:40:00+00:00"
+      "feitos": 2,
+      "tarefa": "Lembretes de 16 dez (Randstad, PhotoLand)",
+      "ultimo": "Lembretes ao Record Indica e ao Postal do Algarve",
+      "atualizado": "2026-12-14T08:00:00+00:00"
     },
     "social-media": {
       "estado": "descanso",
-      "feitos": 0,
-      "tarefa": "À espera do Chrome do PC para ler os painéis",
-      "ultimo": "10 dez saiu tudo; 11–20 dez agendado",
-      "atualizado": "2026-12-12T08:40:00+00:00"
+      "feitos": 1,
+      "tarefa": "Vigiar as publicações até 20 dez",
+      "ultimo": "13 dez saiu tudo; 14–20 dez agendado",
+      "atualizado": "2026-12-14T08:00:00+00:00"
     },
     "analista": {
       "estado": "descanso",
-      "feitos": 0,
-      "tarefa": "À espera do Chrome do PC para ler os painéis",
-      "ultimo": "Leitura de 11 dez: 10 dez 18 sorteios reais; robôs confirmados",
-      "atualizado": "2026-12-12T08:40:00+00:00"
+      "feitos": 1,
+      "tarefa": "Fecho do aviso dos emails de empresa a 16 dez",
+      "ultimo": "KPIs de segunda: 104 sorteios, 1,58 € na Amazon",
+      "atualizado": "2026-12-14T08:00:00+00:00"
     },
     "afiliados": {
       "estado": "descanso",
@@ -43,18 +43,18 @@
       "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "produto": {
-      "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "Verificação de palha no próximo turno",
-      "ultimo": "Aviso dos emails de empresa e «A troca é hoje ou amanhã?» publicados",
-      "atualizado": "2026-12-12T08:40:00+00:00"
+      "estado": "trabalhar",
+      "feitos": 1,
+      "tarefa": "Aviso para emails com acentos no /criar",
+      "ultimo": "Verificação de palha: tudo certo",
+      "atualizado": "2026-12-14T08:00:00+00:00"
     },
     "suporte": {
       "estado": "descanso",
-      "feitos": 0,
-      "tarefa": "À espera do Chrome do PC para ler os painéis",
-      "ultimo": "Site e API a funcionar; Brevo: restam 5 078 créditos",
-      "atualizado": "2026-12-12T19:55:00+00:00"
+      "feitos": 2,
+      "tarefa": "Pedidos de ajuda e créditos do Brevo",
+      "ultimo": "Teste de entrega na Principal; Brevo 98,1 % entregues",
+      "atualizado": "2026-12-14T08:00:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -64,25 +64,21 @@
       "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "qa": {
-      "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "Rever o próximo PR",
+      "estado": "trabalhar",
+      "feitos": 0,
+      "tarefa": "Rever o aviso de acentos no /criar",
       "ultimo": "Revisão do /criar a 360/390 px: 1 bloqueio corrigido (link noutro separador)",
-      "atualizado": "2026-12-12T08:40:00+00:00"
+      "atualizado": "2026-12-14T08:00:00+00:00"
     }
   },
   "estado": {
     "prioridades": [
-      "KPIs de segunda (analista) e fecho da «Ainda vais a tempo da Consoada»",
-      "Medir o aviso dos emails de empresa e «A troca é hoje» (fecho 16 dez)",
-      "Resposta do Diogo às ideias da API (290 + devolver a quota)"
+      "Aviso de acentos no /criar (produto + qa) e publicar",
+      "Fecho do aviso dos emails de empresa e /ir/criar-ja/ a 16 dez",
+      "Resposta do Diogo às ideias da API"
     ],
     "preciso": "Decidir as ideias da API (290 segundos emails + devolver a quota), uma só publicação.",
     "diario": [
-      {
-        "quando": "2026-12-06T15:57:00+00:00",
-        "texto": "Tarde de 6 dez: «mais de 2 000 pessoas convidadas» na inicial, revisto pelo qa e publicado; site e API a funcionar."
-      },
       {
         "quando": "2026-12-06T19:52:00+00:00",
         "texto": "Noite de 6 dez: caixa sem novidades; site e API a funcionar («mais de 2 000» no ar). Nada por publicar."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-13T19:52:00+00:00",
         "texto": "Noite de domingo: Chrome voltou ~21:50; caixa e Meta sem pedidos; semana 7–13 dez com 100 sorteios (−16 %). Nada por publicar."
+      },
+      {
+        "quando": "2026-12-14T08:00:00+00:00",
+        "texto": "Manhã de segunda: semana com 104 sorteios (−13 %), Amazon 1,58 €, Consoada resultou, teste de entrega na Principal, Meta em dia."
       }
     ],
     "recados": [
@@ -247,12 +247,12 @@
       }
     ],
     "resultados": {
-      "sorteios_semana": 100,
-      "receita_semana": 0,
-      "cliques_google_semana": 23,
+      "sorteios_semana": 104,
+      "receita_semana": 1.58,
+      "cliques_google_semana": 17,
       "backlinks_publicados": 1,
-      "taxa_sorteio": 87
+      "taxa_sorteio": 94
     },
-    "atualizado": "2026-12-13T19:52:00+00:00"
+    "atualizado": "2026-12-14T08:00:00+00:00"
   }
 }

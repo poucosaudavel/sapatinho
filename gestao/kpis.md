@@ -590,3 +590,54 @@ Lido pelo `analista`, ~9:50–10:15 (Lisboa = UTC). `/painel` às ~9:52. Cloudfl
 - 12 dez: 7 sorteios, 84 convites, 85 sortearam. 13 dez (até ~21:50): 9 sorteios, 81 convites, 99 sortearam. 0 sem 2.º email.
 - Semana 7–13 dez: 100 sorteios no painel (30 nov–6 dez: 119 → −16 %). Totais: 356 sorteios, 3 262 convites, 2 826 sortearam (87 %).
 - Brevo: restam 4 911 créditos (13 dez 19:50).
+
+
+## 14 dez 2026 (segunda, KPIs completos)
+
+Lido pelo `analista`, ~8:00–8:40 (Lisboa = UTC). `/painel` lido pelo gestor às ~7:50 (números abaixo). Cloudflare Web Analytics pelo painel, **só Portugal** (filtro país = PT, sem robôs, dias UTC). Search Console com datas fixas 7–13 dez contra 30 nov–6 dez. Amazon atualizado a 14 dez 02:35 CET. Meta e Awin não lidos. Testes a descontar na semana: 7 dez 1 sorteio e 10 dez 1 sorteio (11 dez talvez 1, do `suporte`, não confirmado).
+
+### Os 5 números do gestor (semana a semana)
+
+| Número | Esta semana (7–13 dez) | Semana anterior (30 nov–6 dez) | Variação | Fonte e hora |
+| --- | --- | --- | --- | --- |
+| Sorteios por semana | **104** no painel (26 · 12 · 11 · 19 · 16 · 7 · 13) | 119 | **−13 %** | `/painel`, ~7:50 (gestor) |
+| Receita de afiliados por semana | **1,58 € de ganhos** (63 cliques, 7 produtos pedidos, 37,70 € pedidos, 7 enviados) | 0,74 € (74 cliques, 2 pedidos) | ganhos **+113 %**; cliques −15 % | Amazon (14 dez 02:35 CET); Awin sem dados |
+| Cliques do Google por semana | **17 / 31 impressões / CTR 54,8 % / posição 5,1** | 25 / 50 / 50 % / 8,6 | **−32 %** (alarme > 30 %) | Search Console, ~8:05 |
+| Backlinks publicados | 1 (TechBit; nenhum novo registado) | 1 | igual | `gestao/kpis.md` / `backlinks.md` |
+| Sortearam ÷ convites | semana **94 %** (985 de 1 043; inclui convites de dias anteriores); total **86 %** (2 876 de 3 325) | 89 % | +5 pontos | `/painel` |
+
+### Leituras
+
+| Indicador | Valor | Fonte e hora |
+| --- | --- | --- |
+| Painel por dia (sorteios / convites / sortearam / sem 2.º email) | 7 dez 26/264/254/14 · 8 dez 12/101/91/0 · 9 dez 11/138/143/0 · 10 dez 19/134/126/0 · 11 dez 16/178/142/0 · 12 dez 7/84/85/0 · 13 dez 13/144/144/0 · 14 dez (até 7:50) 0/0/5/0 | `/painel`, ~7:50 (gestor) |
+| Totais | 360 sorteios / 3 325 convites / 2 876 sortearam (86 %); inclui alguns testes (< 20) | `/painel` |
+| Cloudflare Portugal 7–13 dez | **1 472 páginas vistas / 1 026 visitas** (todos os países: 2,14 mil / 1,65 mil); / 441, /criar 258, /org 161; origens: direto 947, próprio site 446, bing 21, google 20, chatgpt 17 | Cloudflare RUM, ~8:15 |
+| Cloudflare Portugal por dia (vistas / visitas) | 7 dez 326/227 · 8 dez 159/114 · 9 dez 187/122 · 10 dez 221/149 · 11 dez 291/202 · 12 dez 122/85 · 13 dez 166/127 | Cloudflare RUM (PT) |
+| Página inicial (/) por dia, PT | 104 · 61 · 51 · 89 · 74 · 25 · 37 | Cloudflare RUM (PT) |
+| /criar por dia, PT | 47 · 24 · 29 · 40 · 48 · 15 · **55** (13 dez: 41 das 55 vistas vêm de um só tipo de iPhone, Safari/iOS 26.6, quase todas diretas: muito provavelmente uma pessoa a recarregar; sem ele 14) | Cloudflare RUM (PT, filtro /criar) |
+| /criar ÷ sorteios por dia | 1,8 · 2,0 · 2,6 · 2,2 · 3,0 · 2,1 · 4,2 (13 dez sem o iPhone repetido: 1,1) | Cloudflare (PT) + `/painel` |
+| /org por dia, PT | 28 · 13 · 12 · 35 · 48 · 14 · 11 | Cloudflare RUM (PT) |
+| /ir/grupo/, PT | 8–10 dez **5** · 11–13 dez **14** (4 vindas de teams.microsoft) | Cloudflare RUM (PT, filtro de caminho) |
+| /ir/criar-ja/ («A troca é hoje ou amanhã?», todos os países) | **12 dez 0 · 13 dez 0 · 14 dez 0** (últimas 24 h até ~8:20) | Cloudflare RUM |
+| Amazon Associados (Todos) por dia | 7 dez 6 · 8 dez 5 · 9 dez 10 · **10 dez 5 cliques / 4 pedidos (7,97 €)** · 11 dez 12 (4 enviados, 0,08 €) · **12 dez 8 cliques / 3 pedidos (29,73 €)** · 13 dez 17 cliques (3 enviados, 1,50 €) | Amazon, ~8:30 |
+| Amazon últimos 30 dias (14 nov–13 dez) | **196 cliques, 9 produtos pedidos, conversão 4,59 %, 56,25 € pedidos e enviados, 0 devolvidos, 2,32 € de ganhos** | Amazon |
+| Amazon por ID de seguimento | 30 dias: sapatinhonata-21 **125 cliques**, sapatinhores-21 **41**, sapatinhoredes-21 **0** (não aparece), «Other» 30 cliques com os **9 pedidos (56,25 €)**. Semana 7–13 dez: só «Other» 63 cliques / 7 pedidos (as tags ficam ocultas por volumes baixos) | Amazon |
+| Google: páginas (7–13 dez) | / 17 cliques / 30 impressões (antes 25 / 46); 1 impressão cada: /amigo-secreto-criancas/, /origem-do-amigo-secreto/, até 10 €, /regras-do-amigo-secreto/, /guias/, /pistas-e-mensagens-amigo-secreto/ | Search Console |
+| Google: pesquisas (últimos 7 dias disponíveis) | «sapatinho amigo secreto» 4 cliques / 6 impressões; «mensagem amigo secreto» 0/1; «amigo secreto» 0 (antes 3) | Search Console |
+| Meta, Awin | sem dados (não lidos hoje) | — |
+
+### Fecho da «Ainda vais a tempo da Consoada» (início, mede 11–13 dez contra 8–10 dez)
+
+- Regra da ideia: /criar ÷ (/ − /ir/grupo/) em 11–13 dez pelo menos igual ao de 8–10 dez; abaixo por mais de 5 pontos, sai.
+- **8–10 dez:** /criar 93 ÷ (/ 201 − grupo 5) = **47 %**.
+- **11–13 dez:** /criar 118 ÷ (/ 136 − grupo 14) = 97 %; **sem as 41 vistas repetidas do iPhone de 13 dez: 77 ÷ 122 = 63 %** (+16 pontos).
+- Sorteios por dia (sinal): 8–10 dez 42 no painel (41 reais) = 14,0 por dia → 11–13 dez 36 = 12,0 por dia (−14 %). Mas a página inicial caiu mais (−32 %: 201 → 136 vistas, PT), por isso os sorteios por 100 vistas da inicial subiram de **20 para 26**.
+- **Veredicto: resultou (sinal fraco).** Cumpre a regra com folga mesmo sem o iPhone repetido; os sorteios caíram menos do que o tráfego. Números pequenos (3 dias, ~120 vistas da inicial) e sem grupo de controlo: não prova que foi a frase, mas não há sinal contra. Pode ficar até 24 dez como estava previsto.
+
+### Alarmes
+
+- **Google −32 % em cliques** (17 contra 25; impressões 31 contra 50). Passa o limite de −30 %, mas são números pequenos e quase só pesquisas pelo nome («sapatinho amigo secreto»); coincide com o fim do pico de pesquisa (10 dez). Não pede ação de conteúdo agora.
+- **/criar inflacionado a 13 dez** por um só iPhone (41 vistas): não é tráfego real de várias pessoas; ignorar nas medições do /criar de 13 dez (afeta o fecho do aviso dos emails de empresa, 16 dez).
+- **/ir/criar-ja/ 0 vistas** em 12–14 dez (meta ≥ 3 em 15–17 dez).
+- Modo 1 email desligado desde 8 dez (0 «sem 2.º email»). Amazon melhor semana de sempre em ganhos (1,58 €), mas os 7 pedidos aparecem todos em «Other» (não se sabe de que tag vieram).
