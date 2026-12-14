@@ -1,11 +1,11 @@
 {
   "agentes": {
     "gestor": {
-      "estado": "trabalhar",
+      "estado": "descanso",
       "feitos": 2,
-      "tarefa": "Fecho do dia às 19:44",
-      "ultimo": "Tarde: aviso de acentos no /criar publicado",
-      "atualizado": "2026-12-14T16:05:00+00:00"
+      "tarefa": "Turno da manhã de 15 dez (relatório ao Diogo)",
+      "ultimo": "Fecho de 14 dez: site e API verificados",
+      "atualizado": "2026-12-14T19:55:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Aviso de acentos no /criar (produto + qa) e publicar",
-      "Fecho do aviso dos emails de empresa e /ir/criar-ja/ a 16 dez",
-      "Resposta do Diogo às ideias da API"
+      "Caixa do sapatinhonatal, Meta e /painel assim que o Chrome voltar",
+      "Medir recusas 555 5.5.2 no Brevo (aviso de acentos, 15–17 dez)",
+      "Fecho do aviso dos emails de empresa e /ir/criar-ja/ a 16 dez"
     ],
     "preciso": "Decidir as ideias da API (290 segundos emails + devolver a quota), uma só publicação.",
     "diario": [
-      {
-        "quando": "2026-12-07T08:55:00+00:00",
-        "texto": "Manhã: semana fechou com 119 sorteios (+34 %); teste de entrega certo; reparo das etiquetas publicado; 2 contactos novos."
-      },
       {
         "quando": "2026-12-07T11:55:00+00:00",
         "texto": "Almoço: os contactos das 9:30 saíram (1 devolvido, o outreach procura outro endereço amanhã); site e API certos."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-14T16:05:00+00:00",
         "texto": "Tarde: qa aprovou o aviso de emails com acentos no /criar; publicado e confirmado no site real."
+      },
+      {
+        "quando": "2026-12-14T19:55:00+00:00",
+        "texto": "Noite: Chrome do PC desligado (sem caixa, Meta nem /painel); site e API certos e aviso de acentos no ar. Nada por publicar."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 94
     },
-    "atualizado": "2026-12-14T16:05:00+00:00"
+    "atualizado": "2026-12-14T19:55:00+00:00"
   }
 }
