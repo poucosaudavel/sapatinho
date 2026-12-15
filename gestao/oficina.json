@@ -3,9 +3,9 @@
     "gestor": {
       "estado": "espera",
       "feitos": 2,
-      "tarefa": "Ler caixa, Meta e painel quando o Chrome voltar",
-      "ultimo": "Turno da manhã de 15 dez registado",
-      "atualizado": "2026-12-15T08:15:00+00:00"
+      "tarefa": "Fechar as experiências de 12 dez quando o Chrome voltar",
+      "ultimo": "Turno da noite de 15 dez registado",
+      "atualizado": "2026-12-15T19:55:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Caixa do sapatinhonatal, Meta e /painel quando o Chrome voltar",
-      "Recusas por acentos no Brevo até 17 dez (14 dez: 0)",
-      "Fecho do aviso dos emails de empresa e /ir/criar-ja/ a 16 dez"
+      "Fecho do aviso dos emails de empresa e /ir/criar-ja/ (precisa do Chrome)",
+      "Recusas por acentos no Brevo até 17 dez",
+      "Caixa do sapatinhonatal, Meta e /painel"
     ],
     "preciso": "Decidir as ideias da API (290 segundos emails + devolver a quota), uma só publicação.",
     "diario": [
-      {
-        "quando": "2026-12-07T19:52:00+00:00",
-        "texto": "Noite: caixa sem pedidos novos desde a tarde; site e API a funcionar; nada por publicar. Amanhã: fecho de «Colar a lista» e «Recebeste um convite?»."
-      },
       {
         "quando": "2026-12-08T08:25:00+00:00",
         "texto": "Manhã: 7 dez foi o melhor dia (25 sorteios), mas 14 pessoas ficaram sem o 2.º email. Publicado «Recebeste um convite?» no /criar; «Colar a lista» não resultou e fica."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-15T08:15:00+00:00",
         "texto": "Manhã: Chrome do PC desligado; site e API certos; teste no telemóvel sem problemas; Brevo com 4 570 créditos e 0 recusas por acentos."
+      },
+      {
+        "quando": "2026-12-15T19:55:00+00:00",
+        "texto": "Noite: Chrome do PC desligado outra vez; site e API certos; Brevo com 4 439 créditos (131 emails hoje). Nada por publicar."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 94
     },
-    "atualizado": "2026-12-15T08:15:00+00:00"
+    "atualizado": "2026-12-15T19:55:00+00:00"
   }
 }
