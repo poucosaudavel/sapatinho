@@ -641,3 +641,8 @@ Lido pelo `analista`, ~8:00–8:40 (Lisboa = UTC). `/painel` lido pelo gestor à
 - **/criar inflacionado a 13 dez** por um só iPhone (41 vistas): não é tráfego real de várias pessoas; ignorar nas medições do /criar de 13 dez (afeta o fecho do aviso dos emails de empresa, 16 dez).
 - **/ir/criar-ja/ 0 vistas** em 12–14 dez (meta ≥ 3 em 15–17 dez).
 - Modo 1 email desligado desde 8 dez (0 «sem 2.º email»). Amazon melhor semana de sempre em ganhos (1,58 €), mas os 7 pedidos aparecem todos em «Other» (não se sabe de que tag vieram).
+
+### 15 dez (manhã, só Brevo; Chrome desligado)
+
+- Brevo: restam 4 570 créditos até 25 dez (14 dez 7:48: 4 714). 14 dez: ~150 envios, 0 recusas 555 5.5.2 (aviso de acentos publicado 14 dez ~16:00), 0 bloqueados, 2 hard bounces 550 5.1.1, 2 soft (caixa cheia).
+- `/painel`, Cloudflare, Amazon e Google: sem dados (Chrome do PC desligado).

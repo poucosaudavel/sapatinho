@@ -1,11 +1,11 @@
 {
   "agentes": {
     "gestor": {
-      "estado": "descanso",
+      "estado": "espera",
       "feitos": 2,
-      "tarefa": "Turno da manhã de 15 dez (relatório ao Diogo)",
-      "ultimo": "Fecho de 14 dez: site e API verificados",
-      "atualizado": "2026-12-14T19:55:00+00:00"
+      "tarefa": "Ler caixa, Meta e painel quando o Chrome voltar",
+      "ultimo": "Turno da manhã de 15 dez registado",
+      "atualizado": "2026-12-15T08:15:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -44,17 +44,17 @@
     },
     "produto": {
       "estado": "descanso",
-      "feitos": 2,
+      "feitos": 1,
       "tarefa": "Verificação de palha amanhã",
-      "ultimo": "Aviso de acentos no /criar publicado",
-      "atualizado": "2026-12-14T16:05:00+00:00"
+      "ultimo": "Teste completo no telemóvel: tudo certo",
+      "atualizado": "2026-12-15T08:15:00+00:00"
     },
     "suporte": {
       "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "Pedidos de ajuda e créditos do Brevo",
-      "ultimo": "Teste de entrega na Principal; Brevo 98,1 % entregues",
-      "atualizado": "2026-12-14T08:00:00+00:00"
+      "feitos": 1,
+      "tarefa": "Contar recusas por acentos até 17 dez",
+      "ultimo": "Brevo: 0 recusas por acentos a 14 dez",
+      "atualizado": "2026-12-15T08:15:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Caixa do sapatinhonatal, Meta e /painel assim que o Chrome voltar",
-      "Medir recusas 555 5.5.2 no Brevo (aviso de acentos, 15–17 dez)",
+      "Caixa do sapatinhonatal, Meta e /painel quando o Chrome voltar",
+      "Recusas por acentos no Brevo até 17 dez (14 dez: 0)",
       "Fecho do aviso dos emails de empresa e /ir/criar-ja/ a 16 dez"
     ],
     "preciso": "Decidir as ideias da API (290 segundos emails + devolver a quota), uma só publicação.",
     "diario": [
-      {
-        "quando": "2026-12-07T11:55:00+00:00",
-        "texto": "Almoço: os contactos das 9:30 saíram (1 devolvido, o outreach procura outro endereço amanhã); site e API certos."
-      },
       {
         "quando": "2026-12-07T19:52:00+00:00",
         "texto": "Noite: caixa sem pedidos novos desde a tarde; site e API a funcionar; nada por publicar. Amanhã: fecho de «Colar a lista» e «Recebeste um convite?»."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-14T19:55:00+00:00",
         "texto": "Noite: Chrome do PC desligado (sem caixa, Meta nem /painel); site e API certos e aviso de acentos no ar. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-15T08:15:00+00:00",
+        "texto": "Manhã: Chrome do PC desligado; site e API certos; teste no telemóvel sem problemas; Brevo com 4 570 créditos e 0 recusas por acentos."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 94
     },
-    "atualizado": "2026-12-14T19:55:00+00:00"
+    "atualizado": "2026-12-15T08:15:00+00:00"
   }
 }
