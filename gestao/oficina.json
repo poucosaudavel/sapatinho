@@ -2,10 +2,10 @@
   "agentes": {
     "gestor": {
       "estado": "espera",
-      "feitos": 2,
-      "tarefa": "Fechar as experiências de 12 dez quando o Chrome voltar",
-      "ultimo": "Turno da noite de 15 dez registado",
-      "atualizado": "2026-12-15T19:55:00+00:00"
+      "feitos": 1,
+      "tarefa": "Fechar /ir/criar-ja/ e ver o Meta quando as sessões voltarem",
+      "ultimo": "Turno da manhã de 16 dez: site certo, caixa sem novidades",
+      "atualizado": "2026-12-16T08:10:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -15,32 +15,32 @@
       "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "outreach": {
-      "estado": "descanso",
+      "estado": "trabalhar",
       "feitos": 2,
-      "tarefa": "Lembretes de 16 dez (Randstad, PhotoLand)",
-      "ultimo": "Lembretes ao Record Indica e ao Postal do Algarve",
-      "atualizado": "2026-12-14T08:00:00+00:00"
+      "tarefa": "Últimos lembretes a 17 dez (3 sites)",
+      "ultimo": "Lembretes à PhotoLand e à Randstad",
+      "atualizado": "2026-12-16T08:10:00+00:00"
     },
     "social-media": {
-      "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "Vigiar as publicações até 20 dez",
-      "ultimo": "13 dez saiu tudo; 14–20 dez agendado",
-      "atualizado": "2026-12-14T08:00:00+00:00"
+      "estado": "espera",
+      "feitos": 0,
+      "tarefa": "Confirmar no Meta 15–20 dez quando houver sessão",
+      "ultimo": "Plano de 16–20 dez conferido",
+      "atualizado": "2026-12-16T08:10:00+00:00"
     },
     "analista": {
-      "estado": "descanso",
+      "estado": "espera",
       "feitos": 1,
-      "tarefa": "Fecho do aviso dos emails de empresa a 16 dez",
-      "ultimo": "KPIs de segunda: 104 sorteios, 1,58 € na Amazon",
-      "atualizado": "2026-12-14T08:00:00+00:00"
+      "tarefa": "Ler Cloudflare e Amazon quando o Diogo voltar a entrar",
+      "ultimo": "Brevo: 0 recusas de empresa e 0 por acentos em 13–15 dez",
+      "atualizado": "2026-12-16T08:10:00+00:00"
     },
     "afiliados": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Próxima ronda na quarta 16 dez",
-      "ultimo": "0 links da Amazon sem etiqueta; os 58 cliques «fora» são antigos",
-      "atualizado": "2026-12-12T08:40:00+00:00"
+      "tarefa": "Nada a mexer até ao Natal",
+      "ultimo": "Todos os links da Amazon certos (verificação de quarta)",
+      "atualizado": "2026-12-16T08:10:00+00:00"
     },
     "produto": {
       "estado": "descanso",
@@ -52,9 +52,9 @@
     "suporte": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Contar recusas por acentos até 17 dez",
-      "ultimo": "Brevo: 0 recusas por acentos a 14 dez",
-      "atualizado": "2026-12-15T08:15:00+00:00"
+      "tarefa": "Site, API e entrega dos emails",
+      "ultimo": "Site e API certos; 4 418 créditos no Brevo",
+      "atualizado": "2026-12-16T08:10:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Fecho do aviso dos emails de empresa e /ir/criar-ja/ (precisa do Chrome)",
-      "Recusas por acentos no Brevo até 17 dez",
-      "Caixa do sapatinhonatal, Meta e /painel"
+      "O Diogo volta a entrar no Facebook, Cloudflare, Amazon e /painel",
+      "Confirmar o Meta 15–20 dez e fechar /ir/criar-ja/",
+      "Últimos lembretes de outreach e fecho do aviso de acentos (17 dez)"
     ],
-    "preciso": "Decidir as ideias da API (290 segundos emails + devolver a quota), uma só publicação.",
+    "preciso": "Voltar a entrar no Chrome do PC: Facebook/Business Suite, Cloudflare, Amazon Associados e /painel.",
     "diario": [
-      {
-        "quando": "2026-12-08T08:25:00+00:00",
-        "texto": "Manhã: 7 dez foi o melhor dia (25 sorteios), mas 14 pessoas ficaram sem o 2.º email. Publicado «Recebeste um convite?» no /criar; «Colar a lista» não resultou e fica."
-      },
       {
         "quando": "2026-12-08T19:55:00+00:00",
         "texto": "Noite: caixa e Meta sem novidades; site e API certos; nada por publicar."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-15T19:55:00+00:00",
         "texto": "Noite: Chrome do PC desligado outra vez; site e API certos; Brevo com 4 439 créditos (131 emails hoje). Nada por publicar."
+      },
+      {
+        "quando": "2026-12-16T08:10:00+00:00",
+        "texto": "Manhã: site e API certos; aviso dos emails de empresa fica (0 recusas em 13–15 dez); 2 lembretes de outreach. Sessões do Meta, Cloudflare e Amazon expiradas."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 94
     },
-    "atualizado": "2026-12-15T19:55:00+00:00"
+    "atualizado": "2026-12-16T08:10:00+00:00"
   }
 }

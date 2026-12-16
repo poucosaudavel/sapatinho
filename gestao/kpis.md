@@ -646,3 +646,36 @@ Lido pelo `analista`, ~8:00–8:40 (Lisboa = UTC). `/painel` lido pelo gestor à
 
 - Brevo: restam 4 570 créditos até 25 dez (14 dez 7:48: 4 714). 14 dez: ~150 envios, 0 recusas 555 5.5.2 (aviso de acentos publicado 14 dez ~16:00), 0 bloqueados, 2 hard bounces 550 5.1.1, 2 soft (caixa cheia).
 - `/painel`, Cloudflare, Amazon e Google: sem dados (Chrome do PC desligado).
+
+### 16 dez (manhã, `analista`)
+
+Lido ~7:40–7:50 (Lisboa = UTC). **Cloudflare, Brevo (site) e Amazon Associados pediram login no Chrome** (sessões expiradas): sem dados dessas páginas. O Brevo foi lido pela ligação direta ao Brevo (API: conta e registo de eventos dos emails), sem login.
+
+| Indicador | Valor | Fonte e hora |
+| --- | --- | --- |
+| Cloudflare: /, /criar, /org (PT) e /ir/criar-ja/ em 13, 14 e 15 dez | **sem dados** (dash.cloudflare.com pede login) | Cloudflare, ~7:40 |
+| Brevo: créditos que restam até 25 dez | **4 418** (15 dez 19:50: 4 439 → 21 gastos durante a noite) | Brevo API, ~7:45 |
+| Recusas de servidores de empresa (550 5.7.x, «política da organização») | **9–11 dez: 2** (ambas a 9 dez) · 12 dez: 0 · **13–15 dez: 0** · 16 dez até ~7:45: 0 | Brevo, eventos softBounces/hardBounces 9–16 dez |
+| «Bloqueados» pelo Brevo (moradas que já tinham falhado antes; não é o servidor da empresa) | 9–11 dez 7 (9: 1, 10: 3, 11: 3) · 13–15 dez 2 (ambos 13 dez) · 16 dez 0 | Brevo, eventos blocked |
+| Adiados pela empresa (451, Mimecast e servidor de universidade; temporário) | 12 dez 20 (quase todos de um só grupo de empresa, Mimecast) · 13 dez 2 · 14 dez 2 · 15 dez 1. Verifiquei 1: entregue 1 min depois, aberto e clicado. Não são recusas | Brevo, eventos deferred |
+| Recusas por acentos (555 5.5.2) | 13 dez 2 (a mesma morada com acento, 2 grupos) · **14 dez 0 · 15 dez 0 · 16 dez até ~7:45: 0** | Brevo, eventos softBounces |
+| Hard bounces (morada não existe / conta suspensa) | 9 dez 0 · 10 dez 4 · 11 dez 3 · 13 dez 1 · 14 dez 2 · 15 dez 1 | Brevo, eventos hardBounces |
+| Erros de envio | 0 em 9–16 dez | Brevo, eventos error |
+| Amazon Associados (14 e 15 dez, dezembro até agora) | **sem dados** (afiliados.amazon.es pede login) | Amazon, ~7:42 |
+
+### Fecho de «A troca é hoje ou amanhã?» (/ir/criar-ja/, meta ≥ 3 vistas em 13–15 dez)
+
+- O que se sabe: **0 vistas** a 12 dez, 13 dez e 14 dez até ~8:20 (leitura de 14 dez). Falta 14 dez depois das 8:20 e todo o 15 dez: sem dados (Cloudflare pede login).
+- **Veredicto: sem veredicto hoje** (não há números de 14 dez à tarde nem de 15 dez). Com o que se viu (0 em 2 dias e meio), a tendência é **sai**. Fecha-se com uma leitura do Cloudflare quando o Diogo voltar a entrar.
+
+### Fecho do aviso «Alguns emails de empresa recusam mensagens de fora» (/criar, publicado 12 dez ~8:35)
+
+- /criar ÷ sorteios 13–15 dez: **sem dados** (Cloudflare pede login). Só os sorteios do painel (gestor): 13 dez 13, 14 dez 11, 15 dez ~3 (1 teste).
+- Recusas de servidores de empresa (550 5.7.x): **9–11 dez 2 → 13–15 dez 0** (12 dez 0). Os «bloqueados» do Brevo também desceram (7 → 2), mas são moradas que já tinham falhado, não empresas.
+- **Veredicto: fica (sinal fraco).** As recusas de empresa foram a zero depois do aviso e o aviso não estraga nada; mas são números muito pequenos (2 contra 0) e falta a parte do /criar ÷ sorteios para saber se o aviso afasta gente.
+
+### Alarmes
+
+- **Sessões expiradas no Chrome: Cloudflare, Brevo (site) e Amazon Associados pedem login.** O Diogo tem de voltar a entrar para haver leituras do tráfego e da Amazon.
+- **15 dez só ~3 sorteios no painel** (14 dez 11, 13 dez 13): queda forte, a confirmar no /painel ao fim do dia.
+- Brevo sem alarme: 21 créditos gastos durante a noite; 4 418 chegam até 25 dez. Recusas por acentos a 0 desde o aviso de 14 dez.
