@@ -2,10 +2,10 @@
   "agentes": {
     "gestor": {
       "estado": "espera",
-      "feitos": 1,
-      "tarefa": "Fechar /ir/criar-ja/ e ver o Meta quando as sessões voltarem",
-      "ultimo": "Turno do almoço de 16 dez: site e API certos",
-      "atualizado": "2026-12-16T15:50:00+00:00"
+      "feitos": 2,
+      "tarefa": "Ver caixa, Meta e /painel quando o Chrome voltar",
+      "ultimo": "Turno da noite de 16 dez: site e API certos",
+      "atualizado": "2026-12-16T19:52:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "O Diogo volta a entrar no Facebook, Cloudflare, Amazon e /painel",
-      "Confirmar o Meta 15–20 dez e fechar /ir/criar-ja/",
-      "Últimos lembretes de outreach e fecho do aviso de acentos (17 dez)"
+      "Caixa do sapatinhonatal, Meta e /painel quando o Chrome voltar",
+      "Últimos lembretes de outreach e fecho do aviso de acentos",
+      "KPIs de quinta e teste de entrega do Brevo"
     ],
-    "preciso": "Escolher no Chrome do PC qual dos 2 browsers usar (ou desligar um) e voltar a entrar no Facebook/Business Suite, Cloudflare, Amazon Associados e /painel.",
+    "preciso": "Desligar um dos 2 Chrome (ou deixar o «Browser 1» como único) e voltar a entrar no Facebook/Business Suite, Cloudflare, Amazon Associados e /painel.",
     "diario": [
-      {
-        "quando": "2026-12-09T12:00:00+00:00",
-        "texto": "Almoço: Chrome do PC sem ligação; caixa, Meta e site ficam para a tarde. Nada por publicar."
-      },
       {
         "quando": "2026-12-09T15:55:00+00:00",
         "texto": "Tarde: Chrome voltou; caixa e Meta sem novidades; site e API certos. Nada por publicar."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-16T15:50:00+00:00",
         "texto": "Tarde: site e API certos; Chrome continua sem browser escolhido (2 ligados), sem caixa nem Meta. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-16T19:52:00+00:00",
+        "texto": "Noite: site e API certos; Brevo com 4 306 créditos; Chrome sem browser escolhido (sem caixa nem Meta). Nada por publicar."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 94
     },
-    "atualizado": "2026-12-16T15:50:00+00:00"
+    "atualizado": "2026-12-16T19:52:00+00:00"
   }
 }
