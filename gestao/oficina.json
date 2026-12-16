@@ -5,7 +5,7 @@
       "feitos": 1,
       "tarefa": "Fechar /ir/criar-ja/ e ver o Meta quando as sessões voltarem",
       "ultimo": "Turno do almoço de 16 dez: site e API certos",
-      "atualizado": "2026-12-16T11:52:00+00:00"
+      "atualizado": "2026-12-16T15:50:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -77,12 +77,8 @@
       "Confirmar o Meta 15–20 dez e fechar /ir/criar-ja/",
       "Últimos lembretes de outreach e fecho do aviso de acentos (17 dez)"
     ],
-    "preciso": "Voltar a entrar no Chrome do PC: Facebook/Business Suite, Cloudflare, Amazon Associados e /painel.",
+    "preciso": "Escolher no Chrome do PC qual dos 2 browsers usar (ou desligar um) e voltar a entrar no Facebook/Business Suite, Cloudflare, Amazon Associados e /painel.",
     "diario": [
-      {
-        "quando": "2026-12-09T11:00:00+00:00",
-        "texto": "Manhã (às 10:15): 8 dez com 12 sorteios (feriado); rejeitados de 7 dez explicados (servidor de uma empresa); 5 emails de outreach; nada por publicar."
-      },
       {
         "quando": "2026-12-09T12:00:00+00:00",
         "texto": "Almoço: Chrome do PC sem ligação; caixa, Meta e site ficam para a tarde. Nada por publicar."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-16T11:52:00+00:00",
         "texto": "Almoço: site e API certos; Chrome do PC não arrancou (2 Chrome ligados à conta), sem caixa nem Meta. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-16T15:50:00+00:00",
+        "texto": "Tarde: site e API certos; Chrome continua sem browser escolhido (2 ligados), sem caixa nem Meta. Nada por publicar."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 94
     },
-    "atualizado": "2026-12-16T11:52:00+00:00"
+    "atualizado": "2026-12-16T15:50:00+00:00"
   }
 }
