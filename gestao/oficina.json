@@ -2,10 +2,10 @@
   "agentes": {
     "gestor": {
       "estado": "trabalhar",
-      "feitos": 3,
-      "tarefa": "Vigiar caixa, Meta e Brevo até 20 dez",
-      "ultimo": "Turno da manhã de 17 dez: caixa, painel e Meta vistos",
-      "atualizado": "2026-12-17T08:05:00+00:00"
+      "feitos": 4,
+      "tarefa": "Turno da manhã de 18 dez: relatório e retrospetiva",
+      "ultimo": "Turno da noite de 17 dez: caixa e site sem novidades",
+      "atualizado": "2026-12-17T19:55:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -79,10 +79,6 @@
     ],
     "preciso": "Nada por agora.",
     "diario": [
-      {
-        "quando": "2026-12-09T20:00:00+00:00",
-        "texto": "Noite: 1 pedido de ajuda (estava no spam) respondido; site e API certos. Nada por publicar."
-      },
       {
         "quando": "2026-12-10T08:20:00+00:00",
         "texto": "Manhã: Brevo em baixo desde ~7:36 (sorteios falham); publicadas a Consoada (de 11 a 24 dez) e a caixa de falha de envio no /criar."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-17T08:05:00+00:00",
         "texto": "Manhã: Chrome com sessões; 16 dez 6 sorteios; teste de entrega na Principal; aviso de acentos resultou; 3 lembretes enviados."
+      },
+      {
+        "quando": "2026-12-17T19:55:00+00:00",
+        "texto": "Noite: caixa e site sem novidades; nada por publicar."
       }
     ],
     "recados": [
@@ -253,6 +253,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 88
     },
-    "atualizado": "2026-12-17T08:05:00+00:00"
+    "atualizado": "2026-12-17T19:55:00+00:00"
   }
 }
