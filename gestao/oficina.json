@@ -1,11 +1,11 @@
 {
   "agentes": {
     "gestor": {
-      "estado": "espera",
-      "feitos": 2,
-      "tarefa": "Ver caixa, Meta e /painel quando o Chrome voltar",
-      "ultimo": "Turno da noite de 16 dez: site e API certos",
-      "atualizado": "2026-12-16T19:52:00+00:00"
+      "estado": "trabalhar",
+      "feitos": 3,
+      "tarefa": "Vigiar caixa, Meta e Brevo até 20 dez",
+      "ultimo": "Turno da manhã de 17 dez: caixa, painel e Meta vistos",
+      "atualizado": "2026-12-17T08:05:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -15,11 +15,11 @@
       "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "outreach": {
-      "estado": "trabalhar",
-      "feitos": 2,
-      "tarefa": "Últimos lembretes a 17 dez (3 sites)",
-      "ultimo": "Lembretes à PhotoLand e à Randstad",
-      "atualizado": "2026-12-16T08:10:00+00:00"
+      "estado": "descanso",
+      "feitos": 3,
+      "tarefa": "Ler respostas dos sites",
+      "ultimo": "3 lembretes enviados a 17 dez",
+      "atualizado": "2026-12-17T08:05:00+00:00"
     },
     "social-media": {
       "estado": "espera",
@@ -29,11 +29,11 @@
       "atualizado": "2026-12-16T08:10:00+00:00"
     },
     "analista": {
-      "estado": "espera",
+      "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Ler Cloudflare e Amazon quando o Diogo voltar a entrar",
-      "ultimo": "Brevo: 0 recusas de empresa e 0 por acentos em 13–15 dez",
-      "atualizado": "2026-12-16T08:10:00+00:00"
+      "tarefa": "Leitura rápida de amanhã",
+      "ultimo": "KPIs de quinta 17 dez",
+      "atualizado": "2026-12-17T08:05:00+00:00"
     },
     "afiliados": {
       "estado": "descanso",
@@ -51,10 +51,10 @@
     },
     "suporte": {
       "estado": "descanso",
-      "feitos": 1,
-      "tarefa": "Site, API e entrega dos emails",
-      "ultimo": "Site e API certos; 4 418 créditos no Brevo",
-      "atualizado": "2026-12-16T08:10:00+00:00"
+      "feitos": 2,
+      "tarefa": "Teste de entrega de segunda (se ainda houver)",
+      "ultimo": "Teste de entrega de 17 dez na Principal; 0 recusas por acentos",
+      "atualizado": "2026-12-17T08:05:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Caixa do sapatinhonatal, Meta e /painel quando o Chrome voltar",
-      "Últimos lembretes de outreach e fecho do aviso de acentos",
-      "KPIs de quinta e teste de entrega do Brevo"
+      "Caixa do sapatinhonatal e pedidos de ajuda",
+      "Meta: 18–20 dez sem erros",
+      "Brevo e site a funcionar até ao Natal"
     ],
-    "preciso": "Desligar um dos 2 Chrome (ou deixar o «Browser 1» como único) e voltar a entrar no Facebook/Business Suite, Cloudflare, Amazon Associados e /painel.",
+    "preciso": "Nada por agora.",
     "diario": [
-      {
-        "quando": "2026-12-09T15:55:00+00:00",
-        "texto": "Tarde: Chrome voltou; caixa e Meta sem novidades; site e API certos. Nada por publicar."
-      },
       {
         "quando": "2026-12-09T20:00:00+00:00",
         "texto": "Noite: 1 pedido de ajuda (estava no spam) respondido; site e API certos. Nada por publicar."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-16T19:52:00+00:00",
         "texto": "Noite: site e API certos; Brevo com 4 306 créditos; Chrome sem browser escolhido (sem caixa nem Meta). Nada por publicar."
+      },
+      {
+        "quando": "2026-12-17T08:05:00+00:00",
+        "texto": "Manhã: Chrome com sessões; 16 dez 6 sorteios; teste de entrega na Principal; aviso de acentos resultou; 3 lembretes enviados."
       }
     ],
     "recados": [
@@ -247,12 +247,12 @@
       }
     ],
     "resultados": {
-      "sorteios_semana": 104,
-      "receita_semana": 1.58,
-      "cliques_google_semana": 17,
+      "sorteios_semana": 25,
+      "receita_semana": 1.88,
+      "cliques_google_semana": 16,
       "backlinks_publicados": 1,
-      "taxa_sorteio": 94
+      "taxa_sorteio": 88
     },
-    "atualizado": "2026-12-16T19:52:00+00:00"
+    "atualizado": "2026-12-17T08:05:00+00:00"
   }
 }

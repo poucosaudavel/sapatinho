@@ -679,3 +679,58 @@ Lido ~7:40–7:50 (Lisboa = UTC). **Cloudflare, Brevo (site) e Amazon Associados
 - **Sessões expiradas no Chrome: Cloudflare, Brevo (site) e Amazon Associados pedem login.** O Diogo tem de voltar a entrar para haver leituras do tráfego e da Amazon.
 - **15 dez só ~3 sorteios no painel** (14 dez 11, 13 dez 13): queda forte, a confirmar no /painel ao fim do dia.
 - Brevo sem alarme: 21 créditos gastos durante a noite; 4 418 chegam até 25 dez. Recusas por acentos a 0 desde o aviso de 14 dez.
+
+
+## 17 dez 2026 (quinta, KPIs)
+
+Lido ~7:55–8:30 (Lisboa = UTC) pelo `analista`. Painel lido pelo gestor às 7:50. Amazon, Search Console e Cloudflare voltaram a abrir com sessão; **Awin pede login** (sem dados).
+
+### Resumo
+
+| KPI | Valor | Antes | Variação | Fonte |
+| --- | --- | --- | --- | --- |
+| Sorteios 14–16 dez | **26** (11 · 9 · 6; inclui 1 teste a 15 dez → 25 reais) | 11–13 dez: 36 | **−28 %** | `/painel`, 7:50 (gestor) |
+| Totais | 386 sorteios / 3 523 convites / 3 097 sortearam (**88 %**) | 14 dez: 86 % | +2 pontos | `/painel` |
+| Amazon 10–16 dez | **52 cliques, 8 produtos pedidos (47,61 €), 8 enviados, 1,88 € de ganhos** | 3–9 dez: 67 cliques, 1 pedido (11,56 €), 0,46 € | ganhos ×4; cliques −22 % | Amazon (atualizado 17 dez 08:33 CET), soma dos dias |
+| Amazon dezembro (1–16 dez) | **144 cliques, 9 pedidos (59,17 €), 10 enviados, 0 devolvidos, 2,62 € de ganhos** | — | — | Amazon, soma dos dias |
+| Google (últimos 7 dias disponíveis, 9–15 dez) | **16 cliques / 27 impressões / CTR 59,3 % / posição 2,7** | 2–8 dez: 28 / 51 (soma dos dias) | **−43 % cliques** (alarme), −47 % impressões | Search Console, ~8:10 |
+| Cloudflare PT 14–16 dez | **349 vistas / 251 visitas** (todos os países 464 / 344) | 11–13 dez: 579 vistas | −40 % vistas | Cloudflare RUM, ~8:20 |
+| Awin | **sem dados** (pede login) | — | — | ui.awin.com, ~8:30 |
+
+### Leituras
+
+| Indicador | Valor | Fonte e hora |
+| --- | --- | --- |
+| Painel por dia (sorteios / convites / sortearam / sem 2.º email) | 14 dez 11/65/86/0 · 15 dez 9/76/77/0 (1 teste: 1 sorteio, 3 convites, 1 sorteou) · 16 dez 6/57/63/0 | `/painel`, 7:50 (gestor) |
+| Amazon por dia (cliques / pedidos / ganhos) | 10 dez 5/4/0 · 11 dez 12/0/0,08 € · 12 dez 8/3 (29,73 €)/0 · 13 dez 17/0/1,50 € · **14 dez 1/1 (9,91 €)/0,30 €** · 15 dez 7/0/0 · 16 dez 2/0/0 | Amazon, agrupado por data (os ganhos contam no dia do envio; a Amazon avisa que dias com volumes baixos podem ter valores ocultos) |
+| Amazon últimos 30 dias (17 nov–16 dez) | 205 cliques, 10 pedidos, conversão 4,88 %, 66,16 € pedidos e enviados, 0 devolvidos, **2,62 € de ganhos** | Amazon |
+| Google por dia (cliques / impressões) | 9 dez 1/2 · 10 dez 2/5 · 11 dez 6/7 · 12 dez 1/4 · 13 dez 2/4 · 14 dez 4/5 · **15 dez 0/0** (provavelmente ainda incompleto) | Search Console, 28 dias por dia |
+| Google: pesquisas 9–15 dez | só «sapatinho amigo secreto» 8 cliques / 10 impressões (as outras ficam ocultas por serem raras) | Search Console |
+| Cloudflare PT por dia (vistas) | 14 dez 174 · 15 dez 119 · 16 dez 56 (16 dez por diferença: 349 − 174 − 119) | Cloudflare RUM (PT) |
+| Página inicial (/) PT | 14 dez 65 · 15 dez 31 · 16 dez 20 (total 116) | Cloudflare RUM (PT) |
+| /criar PT | 14 dez 31 · 15 dez 17 · 16 dez 10 (total 58) | Cloudflare RUM (PT) |
+| /org PT | 14 dez 15 · 15 dez 11 · 16 dez 2 (total 28) | Cloudflare RUM (PT) |
+| / → /criar (PT, 14–16 dez) | 58 ÷ 116 = **50 %** (8–10 dez 47 %; 11–13 dez 57 % sem o iPhone repetido) | Cloudflare (PT) |
+| /criar ÷ sorteios | 2,8 · 1,9 · 1,7 (3 dias: 58 ÷ 26 = **2,2**) | Cloudflare (PT) + `/painel` |
+| Outras páginas PT 14–16 dez | /prendas-amigo-secreto-ate-15-euros/ 21 (16 a 15 dez) · /ideias-de-prendas-amigo-secreto/ 17 | Cloudflare RUM (PT) |
+| Origens PT 14–16 dez | direto 225, próprio site 98, bing 10, chatgpt 7, google 4 | Cloudflare RUM (PT) |
+| /ir/grupo/ PT 14–16 dez | **7** | Cloudflare RUM (filtro de caminho + PT) |
+| /ir/criar-ja/ (todos os países) | **12–16 dez: 0** · últimas 24 h até ~8:00 de 17 dez: 0 | Cloudflare RUM (filtro de caminho) |
+| Meta | não lido (fora do pedido de hoje) | — |
+
+### Fecho de «A troca é hoje ou amanhã?» (/ir/criar-ja/, meta ≥ 3 vistas)
+
+- **0 vistas de 12 a 16 dez** (todos os países, filtro exato do caminho; o mesmo filtro dá 7 vistas em /ir/grupo/, por isso funciona).
+- **Veredicto: sai.** Ninguém clicou no link em 5 dias.
+
+### Fecho do aviso «Alguns emails de empresa recusam mensagens de fora» (parte do /criar)
+
+- /criar ÷ sorteios 14–16 dez = **2,2** (8–10 dez: 2,0–2,6 por dia). Não há sinal de que o aviso afaste gente do sorteio.
+- Juntando às recusas de empresa a 0 (leitura de 16 dez): **fica.**
+
+### Alarmes
+
+- **Google −43 % em cliques** (16 contra 28) e −47 % em impressões; 15 dez com 0/0, talvez ainda incompleto. Quase só pesquisas pelo nome; é o fim da época de pesquisa, não pede ação de conteúdo.
+- **Tráfego e sorteios a descer**: página inicial PT 65 → 31 → 20 por dia; sorteios 11 → 9 → 6. Normal para a semana antes do Natal, mas é a tendência.
+- Amazon: 14–16 dez só 10 cliques e 1 pedido (a semana boa foi 10–13 dez).
+- Awin pede login no Chrome.
