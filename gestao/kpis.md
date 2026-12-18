@@ -744,3 +744,11 @@ Lido ~7:55–8:30 (Lisboa = UTC) pelo `analista`. Painel lido pelo gestor às 7:
 | Totais | 396 / 3 587 / 3 157 (**88 %**) | `/painel` |
 | Amazon 1–17 dez | 149 cliques, 10 produtos pedidos e enviados, **2,62 €** | Amazon Associados |
 | Google, Cloudflare, Brevo, Awin | não lidos hoje (Brevo no Chrome pede login) | — |
+
+## Leitura rápida de 18 dez 2026, noite (gestor, ~19:48)
+
+| Indicador | Valor | Fonte |
+| --- | --- | --- |
+| 18 dez (até ~19:48) | 7 sorteios / 63 convites / 52 sortearam (6 / 60 / 51 sem o teste) | `/painel` |
+| 14–18 dez | 41 sorteios (**37 reais**) | `/painel` |
+| Totais | 401 / 3 644 / 3 206 (**88 %**) | `/painel` |

@@ -1,11 +1,11 @@
 {
   "agentes": {
     "gestor": {
-      "estado": "trabalhar",
-      "feitos": 1,
+      "estado": "descanso",
+      "feitos": 2,
       "tarefa": "Vigiar a caixa, o Meta e o site até 20 dez",
-      "ultimo": "Tarde de 18 dez: caixa, Meta e site sem novidades",
-      "atualizado": "2026-12-18T15:50:00+00:00"
+      "ultimo": "Noite de 18 dez: 6 sorteios reais no dia; caixa, Meta e site certos",
+      "atualizado": "2026-12-18T19:50:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -75,14 +75,10 @@
     "prioridades": [
       "Caixa do sapatinhonatal e pedidos de ajuda",
       "Meta: 19 e 20 dez sem erros",
-      "Site, API e créditos do Brevo até ao Natal"
+      "Links de afiliado (sábado), site e créditos do Brevo"
     ],
     "preciso": "Nada por agora.",
     "diario": [
-      {
-        "quando": "2026-12-11T19:55:00+00:00",
-        "texto": "Noite: Chrome do PC desligado; caixa e site ficam para a manhã. Registo feito."
-      },
       {
         "quando": "2026-12-12T08:40:00+00:00",
         "texto": "Manhã: /criar publicado com o aviso dos emails de empresa e a caixa «A troca é hoje»; sai «Recebeste um convite?». Chrome desligado: sem caixa nem números."
@@ -158,16 +154,20 @@
       {
         "quando": "2026-12-18T15:50:00+00:00",
         "texto": "Tarde: caixa, Meta e site sem novidades. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-18T19:50:00+00:00",
+        "texto": "Noite: 18 dez com 6 sorteios reais e 60 convites; caixa, Meta e site sem novidades. Nada por publicar."
       }
     ],
     "recados": [],
     "resultados": {
-      "sorteios_semana": 31,
+      "sorteios_semana": 37,
       "receita_semana": 1.88,
       "cliques_google_semana": 16,
       "backlinks_publicados": 1,
       "taxa_sorteio": 88
     },
-    "atualizado": "2026-12-18T15:50:00+00:00"
+    "atualizado": "2026-12-18T19:50:00+00:00"
   }
 }
