@@ -2,42 +2,42 @@
   "agentes": {
     "gestor": {
       "estado": "trabalhar",
-      "feitos": 4,
-      "tarefa": "Turno da manhã de 18 dez: relatório e retrospetiva",
-      "ultimo": "Turno da noite de 17 dez: caixa e site sem novidades",
-      "atualizado": "2026-12-17T19:55:00+00:00"
+      "feitos": 1,
+      "tarefa": "Vigiar a caixa, o Meta e o site até 20 dez",
+      "ultimo": "Relatório da manhã e retrospetiva de 18 dez",
+      "atualizado": "2026-12-18T07:55:00+00:00"
     },
     "seo": {
       "estado": "descanso",
       "feitos": 0,
-      "tarefa": "À espera do Chrome do PC para ler os painéis",
+      "tarefa": "Nada a mexer até ao Natal",
       "ultimo": "Guias de 15 € e de última hora afinados e publicados",
       "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "outreach": {
       "estado": "descanso",
-      "feitos": 3,
+      "feitos": 0,
       "tarefa": "Ler respostas dos sites",
       "ultimo": "3 lembretes enviados a 17 dez",
       "atualizado": "2026-12-17T08:05:00+00:00"
     },
     "social-media": {
-      "estado": "espera",
+      "estado": "descanso",
       "feitos": 0,
-      "tarefa": "Confirmar no Meta 15–20 dez quando houver sessão",
-      "ultimo": "Plano de 16–20 dez conferido",
-      "atualizado": "2026-12-16T08:10:00+00:00"
+      "tarefa": "18–20 dez já agendado no Meta",
+      "ultimo": "Publicações até 17 dez sem erros",
+      "atualizado": "2026-12-18T07:55:00+00:00"
     },
     "analista": {
       "estado": "descanso",
-      "feitos": 1,
+      "feitos": 0,
       "tarefa": "Leitura rápida de amanhã",
       "ultimo": "KPIs de quinta 17 dez",
       "atualizado": "2026-12-17T08:05:00+00:00"
     },
     "afiliados": {
       "estado": "descanso",
-      "feitos": 1,
+      "feitos": 0,
       "tarefa": "Nada a mexer até ao Natal",
       "ultimo": "Todos os links da Amazon certos (verificação de quarta)",
       "atualizado": "2026-12-16T08:10:00+00:00"
@@ -45,13 +45,13 @@
     "produto": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Verificação de palha amanhã",
-      "ultimo": "Teste completo no telemóvel: tudo certo",
-      "atualizado": "2026-12-15T08:15:00+00:00"
+      "tarefa": "Limpeza do /criar e do /r depois do Natal",
+      "ultimo": "Teste completo de sexta: tudo a funcionar",
+      "atualizado": "2026-12-18T07:55:00+00:00"
     },
     "suporte": {
       "estado": "descanso",
-      "feitos": 2,
+      "feitos": 0,
       "tarefa": "Teste de entrega de segunda (se ainda houver)",
       "ultimo": "Teste de entrega de 17 dez na Principal; 0 recusas por acentos",
       "atualizado": "2026-12-17T08:05:00+00:00"
@@ -59,13 +59,13 @@
     "inovacao": {
       "estado": "descanso",
       "feitos": 0,
-      "tarefa": "À espera do Chrome do PC para ler os painéis",
+      "tarefa": "Nada a mexer até ao Natal",
       "ultimo": "Ideia «A troca é hoje ou amanhã?» aprovada",
       "atualizado": "2026-12-12T08:40:00+00:00"
     },
     "qa": {
       "estado": "descanso",
-      "feitos": 1,
+      "feitos": 0,
       "tarefa": "Rever o próximo PR",
       "ultimo": "Aviso de acentos aprovado (testado a 390 px)",
       "atualizado": "2026-12-14T16:05:00+00:00"
@@ -74,15 +74,11 @@
   "estado": {
     "prioridades": [
       "Caixa do sapatinhonatal e pedidos de ajuda",
-      "Meta: 18–20 dez sem erros",
-      "Brevo e site a funcionar até ao Natal"
+      "Meta: 19 e 20 dez sem erros",
+      "Site, API e créditos do Brevo até ao Natal"
     ],
     "preciso": "Nada por agora.",
     "diario": [
-      {
-        "quando": "2026-12-10T08:20:00+00:00",
-        "texto": "Manhã: Brevo em baixo desde ~7:36 (sorteios falham); publicadas a Consoada (de 11 a 24 dez) e a caixa de falha de envio no /criar."
-      },
       {
         "quando": "2026-12-11T10:50:00+00:00",
         "texto": "Manhã: 10 dez fechou com 18 sorteios reais (falha do Brevo de manhã); publicadas correções de contraste e toque no /criar e nos guias; sem pedidos de ajuda."
@@ -158,101 +154,20 @@
       {
         "quando": "2026-12-17T19:55:00+00:00",
         "texto": "Noite: caixa e site sem novidades; nada por publicar."
+      },
+      {
+        "quando": "2026-12-18T07:55:00+00:00",
+        "texto": "Manhã: 17 dez com 7 sorteios reais; teste completo certo; Meta agendado até 20 dez; sem pedidos de ajuda. Nada por publicar."
       }
     ],
-    "recados": [
-      {
-        "quando": "2026-12-09",
-        "de": "analista",
-        "para": "produto",
-        "texto": "/ir/criar-convite/ a 0; confirmar a frase no /criar publicado.",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-12-03",
-        "de": "analista",
-        "para": "afiliados",
-        "texto": "Amazon 2 dez: 23 cliques quase todos «Other»; ver de onde vêm.",
-        "estado": "novo"
-      },
-      {
-        "quando": "2026-12-03",
-        "de": "analista",
-        "para": "seo",
-        "texto": "Notoriedade com 0 impressões; até 5 € e até 15 € vistas pela navegação interna.",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-12-03",
-        "de": "analista",
-        "para": "suporte",
-        "texto": "2 dez perto dos 240 segundos emails; confirmar Brevo.",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-11-26",
-        "de": "analista",
-        "para": "seo",
-        "texto": "Páginas de prendas sem impressões desde 10–11 nov; 7 cliques na semana, todos na inicial.",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-11-30T08:20:00Z",
-        "de": "seo",
-        "para": "social-media",
-        "texto": "Página nova /amigo-secreto-solidario/ para divulgar",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-11-30T08:20:00Z",
-        "de": "analista",
-        "para": "seo",
-        "texto": "Páginas de prendas a 0 impressões no Google há ~3 semanas",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-11-30T08:20:00Z",
-        "de": "analista",
-        "para": "afiliados",
-        "texto": "Amazon: 72 cliques em novembro, 0 pedidos",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-12-02T09:20:00Z",
-        "de": "seo",
-        "para": "outreach",
-        "texto": "Página nova /origem-do-amigo-secreto/ para oferecer a escolas e blogues",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-12-02T09:20:00Z",
-        "de": "seo",
-        "para": "social-media",
-        "texto": "Story sobre a origem do sapatinho na chaminé",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-12-02T09:20:00Z",
-        "de": "analista",
-        "para": "afiliados",
-        "texto": "1.º pedido da Amazon; códigos do /r e redes juntos em «Other»",
-        "estado": "entregue"
-      },
-      {
-        "quando": "2026-12-02T20:05:00Z",
-        "de": "analista",
-        "para": "seo",
-        "texto": "Google 24–30 nov: 23 cliques, quase todos na inicial; páginas novas ainda a 0",
-        "estado": "novo"
-      }
-    ],
+    "recados": [],
     "resultados": {
-      "sorteios_semana": 25,
+      "sorteios_semana": 31,
       "receita_semana": 1.88,
       "cliques_google_semana": 16,
       "backlinks_publicados": 1,
       "taxa_sorteio": 88
     },
-    "atualizado": "2026-12-17T19:55:00+00:00"
+    "atualizado": "2026-12-18T07:55:00+00:00"
   }
 }

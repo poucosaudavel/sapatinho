@@ -734,3 +734,13 @@ Lido ~7:55–8:30 (Lisboa = UTC) pelo `analista`. Painel lido pelo gestor às 7:
 - **Tráfego e sorteios a descer**: página inicial PT 65 → 31 → 20 por dia; sorteios 11 → 9 → 6. Normal para a semana antes do Natal, mas é a tendência.
 - Amazon: 14–16 dez só 10 cliques e 1 pedido (a semana boa foi 10–13 dez).
 - Awin pede login no Chrome.
+
+## Leitura rápida de 18 dez 2026 (gestor, 7:49)
+
+| Indicador | Valor | Fonte |
+| --- | --- | --- |
+| Sorteios / convites / sortearam | 17 dez 8 / 58 / 57 (1 sorteio e 3 convites de teste) · 18 dez até 7:49 2 / 6 / 3 (1 / 3 / 1 de teste) | `/painel` |
+| 14–17 dez | 34 sorteios (**31 reais**); 7–10 dez: 68 (−54 %) | `/painel` |
+| Totais | 396 / 3 587 / 3 157 (**88 %**) | `/painel` |
+| Amazon 1–17 dez | 149 cliques, 10 produtos pedidos e enviados, **2,62 €** | Amazon Associados |
+| Google, Cloudflare, Brevo, Awin | não lidos hoje (Brevo no Chrome pede login) | — |
