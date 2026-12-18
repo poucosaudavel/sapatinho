@@ -4,8 +4,8 @@
       "estado": "trabalhar",
       "feitos": 1,
       "tarefa": "Vigiar a caixa, o Meta e o site até 20 dez",
-      "ultimo": "Almoço de 18 dez: caixa, Meta e site sem novidades",
-      "atualizado": "2026-12-18T11:52:00+00:00"
+      "ultimo": "Tarde de 18 dez: caixa, Meta e site sem novidades",
+      "atualizado": "2026-12-18T15:50:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -79,10 +79,6 @@
     ],
     "preciso": "Nada por agora.",
     "diario": [
-      {
-        "quando": "2026-12-11T16:05:00+00:00",
-        "texto": "Tarde: publicados os guias de 15 € e de última hora; um pedido de ajuda respondido."
-      },
       {
         "quando": "2026-12-11T19:55:00+00:00",
         "texto": "Noite: Chrome do PC desligado; caixa e site ficam para a manhã. Registo feito."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-18T11:52:00+00:00",
         "texto": "Almoço: caixa, Meta e site sem novidades. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-18T15:50:00+00:00",
+        "texto": "Tarde: caixa, Meta e site sem novidades. Nada por publicar."
       }
     ],
     "recados": [],
@@ -168,6 +168,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 88
     },
-    "atualizado": "2026-12-18T11:52:00+00:00"
+    "atualizado": "2026-12-18T15:50:00+00:00"
   }
 }
