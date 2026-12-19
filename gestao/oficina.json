@@ -4,8 +4,8 @@
       "estado": "descanso",
       "feitos": 1,
       "tarefa": "Ver a caixa e o Meta assim que o Chrome do PC voltar",
-      "ultimo": "Tarde de 19 dez: site e API certos; Chrome do PC desligado",
-      "atualizado": "2026-12-19T15:52:00+00:00"
+      "ultimo": "Noite de 19 dez: site e API certos; Chrome do PC desligado",
+      "atualizado": "2026-12-19T19:52:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Caixa do sapatinhonatal e pedidos de ajuda",
-      "Meta: 19 e 20 dez sem erros",
-      "Site e API a funcionar"
+      "Caixa do sapatinhonatal, por ver desde as 7:50 de sábado",
+      "Meta: confirmar que 19 e 20 dez saíram sem erros",
+      "Números finais e fecho (último dia de turnos)"
     ],
-    "preciso": "Nada por agora.",
+    "preciso": "Ligar o PC e deixar o Chrome aberto antes das 7:44 de domingo.",
     "diario": [
-      {
-        "quando": "2026-12-13T08:00:00+00:00",
-        "texto": "Manhã: site e API a funcionar; restam 5 023 créditos do Brevo (chegam até 25 dez). Chrome do PC desligado: sem caixa nem números."
-      },
       {
         "quando": "2026-12-13T19:52:00+00:00",
         "texto": "Noite de domingo: Chrome voltou ~21:50; caixa e Meta sem pedidos; semana 7–13 dez com 100 sorteios (−16 %). Nada por publicar."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-19T15:52:00+00:00",
         "texto": "Tarde: site e API certos. Chrome do PC continua desligado: caixa, Meta e painel ficam para a noite. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-19T19:52:00+00:00",
+        "texto": "Noite: site e API certos. Chrome do PC desligado desde o almoço: caixa, Meta e painel ficam para domingo de manhã. Nada por publicar."
       }
     ],
     "recados": [],
@@ -168,6 +168,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 88
     },
-    "atualizado": "2026-12-19T15:52:00+00:00"
+    "atualizado": "2026-12-19T19:52:00+00:00"
   }
 }
