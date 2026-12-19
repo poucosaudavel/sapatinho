@@ -3,9 +3,9 @@
     "gestor": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Vigiar a caixa, o Meta e o site até 20 dez",
-      "ultimo": "Manhã de 19 dez: 18 dez fechou com 8 sorteios reais; caixa, Meta e site certos",
-      "atualizado": "2026-12-19T08:00:00+00:00"
+      "tarefa": "Ver a caixa e o Meta assim que o Chrome do PC voltar",
+      "ultimo": "Almoço de 19 dez: site e API certos; Chrome do PC desligado",
+      "atualizado": "2026-12-19T11:55:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -79,10 +79,6 @@
     ],
     "preciso": "Nada por agora.",
     "diario": [
-      {
-        "quando": "2026-12-12T15:55:00+00:00",
-        "texto": "Tarde: Chrome do PC ainda desligado; site e API a responder; restam 5 138 créditos do Brevo. Sem novidades."
-      },
       {
         "quando": "2026-12-12T19:55:00+00:00",
         "texto": "Noite: site e API a funcionar; ~105 emails enviados no sábado. Chrome do PC desligado todo o dia: caixa, Meta e painel ficam para amanhã."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-19T08:00:00+00:00",
         "texto": "Manhã: 18 dez com 8 sorteios reais; links da Amazon certos; Meta agendado até 20 dez; sem pedidos de ajuda. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-19T11:55:00+00:00",
+        "texto": "Almoço: site e API certos. Chrome do PC desligado: caixa, Meta e painel ficam para a tarde. Nada por publicar."
       }
     ],
     "recados": [],
@@ -168,6 +168,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 88
     },
-    "atualizado": "2026-12-19T08:00:00+00:00"
+    "atualizado": "2026-12-19T11:55:00+00:00"
   }
 }
