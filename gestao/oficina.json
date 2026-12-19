@@ -4,8 +4,8 @@
       "estado": "descanso",
       "feitos": 1,
       "tarefa": "Ver a caixa e o Meta assim que o Chrome do PC voltar",
-      "ultimo": "Almoço de 19 dez: site e API certos; Chrome do PC desligado",
-      "atualizado": "2026-12-19T11:55:00+00:00"
+      "ultimo": "Tarde de 19 dez: site e API certos; Chrome do PC desligado",
+      "atualizado": "2026-12-19T15:52:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -79,10 +79,6 @@
     ],
     "preciso": "Nada por agora.",
     "diario": [
-      {
-        "quando": "2026-12-12T19:55:00+00:00",
-        "texto": "Noite: site e API a funcionar; ~105 emails enviados no sábado. Chrome do PC desligado todo o dia: caixa, Meta e painel ficam para amanhã."
-      },
       {
         "quando": "2026-12-13T08:00:00+00:00",
         "texto": "Manhã: site e API a funcionar; restam 5 023 créditos do Brevo (chegam até 25 dez). Chrome do PC desligado: sem caixa nem números."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-19T11:55:00+00:00",
         "texto": "Almoço: site e API certos. Chrome do PC desligado: caixa, Meta e painel ficam para a tarde. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-19T15:52:00+00:00",
+        "texto": "Tarde: site e API certos. Chrome do PC continua desligado: caixa, Meta e painel ficam para a noite. Nada por publicar."
       }
     ],
     "recados": [],
@@ -168,6 +168,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 88
     },
-    "atualizado": "2026-12-19T11:55:00+00:00"
+    "atualizado": "2026-12-19T15:52:00+00:00"
   }
 }
