@@ -752,3 +752,23 @@ Lido ~7:55–8:30 (Lisboa = UTC) pelo `analista`. Painel lido pelo gestor às 7:
 | 18 dez (até ~19:48) | 7 sorteios / 63 convites / 52 sortearam (6 / 60 / 51 sem o teste) | `/painel` |
 | 14–18 dez | 41 sorteios (**37 reais**) | `/painel` |
 | Totais | 401 / 3 644 / 3 206 (**88 %**) | `/painel` |
+
+## Total de visitas desde o início (Claude, 18 dez ~21:55)
+
+| Indicador | Valor | Fonte |
+| --- | --- | --- |
+| Visitas 25 out–18 dez | **5 337** (Portugal 3 590) | Cloudflare RUM (sem bots, estimativa por amostragem) |
+| Páginas vistas | **7 000** (Portugal 5 131) | Cloudflare RUM |
+| Visitas por semana | 25 out 140 · 1 nov 210 · 8 nov 230 · 15 nov 250 · 22 nov 710 · 29 nov 1 270 · 6 dez 1 700 · 13–18 dez 827 | Cloudflare RUM |
+| Origens | direto/email 4 693 · Google 186 · Facebook 186 · Bing 87 · Gmail app 76 · ChatGPT 45 · forumscp 30 · Instagram 11 · DuckDuckGo 10 | Cloudflare RUM |
+
+## Leitura rápida de 19 dez 2026 (gestor, ~7:50)
+
+| Indicador | Valor | Fonte |
+| --- | --- | --- |
+| 18 dez (dia completo) | 9 sorteios / 72 convites / 68 sortearam (8 / 69 / 67 sem o teste) | `/painel` |
+| 12–18 dez | 63 sorteios (**59 reais**); 5–11 dez: 110 (com testes) | `/painel` |
+| Totais | 403 / 3 653 / 3 222 (**88 %**) | `/painel` |
+| Amazon 12–18 dez | 41 cliques, 5 produtos pedidos, **2,02 €** (dezembro até 18 dez: 2,84 €) | Amazon Associados, por data |
+| Google 11–17 dez | **17 cliques** / 26 impressões, posição 3 (9–15 dez: 16 cliques) | Search Console |
+| Brevo, Cloudflare, Awin | não lidos hoje (Brevo no Chrome pede login) | — |

@@ -2,10 +2,10 @@
   "agentes": {
     "gestor": {
       "estado": "descanso",
-      "feitos": 2,
+      "feitos": 1,
       "tarefa": "Vigiar a caixa, o Meta e o site até 20 dez",
-      "ultimo": "Noite de 18 dez: 6 sorteios reais no dia; caixa, Meta e site certos",
-      "atualizado": "2026-12-18T19:50:00+00:00"
+      "ultimo": "Manhã de 19 dez: 18 dez fechou com 8 sorteios reais; caixa, Meta e site certos",
+      "atualizado": "2026-12-19T08:00:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -24,9 +24,9 @@
     "social-media": {
       "estado": "descanso",
       "feitos": 0,
-      "tarefa": "18–20 dez já agendado no Meta",
-      "ultimo": "Publicações até 17 dez sem erros",
-      "atualizado": "2026-12-18T07:55:00+00:00"
+      "tarefa": "19 e 20 dez já agendado no Meta",
+      "ultimo": "Publicações até 18 dez sem erros",
+      "atualizado": "2026-12-19T08:00:00+00:00"
     },
     "analista": {
       "estado": "descanso",
@@ -39,12 +39,12 @@
       "estado": "descanso",
       "feitos": 0,
       "tarefa": "Nada a mexer até ao Natal",
-      "ultimo": "Todos os links da Amazon certos (verificação de quarta)",
-      "atualizado": "2026-12-16T08:10:00+00:00"
+      "ultimo": "Código de 308 links da Amazon certo (verificação de sábado)",
+      "atualizado": "2026-12-19T08:00:00+00:00"
     },
     "produto": {
       "estado": "descanso",
-      "feitos": 1,
+      "feitos": 0,
       "tarefa": "Limpeza do /criar e do /r depois do Natal",
       "ultimo": "Teste completo de sexta: tudo a funcionar",
       "atualizado": "2026-12-18T07:55:00+00:00"
@@ -75,14 +75,10 @@
     "prioridades": [
       "Caixa do sapatinhonatal e pedidos de ajuda",
       "Meta: 19 e 20 dez sem erros",
-      "Links de afiliado (sábado), site e créditos do Brevo"
+      "Site e API a funcionar"
     ],
     "preciso": "Nada por agora.",
     "diario": [
-      {
-        "quando": "2026-12-12T08:40:00+00:00",
-        "texto": "Manhã: /criar publicado com o aviso dos emails de empresa e a caixa «A troca é hoje»; sai «Recebeste um convite?». Chrome desligado: sem caixa nem números."
-      },
       {
         "quando": "2026-12-12T15:55:00+00:00",
         "texto": "Tarde: Chrome do PC ainda desligado; site e API a responder; restam 5 138 créditos do Brevo. Sem novidades."
@@ -158,16 +154,20 @@
       {
         "quando": "2026-12-18T19:50:00+00:00",
         "texto": "Noite: 18 dez com 6 sorteios reais e 60 convites; caixa, Meta e site sem novidades. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-19T08:00:00+00:00",
+        "texto": "Manhã: 18 dez com 8 sorteios reais; links da Amazon certos; Meta agendado até 20 dez; sem pedidos de ajuda. Nada por publicar."
       }
     ],
     "recados": [],
     "resultados": {
-      "sorteios_semana": 37,
-      "receita_semana": 1.88,
-      "cliques_google_semana": 16,
+      "sorteios_semana": 39,
+      "receita_semana": 2.02,
+      "cliques_google_semana": 17,
       "backlinks_publicados": 1,
       "taxa_sorteio": 88
     },
-    "atualizado": "2026-12-18T19:50:00+00:00"
+    "atualizado": "2026-12-19T08:00:00+00:00"
   }
 }
