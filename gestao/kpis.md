@@ -772,3 +772,13 @@ Lido ~7:55–8:30 (Lisboa = UTC) pelo `analista`. Painel lido pelo gestor às 7:
 | Amazon 12–18 dez | 41 cliques, 5 produtos pedidos, **2,02 €** (dezembro até 18 dez: 2,84 €) | Amazon Associados, por data |
 | Google 11–17 dez | **17 cliques** / 26 impressões, posição 3 (9–15 dez: 16 cliques) | Search Console |
 | Brevo, Cloudflare, Awin | não lidos hoje (Brevo no Chrome pede login) | — |
+
+## Leitura rápida de 20 dez 2026 (gestor, ~7:46)
+
+| Indicador | Valor | Fonte |
+| --- | --- | --- |
+| Google 12–18 dez | **11 cliques** / 21 impressões, posição 10,2 (11–17 dez: 17 cliques / 26 impressões) | Search Console |
+| Google por dia (cliques) | 12 dez 1 · 13 dez 2 · 14 dez 4 · 15 dez 0 · 16 dez 2 · 17 dez 2 · 18 dez 0 | Search Console |
+| Sorteios de 19 dez | **sem dados** (o `/painel` pede a palavra-passe) | — |
+| Amazon, Brevo, Meta | **sem dados** (pedem login) | — |
+| Teste de hoje | 1 sorteio e 3 convites a descontar em 20 dez | «Teste entrega 20 dez» |

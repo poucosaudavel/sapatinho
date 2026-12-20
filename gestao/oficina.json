@@ -3,9 +3,9 @@
     "gestor": {
       "estado": "descanso",
       "feitos": 1,
-      "tarefa": "Ver a caixa e o Meta assim que o Chrome do PC voltar",
-      "ultimo": "Noite de 19 dez: site e API certos; Chrome do PC desligado",
-      "atualizado": "2026-12-19T19:52:00+00:00"
+      "tarefa": "Últimos turnos: caixa, site e fecho",
+      "ultimo": "Manhã de 20 dez: caixa sem pedidos, site certo, convites a chegar",
+      "atualizado": "2026-12-20T07:52:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -24,9 +24,9 @@
     "social-media": {
       "estado": "descanso",
       "feitos": 0,
-      "tarefa": "19 e 20 dez já agendado no Meta",
-      "ultimo": "Publicações até 18 dez sem erros",
-      "atualizado": "2026-12-19T08:00:00+00:00"
+      "tarefa": "Últimas publicações de 20 dez",
+      "ultimo": "Publicações de 19 dez saíram no Facebook e no Instagram",
+      "atualizado": "2026-12-20T07:52:00+00:00"
     },
     "analista": {
       "estado": "descanso",
@@ -51,10 +51,10 @@
     },
     "suporte": {
       "estado": "descanso",
-      "feitos": 0,
-      "tarefa": "Teste de entrega de segunda (se ainda houver)",
-      "ultimo": "Teste de entrega de 17 dez na Principal; 0 recusas por acentos",
-      "atualizado": "2026-12-17T08:05:00+00:00"
+      "feitos": 1,
+      "tarefa": "Ver a caixa até ao fim do dia",
+      "ultimo": "Teste de entrega de 20 dez: 3 convites na Caixa de entrada",
+      "atualizado": "2026-12-20T07:52:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Caixa do sapatinhonatal, por ver desde as 7:50 de sábado",
-      "Meta: confirmar que 19 e 20 dez saíram sem erros",
-      "Números finais e fecho (último dia de turnos)"
+      "Caixa do sapatinhonatal e pedidos de ajuda",
+      "Site, API e entrega dos convites",
+      "Números finais e fecho (último turno às 19:44)"
     ],
-    "preciso": "Ligar o PC e deixar o Chrome aberto antes das 7:44 de domingo.",
+    "preciso": "Voltar a entrar no painel, Meta, Amazon e Brevo no Chrome do PC (as sessões caíram).",
     "diario": [
-      {
-        "quando": "2026-12-13T19:52:00+00:00",
-        "texto": "Noite de domingo: Chrome voltou ~21:50; caixa e Meta sem pedidos; semana 7–13 dez com 100 sorteios (−16 %). Nada por publicar."
-      },
       {
         "quando": "2026-12-14T08:00:00+00:00",
         "texto": "Manhã de segunda: semana com 104 sorteios (−13 %), Amazon 1,58 €, Consoada resultou, teste de entrega na Principal, Meta em dia."
@@ -158,16 +154,20 @@
       {
         "quando": "2026-12-19T19:52:00+00:00",
         "texto": "Noite: site e API certos. Chrome do PC desligado desde o almoço: caixa, Meta e painel ficam para domingo de manhã. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-20T07:52:00+00:00",
+        "texto": "Manhã do último dia: caixa sem pedidos, site certo, teste de entrega certo. Painel, Meta, Amazon e Brevo pedem login. Nada por publicar."
       }
     ],
     "recados": [],
     "resultados": {
       "sorteios_semana": 39,
       "receita_semana": 2.02,
-      "cliques_google_semana": 17,
+      "cliques_google_semana": 11,
       "backlinks_publicados": 1,
       "taxa_sorteio": 88
     },
-    "atualizado": "2026-12-19T19:52:00+00:00"
+    "atualizado": "2026-12-20T07:52:00+00:00"
   }
 }
