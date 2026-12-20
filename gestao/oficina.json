@@ -4,8 +4,8 @@
       "estado": "descanso",
       "feitos": 1,
       "tarefa": "Últimos turnos: caixa, site e fecho",
-      "ultimo": "Manhã de 20 dez: caixa sem pedidos, site certo, convites a chegar",
-      "atualizado": "2026-12-20T07:52:00+00:00"
+      "ultimo": "Almoço de 20 dez: caixa sem pedidos e site certo",
+      "atualizado": "2026-12-20T11:52:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -53,8 +53,8 @@
       "estado": "descanso",
       "feitos": 1,
       "tarefa": "Ver a caixa até ao fim do dia",
-      "ultimo": "Teste de entrega de 20 dez: 3 convites na Caixa de entrada",
-      "atualizado": "2026-12-20T07:52:00+00:00"
+      "ultimo": "Almoço de 20 dez: caixa sem pedidos de ajuda",
+      "atualizado": "2026-12-20T11:52:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -79,10 +79,6 @@
     ],
     "preciso": "Voltar a entrar no painel, Meta, Amazon e Brevo no Chrome do PC (as sessões caíram).",
     "diario": [
-      {
-        "quando": "2026-12-14T08:00:00+00:00",
-        "texto": "Manhã de segunda: semana com 104 sorteios (−13 %), Amazon 1,58 €, Consoada resultou, teste de entrega na Principal, Meta em dia."
-      },
       {
         "quando": "2026-12-14T16:05:00+00:00",
         "texto": "Tarde: qa aprovou o aviso de emails com acentos no /criar; publicado e confirmado no site real."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-20T07:52:00+00:00",
         "texto": "Manhã do último dia: caixa sem pedidos, site certo, teste de entrega certo. Painel, Meta, Amazon e Brevo pedem login. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-20T11:52:00+00:00",
+        "texto": "Almoço: caixa sem pedidos, site e API certos. Painel e Meta continuam a pedir login. Nada por publicar."
       }
     ],
     "recados": [],
@@ -168,6 +168,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 88
     },
-    "atualizado": "2026-12-20T07:52:00+00:00"
+    "atualizado": "2026-12-20T11:52:00+00:00"
   }
 }
