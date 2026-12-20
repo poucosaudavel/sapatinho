@@ -2,10 +2,10 @@
   "agentes": {
     "gestor": {
       "estado": "descanso",
-      "feitos": 1,
+      "feitos": 2,
       "tarefa": "Últimos turnos: caixa, site e fecho",
-      "ultimo": "Almoço de 20 dez: caixa sem pedidos e site certo",
-      "atualizado": "2026-12-20T11:52:00+00:00"
+      "ultimo": "Tarde de 20 dez: caixa sem pedidos e site certo",
+      "atualizado": "2026-12-20T15:52:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -51,10 +51,10 @@
     },
     "suporte": {
       "estado": "descanso",
-      "feitos": 1,
+      "feitos": 2,
       "tarefa": "Ver a caixa até ao fim do dia",
-      "ultimo": "Almoço de 20 dez: caixa sem pedidos de ajuda",
-      "atualizado": "2026-12-20T11:52:00+00:00"
+      "ultimo": "Tarde de 20 dez: caixa sem pedidos de ajuda",
+      "atualizado": "2026-12-20T15:52:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -79,10 +79,6 @@
     ],
     "preciso": "Voltar a entrar no painel, Meta, Amazon e Brevo no Chrome do PC (as sessões caíram).",
     "diario": [
-      {
-        "quando": "2026-12-14T16:05:00+00:00",
-        "texto": "Tarde: qa aprovou o aviso de emails com acentos no /criar; publicado e confirmado no site real."
-      },
       {
         "quando": "2026-12-14T19:55:00+00:00",
         "texto": "Noite: Chrome do PC desligado (sem caixa, Meta nem /painel); site e API certos e aviso de acentos no ar. Nada por publicar."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-20T11:52:00+00:00",
         "texto": "Almoço: caixa sem pedidos, site e API certos. Painel e Meta continuam a pedir login. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-20T15:52:00+00:00",
+        "texto": "Tarde: caixa sem pedidos, site e API certos. Painel e Meta continuam a pedir login. Nada por publicar."
       }
     ],
     "recados": [],
@@ -168,6 +168,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 88
     },
-    "atualizado": "2026-12-20T11:52:00+00:00"
+    "atualizado": "2026-12-20T15:52:00+00:00"
   }
 }
