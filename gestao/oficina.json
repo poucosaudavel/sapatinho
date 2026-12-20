@@ -2,10 +2,10 @@
   "agentes": {
     "gestor": {
       "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "Últimos turnos: caixa, site e fecho",
-      "ultimo": "Tarde de 20 dez: caixa sem pedidos e site certo",
-      "atualizado": "2026-12-20T15:52:00+00:00"
+      "feitos": 3,
+      "tarefa": "Turnos terminados a 20 dez",
+      "ultimo": "Último turno: caixa sem pedidos e site certo",
+      "atualizado": "2026-12-20T19:52:00+00:00"
     },
     "seo": {
       "estado": "descanso",
@@ -51,10 +51,10 @@
     },
     "suporte": {
       "estado": "descanso",
-      "feitos": 2,
-      "tarefa": "Ver a caixa até ao fim do dia",
-      "ultimo": "Tarde de 20 dez: caixa sem pedidos de ajuda",
-      "atualizado": "2026-12-20T15:52:00+00:00"
+      "feitos": 3,
+      "tarefa": "Turnos terminados a 20 dez",
+      "ultimo": "Noite de 20 dez: caixa sem pedidos de ajuda",
+      "atualizado": "2026-12-20T19:52:00+00:00"
     },
     "inovacao": {
       "estado": "descanso",
@@ -73,16 +73,12 @@
   },
   "estado": {
     "prioridades": [
-      "Caixa do sapatinhonatal e pedidos de ajuda",
-      "Site, API e entrega dos convites",
-      "Números finais e fecho (último turno às 19:44)"
+      "Turnos terminados: desligar a tarefa agendada",
+      "Espreitar a caixa do sapatinhonatal até dia 25",
+      "Números finais, quando houver sessões abertas"
     ],
-    "preciso": "Voltar a entrar no painel, Meta, Amazon e Brevo no Chrome do PC (as sessões caíram).",
+    "preciso": "Desligar a tarefa «Gestor Sapatinho», ver a caixa do sapatinhonatal até dia 25 e entrar no painel, Amazon e Brevo para os números finais.",
     "diario": [
-      {
-        "quando": "2026-12-14T19:55:00+00:00",
-        "texto": "Noite: Chrome do PC desligado (sem caixa, Meta nem /painel); site e API certos e aviso de acentos no ar. Nada por publicar."
-      },
       {
         "quando": "2026-12-15T08:15:00+00:00",
         "texto": "Manhã: Chrome do PC desligado; site e API certos; teste no telemóvel sem problemas; Brevo com 4 570 créditos e 0 recusas por acentos."
@@ -158,6 +154,10 @@
       {
         "quando": "2026-12-20T15:52:00+00:00",
         "texto": "Tarde: caixa sem pedidos, site e API certos. Painel e Meta continuam a pedir login. Nada por publicar."
+      },
+      {
+        "quando": "2026-12-20T19:52:00+00:00",
+        "texto": "Noite, último turno: caixa sem pedidos, site e API certos. Painel, Meta, Amazon e Brevo pedem login, sem números finais. Nada por publicar."
       }
     ],
     "recados": [],
@@ -168,6 +168,6 @@
       "backlinks_publicados": 1,
       "taxa_sorteio": 88
     },
-    "atualizado": "2026-12-20T15:52:00+00:00"
+    "atualizado": "2026-12-20T19:52:00+00:00"
   }
 }
